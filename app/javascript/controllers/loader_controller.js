@@ -13,8 +13,8 @@ export default class extends Controller {
     gsap.to(loader, {
       opacity: 0,
       display: "none",
-      duration: 1,
-      delay: 3.5,
+      duration: 0.5,
+      delay: 1.5,
       onComplete: () => {
         loader.remove();
         document.documentElement.style.overflow = "auto"; // Habilitar el desplazamiento

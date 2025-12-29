@@ -11,6 +11,6 @@ class PagesController < ApplicationController
     @canonical_url = request.original_url
   end
 
-  def contact
-  end
+  # def contact
+  # end
 end

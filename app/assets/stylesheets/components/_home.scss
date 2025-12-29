@@ -15,16 +15,18 @@
 .img-2 {
   display: block;
   position: relative;
+
+  &:hover {
+    display: none;
+
+    .img-3 {
+      display: block;
+      transition: 0.6s;
+      clip-path: circle(95.8% at 23% 49%);
+    }
+  }
 }
 
-.img-2:hover {
-  display: none;
- .img-3 {
-    display: block;
-    transition: 0.6s;
-    clip-path: circle(95.8% at 23% 49%);
- }
-}
 .img-3 {
   display: none;
   position: relative;

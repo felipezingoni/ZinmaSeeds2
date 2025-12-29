@@ -4,7 +4,8 @@ git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 ruby '3.2.1'
 
 # Bundle edge Rails instead: gem 'rails', github: 'rails/rails', branch: 'main'
-gem 'rails', '~> 6.1.6'
+# gem 'rails', '~> 6.1.6'
+gem 'rails', '~> 7.1'
 
 # Use postgresql as the database for Active Record
 gem 'pg'
@@ -25,7 +26,13 @@ gem 'mail_form', '~> 1.5', '>= 1.5.1'
 gem 'sendgrid-ruby', '~> 5.0'
 gem 'swiper-rails'
 gem "net-http"
-
+gem 'simple_form'
+gem 'avo'
+gem 'devise'
+gem 'chartkick'
+gem 'groupdate'
+gem 'stringio', '~> 3.1'
+gem 'mail'
 
 
 

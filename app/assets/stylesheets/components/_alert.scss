@@ -1,0 +1,40 @@
+.alerta2 {
+  width: 30%;
+  position: fixed;
+  right: 0px;
+  bottom: 10px;
+  z-index: 3;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.message {
+  color: white;
+}
+
+.alert {
+  position: absolute;
+  right: 0;
+  bottom: 14%;
+  background-color: #fff7f0;
+  border: 1px solid #9f9891;
+  color: #868686;
+}
+
+.alerting {
+  bottom: 80% !important;
+  background-color: #cf2121e8;
+  color: white;
+  border: 1px solid #cf2121e8;
+}
+
+
+.error {
+  color: rgba(248, 87, 87, 0.811);
+  font-size: 12px;
+  display: flex;
+}

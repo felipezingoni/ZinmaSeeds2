@@ -24,6 +24,10 @@ Rails.application.configure do
   # Apache or NGINX already handles this.
   config.public_file_server.enabled = ENV['RAILS_SERVE_STATIC_FILES'].present?
 
+  config.public_file_server.headers = {
+  'Cache-Control' => 'public, max-age=31536000, immutable'
+}
+
   # Compress CSS using a preprocessor.
   # config.assets.css_compressor = :sass
 
@@ -66,15 +70,19 @@ Rails.application.configure do
 
   config.action_mailer.delivery_method = :smtp
   config.action_mailer.perform_deliveries = true
-  config.action_mailer.default_url_options = {host: 'zinmaseeds-app.herokuapp.com'}
+  config.action_mailer.raise_delivery_errors = true
+  config.action_mailer.logger = Logger.new(STDOUT)
+  config.action_mailer.default_url_options = {host: 'https://www.zinmaseeds.com/'}
   ActionMailer::Base.smtp_settings = {
-  address: 'smtp.sendgrid.net',
-  port: 587,
-  authentication: :plain,
-  domain: 'zinmaseeds-app.herokuapp.com',
-  enable_starttls_auto: true,
-  user_name: 'apikey',
-  password: '<SENDGRID_API_KEY>'
+    address: 'smtp.office365.com',
+    port: 587,
+    authentication: :login,
+    domain: 'zinmaseeds.com',
+    enable_starttls_auto: true,
+    user_name: ENV['OUTLOOK_USERNAME'],
+    password: ENV['OUTLOOK_PASSWORD'],
+    open_timeout: 5,  # Tiempo máximo para abrir la conexión
+    read_timeout: 5   # Tiempo máximo para leer la respuesta
   }
   # Ignore bad email addresses and do not raise email delivery errors.
   # Set this to true and configure the email server for immediate delivery to raise delivery errors.

@@ -62,12 +62,34 @@
   display: flex;
   align-content: center;
   justify-content: space-between;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
 }
 .selectField.active,
 .selectField:hover {
-    background-color: #f8f6f45b;
+  background-color: #f8f6f45b;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
+.selectField:active {
+  background-color: #e0e0e0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  animation: clickAnimation 0.2s ease;
+}
+
+@keyframes clickAnimation {
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(0.95);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
 #selectText {
   display: flex;
   align-items: flex-end;

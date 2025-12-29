@@ -1,0 +1,29 @@
+<div class="row">
+  <div class="col-6">
+    <div class="bar d-flex justify-content-center">
+      <h1 class="ban-2" style="color: #b8afa6;">Login</h1>
+    </div>
+  </div>
+  <div class="col-6 p-5 ">
+    <div class="d-flex align-items-center h-100">
+      <%= simple_form_for(resource, as: resource_name, url: session_path(resource_name)) do |f| %>
+        <div class="form-inputs">
+          <%= f.input :email,
+                      autofocus: true,
+                      label: false,
+                      input_html: { class: 'contact-form-text-area form-contact', style:'width: 60%;', placeholder: 'EMAIL' },
+                      required: true  %>
+          <%= f.input :password,
+                      label: false,
+                      input_html: { class: 'contact-form-text-area form-contact', style:'width: 60%;', placeholder: 'PASSWORD' },
+                      required: true  %>
+          <%# <%= f.input :remember_me, as: :boolean if devise_mapping.rememberable? %>
+        </div>
+
+        <div class="form-actions">
+          <%= f.button :submit, "Log in", class: 'boton p-2', data: { bs_toggle: 'modal', bs_target: '#exampleModal' } %>
+        </div>
+      <% end %>
+    </div>
+  </div>
+</div>
