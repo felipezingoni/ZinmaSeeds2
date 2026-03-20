@@ -4,23 +4,25 @@
 }
 
 .navbar {
-  height: 108px;
+  height: 80px;
   box-shadow: 0px 4px 20px 2px rgba(208, 208, 208, 0.15);
 }
 
 .nav-letter {
-  color: rgba(127, 129, 109, 1);
+  color: #1E1E1C;
   font-size: 16px;
   text-align: center;
-  font-family: "Oakes Grotesk";
+  font-family: "Inter", sans-serif;
   font-weight: 400;
+  line-height: 24px;
+  text-transform: uppercase;
 }
 
 .nav2-link {
   display: inline-block;
   margin-block: 2px;
   text-decoration: none;
-  color:rgba(127, 129, 109, 1) ;
+  color:#1E1E1C;
   position: relative;
 }
 
@@ -45,6 +47,55 @@
 
 .nav2-link:hover {
   color:rgba(39, 38, 38, 0.634) ;
+}
+
+.nav-item-dropdown {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.nav-dropdown-menu {
+  display: none;
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+  position: fixed !important;
+  top: 80px;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100vw !important;
+  background-color: #1E1E1C;
+  border: none;
+  border-radius: 0;
+  height: 46px;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 48px;
+  z-index: 1000;
+
+  &.show {
+    display: flex !important;
+  }
+}
+
+.nav-dropdown-item {
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: #AFAFAF;
+  text-transform: uppercase;
+  padding: 8px 0;
+  background: transparent;
+  transition: color 0.2s ease;
+  text-decoration: none;
+  line-height: 22px;
+
+  &:hover {
+    background: transparent;
+    color: #ffffff;
+  }
 }
 
 .selector {
@@ -132,15 +183,27 @@
 }
 
 
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 991px) {
  .selector {
   display: none;
+ }
+
+ .nav-item {
+  // padding-top: 40px !important;
+  line-height: 12px;
+ }
+
+ .nav-item-dropdown {
+  display: flex;
+  align-items: flex-start;
+  position: relative;
+  flex-direction: column;
  }
  .down-navbar {
    z-index: 30;
    background-color: whitesmoke;
    position: absolute;
-   top: 108px;
+   top: 80px;
    left: 0;
    height: max-content;
    width: 100%;
@@ -149,9 +212,6 @@
  .burger {
    display: block;
  }
-//  .navbar-collapse {
-//     height: 398px;
-//  }
 
  .navbar-nav {
     font-size: 47px;
@@ -160,9 +220,43 @@
     background: whitesmoke;
     position: relative;
     margin-bottom: 30px;
+    gap: 24px;
+    padding-top:27px;
  }
  .nav-letter{
-   font-size: 26px;
+   font-size: 18px;
  }
 
+ .nav-dropdown-menu {
+   position: static !important;
+   width: 100% !important;
+   height: auto;
+   background-color: transparent;
+   flex-direction: column !important;
+   align-items: flex-start;
+   gap: 0;
+   padding: 4px 0 8px 16px;
+
+   &.show {
+     display: flex !important;
+     padding-left: 26px;
+     gap: 14px;
+   }
+ }
+
+ .nav-dropdown-item {
+   font-size: 16px;
+   font-weight: 400;
+   color: #1E1E1C;
+   padding: 10px 0;
+
+   &:hover {
+     color: rgba(39, 38, 38, 0.634);
+   }
+ }
+
+ .idhfe {
+   padding-top: 27px !important;
+   line-height: 12px;
+ }
 }

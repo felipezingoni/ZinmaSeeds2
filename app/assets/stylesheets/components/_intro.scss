@@ -1,19 +1,18 @@
 .intro {
-  background-color: var(--main-bg-color);
-  height: 472px;
+  background-color: #EDEBE6;
+  padding: 70px 0;
 }
 
 
 .title-zinma {
-  margin-top: 7%;
-  font-size: 60px;
-  // letter-spacing: 4px;
-  color: var(--main-font-color);
-  font-family: "Trump Gothic";
-  font-weight: bold;
-  position: relative;
+  font-size: 48px;
+  color: #1E1E1C;
+  font-family: "Bebas Neue", sans-serif;
+  line-height: 44px;
   width: max-content;
   place-content: center;
+  text-transform: uppercase;
+  width: 100%;
 }
 
 @keyframes typewriter {
@@ -29,12 +28,13 @@
 }
 
 .description-zinma {
-  color: rgba(165, 143, 115, 1);
+  color: #6A6A69;
   font-size: 16px;
-  padding-top: 3%;
-  padding-bottom: 7%;
-  font-family: "Oakes Grotesk" ;
+  line-height: 24px;
+  padding-top: 16px;
+  font-family: "Inter", sans-serif;
   font-weight: 400;
+  width: 100%;
 }
 
 .boton {

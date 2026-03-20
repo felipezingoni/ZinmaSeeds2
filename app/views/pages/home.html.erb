@@ -3,29 +3,38 @@
   <div class="intro">
     <div class="container">
         <div class="row">
-        <div class="col-12 col-md-12">
-            <h2 class="title-zinma">ZINMA SEEDS</h2>
-            <div class="col-sm-12 col-lg-5 " data-aos="fade-up">
+          <div class="col-12 col-md-4">
+            <h2 class="title-zinma"><%= t 'title-intro' %></h2>
+            <div class="" data-aos="fade-up">
               <p class="description-zinma" ><%= t 'description' %></p>
             </div>
-            <div class="boton-div">
-              <%= link_to t('boton'), contact_path, class:"boton" %>
+          </div>
+          <div class="col-12 col-md-8 d-flex" style="gap: 16px;">
+            <div class="d-flex flex-column w-100" data-aos="fade-up">
+              <div>
+                <%= image_tag("https://storage.googleapis.com/zinmaimages/alfalfa-cardhover_qt7xe2.svg", class:"rounded-4", alt:"bolsa de alfalfa", loading:"lazy") %>
+              </div>
+              <div class="d-flex justify-content-between align-items-center">
+                <h5><%= t 'Alfalfa' %></h5>
+                <%= image_tag("https://storage.googleapis.com/zinmaimages/arrow_circle_right.svg") %>
+              </div>
+            </div>
+            <div class="d-flex flex-column w-100" data-aos="fade-up">
+              <div>
+                <%= image_tag("https://storage.googleapis.com/zinmaimages/alfalfa-cardhover_qt7xe2.svg", class:"rounded-4", alt:"bolsa de sorgo", loading:"lazy") %>
+              </div>
+              <div class="d-flex justify-content-between align-items-center">
+                <h5><%= t 'Sorgo' %></h5>
+                <%= image_tag("https://storage.googleapis.com/zinmaimages/arrow_circle_right_orange.svg") %>
+              </div>
             </div>
           </div>
-      </div>
-    </div>
+        </div>
   </div>
 <% end %>
-  <div data-controller="loader">
-    <div class="loaders" >
-      <div class="loader-tadpole ">
-        <img src="https://storage.googleapis.com/zinmaimages/Zinma_full_color_ymgqie_1_1_xgboiv.webp" alt="Zinma Seeds Logo" style="width:100px;margin:0px;">
-      </div>
-    </div>
-  </div>
-  <%= render 'shared/video' %>
+
   <%= render 'shared/home-products' %>
-  <%= render 'shared/ensayo' %>
+  <%= render 'shared/boss' %>
 <div class="intro3">
   <div class="d-flex align-items-center justify-content-between" style="padding-top: 7%;">
     <div class="mx-5 toc">

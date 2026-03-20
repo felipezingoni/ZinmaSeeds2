@@ -1,90 +1,42 @@
-<div>
-  <h2 class="title-products mb-5"><%= t 'nuestros-productos' %></h2>
-  <div class="scroll">
-    <div class="menu">
-      <div>
-        <a href="/products#alfalfa" >
-          <div class="card133">
-          <div id="cast">
-                <%= image_tag("https://storage.googleapis.com/zinmaimages/alfalfa-cardhover_qt7xe2.svg",alt:"Bolsa de alfalfa" , id:"" ) %>
-                <div class="">
-                  <h3 class="card-wow1"><%= t ('Alfalfa') %></h3>
-                  <div class="d-flex card-wow ">
-                    <p  class="boton2 mx-3 m-2"><%= t 'conoce-pro' %></p>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="18" viewBox="0 0 48 18" fill="none">
-                      <path d="M0 9.99997H43.586L37.293 16.293L38.707 17.707L47.414 8.99997L38.707 0.292969L37.293 1.70697L43.586 7.99997H0V9.99997Z" fill="#A58F73"/>
-                    </svg>
-                  </div>
-                </div>
-            </div>
-          </div>
-        </a>
+<section class="home-products container py-5">
+  <h2 class="title-products mb-3"><%= t 'nuestros-productos' %></h2>
+
+  <div class="d-flex flex-column flex-lg-row justify-content-evenly align-items-center g-1 row">
+    <div class="col d-flex justify-content-center">
+      <div class="d-flex flex-row align-items-center justify-content-center circulew gap-2">
+        <%= image_tag("https://storage.googleapis.com/zinmaimages/Icons.svg") %>
+        <h6 class="nuestros-products"><%= t 'Alfalfa' %></h6>
       </div>
     </div>
-    <div class="menu">
-      <div>
-        <a href="/products#sorgo" >
-          <div class="card133sorgo">
-            <div id="cast">
-                  <%= image_tag("https://storage.googleapis.com/zinmaimages/sorgo-cardhover_oxs8bn.svg",alt:"Bolsa de Sorgo", id:"" ) %>
-                  <div class="">
-                    <h3 class="card-wow1"><%= t('Sorgo') %></h3>
-                    <div class="d-flex card-wow ">
-                      <p  class="boton2 mx-3 m-2"><%= t 'conoce-pro' %></p>
-                      <svg xmlns="http://www.w3.org/2000/svg" width="48" height="18" viewBox="0 0 48 18" fill="none">
-                        <path d="M0 9.99997H43.586L37.293 16.293L38.707 17.707L47.414 8.99997L38.707 0.292969L37.293 1.70697L43.586 7.99997H0V9.99997Z" fill="#A58F73"/>
-                      </svg>
-                    </div>
-                  </div>
-            </div>
-          </div>
-        </a>
+    <div class="col d-flex justify-content-center">
+      <div class="d-flex flex-row align-items-center justify-content-center circulew gap-2">
+        <%= image_tag("https://storage.googleapis.com/zinmaimages/Icons2.svg") %>
+        <h6 class="nuestros-products"><%= t 'Sorgo' %></h6>
       </div>
     </div>
-    <div class="menu">
-      <div>
-        <a href="/products#pasturas" >
-          <div class="card133pasturas">
-            <div id="cast">
-                  <%= image_tag("https://storage.googleapis.com/zinmaimages/pasturas-cardhover_mbtgto.svg",alt:"Bolsa de Pastura", id:"" ) %>
-                  <div class="">
-                    <h3 class="card-wow1"><%= t('Pasturas') %></h3>
-                    <div class="d-flex card-wow ">
-                      <p  class="boton2 mx-3 m-2"><%= t 'conoce-pro' %></p>
-                      <svg xmlns="http://www.w3.org/2000/svg" width="48" height="18" viewBox="0 0 48 18" fill="none">
-                        <path d="M0 9.99997H43.586L37.293 16.293L38.707 17.707L47.414 8.99997L38.707 0.292969L37.293 1.70697L43.586 7.99997H0V9.99997Z" fill="#A58F73"/>
-                      </svg>
-                    </div>
-                  </div>
-            </div>
-          </div>
-        </a>
+    <div class="col d-flex justify-content-center">
+      <div class="d-flex flex-row align-items-center justify-content-center circulew gap-2">
+        <%= image_tag("https://storage.googleapis.com/zinmaimages/Icons3.svg") %>
+        <h6 class="nuestros-products"><%= t 'Pasturas' %></h6>
       </div>
     </div>
-    <div class="menu">
-      <div>
-        <a href="/products#cultivos" >
-          <div class="card133cultivos">
-            <div id="cast">
-                  <%= image_tag("https://storage.googleapis.com/zinmaimages/cultivo-cardhover_ptbmjf.svg",alt:"Bolsa de Cultivo" , id:"" ) %>
-                  <div class="">
-                    <h3 class="card-wow1" style="left: 23%;font-size: 29px;"><%= t('Cultivos') %></h3>
-                    <div class="d-flex card-wow ">
-                      <p  class="boton2 mx-3 m-2"><%= t 'conoce-pro' %></p>
-                      <svg xmlns="http://www.w3.org/2000/svg" width="48" height="18" viewBox="0 0 48 18" fill="none">
-                        <path d="M0 9.99997H43.586L37.293 16.293L38.707 17.707L47.414 8.99997L38.707 0.292969L37.293 1.70697L43.586 7.99997H0V9.99997Z" fill="#A58F73"/>
-                      </svg>
-                    </div>
-                  </div>
-            </div>
-          </div>
-        </a>
+    <div class="col d-flex justify-content-center">
+      <div class="d-flex flex-row align-items-center justify-content-center circulew gap-2">
+        <%= image_tag("https://storage.googleapis.com/zinmaimages/Icons4.svg") %>
+        <h6 class="nuestros-products"><%= t 'Cultivos' %></h6>
+      </div>
+    </div>
+    <div class="col d-flex justify-content-center">
+      <div class="d-flex flex-row align-items-center justify-content-center circulew gap-2">
+        <%= image_tag("https://storage.googleapis.com/zinmaimages/Icons5.svg") %>
+        <h6 class="nuestros-products"><%= t 'Maiz' %></h6>
+      </div>
+    </div>
+    <div class="col d-flex justify-content-center">
+      <div class="d-flex flex-row align-items-center justify-content-center circulew gap-2">
+        <%= image_tag("https://storage.googleapis.com/zinmaimages/Icons6.svg") %>
+        <h6 class="nuestros-products"><%= t 'Girasol' %></h6>
       </div>
     </div>
   </div>
-  <div class="d-flex justify-content-center align-items-center mt-5" style="margin-bottom: 90px;">
-    <%= link_to products_path, remote: true do %>
-      <p class="boton2 btn-mx mx-3"><span><%= t 'conoce' %></span></p>
-    <% end %>
-  </div>
-</div>
+</section>

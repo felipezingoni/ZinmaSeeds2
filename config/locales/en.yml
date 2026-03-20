@@ -1,10 +1,11 @@
 en:
-  description: "Zinma Seeds is a company focused on the breeding, production, and marketing of forage seeds. We specialize in alfalfa, sorghum, cover crops and perennial grasses species including ryegrass and fescues. Our production locations include both the United States and Argentina, from which we supply the local and international markets."
+  title-intro: "Breeding Programs"
+  description: "Our international presence is supported by our production and storage facilities located in Spokane, Washington (USA), and Pergamino, Buenos Aires (Argentina)."
   boton: "Contact Us"
   nuestros-productos: "Our products"
   conoce-pro: "Learn more"
   conoce: "Learn about our products"
-  ensayo: "Sorghum trial in Pergamino, Buenos Aires."
+  alianza: "A strategic alliance"
   donde-estamos: "Where we are ?"
   donde-frase: "We are strategically located"
   desc-donde: "Our international presence is based on our main production facilities based in Spokane (WA) - USA and in Pergamino (BA) - Argentina, where we share seed production knowhow and our proprietary genetics between the two hemispheres"
@@ -70,6 +71,10 @@ en:
   primera-calida: "Premium quality products"
   rendimiento-com: "Proven performance"
 
+  Maiz: "Corn"
+
+  Girasol: "Sunflower"
+
   contact-title: "Contact"
   contactanos: "Contact Us"
 
@@ -85,3 +90,4 @@ en:
   productos: "Products"
   nosotros: "About us"
   contacto: "Contact"
+  servicios: "Services"

@@ -1,10 +1,11 @@
 es:
-  description: "Somos una empresa enfocada en el bredding, producción y marketing de semillas forrajeras. Especializándonos en especies como alfalfas, sorgos, cultivos de servicios y gramíneas perennes incluyendo rye grasses y festucas. Nuestras ubicaciones de producción se encuentran en Estados Unidos y Argentina, abasteciendo el mercado local e internacional."
+  title-intro: "Programas de mejoramiento"
+  description: "Nuestra proyección internacional se da gracias a las bases de producción y almacenamientoen Spokane (WA) – USA como en Pergamino (BA) – Argentina."
   boton: "Contactanos"
   nuestros-productos: "Nuestros Productos"
   conoce-pro: "Conocé más"
   conoce: "Conocé nuestros productos"
-  ensayo: "Ensayo de Sorgo en Pergamino, Buenos Aires."
+  alianza: "Una alianza estratégica"
   donde-estamos: "Dónde estamos"
   donde-frase: "Estamos ubicados estratégicamente"
   desc-donde: "Nuestra proyección internacional se da gracias a las bases de producción y almacenamientoen Spokane (WA) – USA como en Pergamino (BA) – Argentina, combinando producción, suministros y tecnologías entre los dos hemisferios."
@@ -74,6 +75,10 @@ es:
   primera-calida: "Productos de primera calidad"
   rendimiento-com: "Rendimiento comprobado"
 
+  Maiz: "Maiz"
+
+  Girasol: "Girasol"
+
   contact-title: "Contacto"
   contactanos: "Contactanos"
 
@@ -88,3 +93,4 @@ es:
   productos: "Productos"
   nosotros: "Nosotros"
   contacto: "Contacto"
+  servicios: "Servicios"
