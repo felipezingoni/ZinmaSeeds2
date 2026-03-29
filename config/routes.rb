@@ -15,6 +15,7 @@ Rails.application.routes.draw do
     resources :products, only: [:index, :show], param: :slug
 
     get 'about-us', to: 'pages#aboutus', as: :about_us
+    get 'servicios', to: 'pages#servicios', as: :servicios
     # get 'contact', to: 'pages#contact', as: :contact
     resources :contacts, only: [ :create]
     get 'contact', to: 'contacts#new', as: :contact

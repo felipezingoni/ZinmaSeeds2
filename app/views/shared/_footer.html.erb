@@ -1,31 +1,42 @@
-<div class="footer">
+<footer class="footer-new">
   <div class="container">
-    <div class="d-flex justify-content-center pt-5">
-      <%= image_tag "https://storage.googleapis.com/zinmaimages/Zinma_blanco_1_tv0iru%20(1).svg", alt:"Zinma seed logo white" %>
-    </div>
-    <div class="d-flex justify-content-center align-items-center align-content-center">
-        <%= link_to "Home", root_path, class:"footerhover text-white text-decoration-none" %>
-        <%= link_to t('productos'), products_path, class:"footerhover text-white text-decoration-none",  data: { remote: true } %>
-        <%= link_to t('nosotros'), about_us_path, class:"footerhover text-white text-decoration-none" %>
-        <%= link_to t('contacto'), contact_path, class:"footerhover text-white text-decoration-none" %>
-    </div>
-    <div class="d-flex justify-content-center align-items-center align-content-center m-4">
-      <div class="icon-circule">
-        <%= link_to "https://www.instagram.com/zinma_seeds", target:"_blank" do%>
-          <%= image_tag "https://storage.googleapis.com/zinmaimages/ant-design_instagram-filled_opccx8.svg", class:"icon-redes" %>
+    <div class="footer-inner">
+
+      <div class="footer-links">
+        <div class="footer-col">
+          <%= link_to "Home", root_path, class: "footer-link" %>
+          <%= link_to t('productos'), products_path, class: "footer-link" %>
+        </div>
+        <div class="footer-col">
+          <%= link_to t('nosotros'), about_us_path, class: "footer-link" %>
+          <%= link_to t('contacto'), contact_path, class: "footer-link" %>
+        </div>
+      </div>
+
+      <div class="footer-logos">
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/CSBC-sello-socio-01_1_cxdl7j.png", alt:"Socio", class:"footer-socio" %>
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/Zinma_blanco_1_tv0iru%20(1).svg", alt:"Zinma Seeds", class:"footer-logo" %>
+      </div>
+
+      <div class="footer-social">
+        <%= link_to "https://www.linkedin.com/company/zinmaseeds/", target: "_blank" do %>
+          <%= image_tag "https://storage.googleapis.com/zinmaimages/akar-icons_linkedin-fill_wb6l9y%20(1).svg", alt:"LinkedIn", class:"footer-social-icon" %>
+        <% end %>
+        <%= link_to "https://www.youtube.com", target: "_blank" do %>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M23.5 6.5C23.5 6.5 23.25 4.75 22.5 4C21.6 3.05 20.6 3.05 20.1 3C16.85 2.75 12 2.75 12 2.75C12 2.75 7.15 2.75 3.9 3C3.4 3.05 2.4 3.05 1.5 4C0.75 4.75 0.5 6.5 0.5 6.5S0.25 8.55 0.25 10.6V12.5C0.25 14.55 0.5 16.6 0.5 16.6C0.5 16.6 0.75 18.35 1.5 19.1C2.4 20.05 3.6 20 4.15 20.1C6.25 20.3 12 20.35 12 20.35C12 20.35 16.85 20.35 20.1 20.05C20.6 20 21.6 20 22.5 19.05C23.25 18.3 23.5 16.55 23.5 16.55C23.5 16.55 23.75 14.5 23.75 12.45V10.55C23.75 8.5 23.5 6.5 23.5 6.5ZM9.75 15.25V8L16.25 11.65L9.75 15.25Z" fill="white"/>
+          </svg>
+        <% end %>
+        <%= link_to "https://www.instagram.com/zinma_seeds", target: "_blank" do %>
+          <%= image_tag "https://storage.googleapis.com/zinmaimages/ant-design_instagram-filled_opccx8.svg", alt:"Instagram", class:"footer-social-icon" %>
         <% end %>
       </div>
-      <div class="icon-circule">
-        <%= link_to "https://www.linkedin.com/company/zinmaseeds/", target:"_blank" do %>
-          <%= image_tag "https://storage.googleapis.com/zinmaimages/akar-icons_linkedin-fill_wb6l9y%20(1).svg", class:"icon-redes" %>
-        <% end %>
-      </div>
+
     </div>
-    <div class="d-flex justify-content-center border-bottom pb-4">
-      <%= image_tag "https://storage.googleapis.com/zinmaimages/CSBC-sello-socio-01_1_cxdl7j.png", style:"width:50px;" %>
-    </div>
-    <div class="d-flex justify-content-center p-4">
-      <p class="text-white zinma-foot">2024 Zinma Seeds Company, Inc.</p>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">© Zinma Seeds Company, Inc.</p>
+      <a href="mailto:info@zinmaseeds.com" class="footer-email">info@zinmaseeds.com</a>
     </div>
   </div>
-</div>
+</footer>

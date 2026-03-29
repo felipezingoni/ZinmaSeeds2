@@ -1,0 +1,806 @@
+// ─── HERO ───────────────────────────────────────────────────────────────────
+.hero-section {
+  position: relative;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.hero-swiper {
+  height: 90vh;
+  @media (max-width: 768px) { height: 60vh; }
+}
+
+.hero-slide-bg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+// Bags overlay — posiciones basadas en Figma (hero 1440×900)
+.hero-bags-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+@keyframes bagFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-bag-item {
+  position: absolute;
+  bottom: 80px;
+  width: auto;
+  object-fit: contain;
+  opacity: 0;
+  animation: bagFadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+// Pirámide sutil — diferencia de ~10px entre niveles, bolsas más juntas
+//               externas   medias   centro
+// bottom:         70px      80px     90px
+// height:         17vw      18vw     19vw
+
+.hero-bag-5 { left: 12%;   height: 23vw; max-height: 390px; bottom: 174px; z-index: 2; animation-delay: 0.1s; }
+.hero-bag-4 { left: 21%;   height: 25vw; max-height: 390px; bottom: 186px; z-index: 4; animation-delay: 0.2s; }
+.hero-bag-3 { left: 36%;   height: 23vw; max-height: 390px; bottom: 216px; z-index: 5; animation-delay: 0.3s; }
+.hero-bag-2 { left: 48%;   height: 24vw; max-height: 390px; bottom: 201px; z-index: 6; animation-delay: 0.4s; }
+.hero-bag-8 { left: 54%;   height: 23vw; max-height: 390px; bottom: 196px; z-index: 3; animation-delay: 0.5s; }
+.hero-bag-9 { left: 70%;   height: 19vw; max-height: 390px; bottom: 199px; z-index: 1; animation-delay: 0.6s; }
+
+// ── Slide 1 bolsas — altura reducida (laptop / ventana sin maximizar) ────────
+@media (max-height: 720px) {
+  .hero-bag-5 { bottom: 130px; height: 20vw; max-height: 290px; }
+  .hero-bag-4 { bottom: 138px; height: 22vw; max-height: 290px; }
+  .hero-bag-3 { bottom: 158px; height: 20vw; max-height: 290px; }
+  .hero-bag-2 { bottom: 148px; height: 21vw; max-height: 290px; }
+  .hero-bag-8 { bottom: 144px; height: 20vw; max-height: 290px; }
+  .hero-bag-9 { bottom: 146px; height: 17vw; max-height: 290px; }
+}
+
+// ── Slide 1 bolsas — altura muy pequeña (landscape mobile) ──────────────────
+@media (max-height: 500px) {
+  .hero-bag-5 { bottom: 68px; height: 17vw; max-height: 180px; }
+  .hero-bag-4 { bottom: 74px; height: 19vw; max-height: 180px; }
+  .hero-bag-3 { bottom: 88px; height: 17vw; max-height: 180px; }
+  .hero-bag-2 { bottom: 80px; height: 18vw; max-height: 180px; }
+  .hero-bag-8 { bottom: 77px; height: 17vw; max-height: 180px; }
+  .hero-bag-9 { bottom: 78px; height: 14vw; max-height: 180px; }
+}
+
+@media (max-width: 768px) {
+  .hero-bags-overlay { display: none; }
+}
+
+// ─── HERO SLIDE 2 — ALFALFA ──────────────────────────────────────────────────
+// Todas las posiciones son % relativas al frame 1440×900 del Figma
+.hero-slide-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 0;
+}
+
+.hero-slide--alfalfa {
+  position: relative;
+
+  // Bag: x=259/1440=18%, y=202/900=22.4%, h=558/900=62%
+  .hero-s2-bag {
+    left: 18%;
+    top: 22.4%;
+    bottom: auto;
+    height: 55%;
+    z-index: 3;
+    animation-delay: 0.15s;
+  }
+
+  // "ALPHATEC": x=609/1440=42.3%, y=348/900=38.7%, font=192/1440*100=13.3vw
+  .hero-s2-brand {
+    position: absolute;
+    left: 40.3%;
+    top: 36.7%;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: unquote("min(192.2413px, 21.4vh)");
+    font-weight: 400;
+    letter-spacing: 0px;
+    color: #ffffff;
+    line-height: 1;
+    margin: 0;
+    white-space: nowrap;
+    z-index: 2;
+    opacity: 0;
+    animation: bagFadeUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.3s forwards;
+  }
+
+  // Blue accent: x=465/1440=32.3%, y=501/900=55.7%, w=60px, h=32px
+  .hero-s2-blue-accent {
+    position: absolute;
+    left: 33.3%;
+    top: 58.7%;
+    width: 47.3%;
+    height: 12px;
+    background: linear-gradient(90deg, #4FCAF9, #0092CB, #034C68);
+    z-index: 2;
+    opacity: 0;
+    animation: bagFadeUp 0.6s ease 0.45s forwards;
+  }
+
+
+  // "Alfalfa Premium": x=907/1440=63%, y=566/900=62.9%, font=48/1440*100=3.3vw
+  .hero-s2-subtitle {
+    position: absolute;
+    left: 62%;
+    top: 62.9%;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 3.3vw;
+    font-weight: 400;
+    color: #ffffff;
+    line-height: 1;
+    margin: 0;
+    white-space: nowrap;
+    z-index: 2;
+    opacity: 0;
+    animation: bagFadeUp 0.6s ease 0.55s forwards;
+  }
+
+  // "saber más" button: x=1049/1440=72.8%, y=630/900=70%
+  .hero-s2-btn {
+    position: absolute;
+    left: 71.5%;
+    top: 72%;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #ffffff;
+    text-decoration: none;
+    text-transform: uppercase;
+    line-height: 22px;
+    border: 1px solid #ffffff;
+    padding: 8px 16px;
+    border-radius: 100px;
+    z-index: 2;
+    opacity: 0;
+    animation: bagFadeUp 0.6s ease 0.65s forwards;
+    transition: background 0.2s ease, color 0.2s ease;
+
+    &:hover {
+      background: #f9f9f923;
+      color: #ebebeb;
+    }
+  }
+
+  // ── altura reducida (laptop / ventana sin maximizar) ──────────────────────
+  @media (max-height: 720px) {
+    .hero-s2-bag      { height: 46%; top: 18%; }
+    .hero-s2-brand    { top: 30%; }
+    .hero-s2-blue-accent { top: 54%; }
+    .hero-s2-subtitle { top: 59%; }
+    .hero-s2-btn      { top: 69%; }
+  }
+
+  // ── altura muy pequeña (landscape mobile / ~500px) ─────────────────────
+  @media (max-height: 500px) {
+    .hero-s2-bag      { height: 36%; top: 8%; }
+    .hero-s2-brand    { top: 18%; }
+    .hero-s2-blue-accent { display: none; }
+    .hero-s2-subtitle { top: 52%; }
+    .hero-s2-btn      { top: 66%; }
+  }
+
+  // ── ancho pequeño (móvil portrait) ──────────────────────────────────────
+  @media (max-width: 768px) {
+    .hero-s2-bag      { height: 40%; left: 5%; }
+    .hero-s2-brand    { font-size: 18vw; left: 35%; top: 35%; }
+    .hero-s2-blue-accent { display: none; }
+    .hero-s2-separator   { display: none; }
+    .hero-s2-subtitle { font-size: 6vw; left: 35%; top: 60%; }
+    .hero-s2-btn      { left: 35%; top: 72%; font-size: 14px; padding: 7px 18px; }
+  }
+}
+
+// ─── HERO SLIDE 3 — INTERNACIONAL ────────────────────────────────────────────
+// Posiciones basadas en Figma (1440×900): todos alineados a la izquierda
+.hero-slide--internacional {
+  position: relative;
+
+  // "DE ARGENTINA Y ESTADOS UNIDOS AL MUNDO." — Inter 16px, top=169/900=18.8%
+  .hero-s3-eyebrow {
+    position: absolute;
+    left: 3.5%;
+    top: 18.8%;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #ffffff;
+    margin: 0;
+    white-space: nowrap;
+    z-index: 2;
+    opacity: 0;
+    animation: bagFadeUp 0.7s ease 0.1s forwards;
+  }
+
+  // "PROYECCIÓN INTERNACIONAL" — Bebas Neue 140px, top=208/900=23.1%
+  .hero-s3-headline {
+    position: absolute;
+    left: 3.2%;
+    top: 23.1%;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: unquote("min(9.7vw, 16vh)");
+    font-weight: 400;
+    color: #ffffff;
+    line-height: 0.95;
+    margin: 0;
+    z-index: 2;
+    opacity: 0;
+    animation: bagFadeUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.2s forwards;
+  }
+
+  // Body text — Inter 16px w400, top=440/900=48.9%, width=490/1440=34%
+  .hero-s3-body {
+    position: absolute;
+    left: 3.2%;
+    top: 53.9%;
+    width: 34%;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #ffffff;
+    line-height: 24px;
+    margin: 0;
+    z-index: 2;
+    opacity: 0;
+    animation: bagFadeUp 0.7s ease 0.35s forwards;
+  }
+
+  // "sobre nosotros" button — Inter 16px w700, top=721/900=80.1%
+  .hero-s3-btn {
+    position: absolute;
+    left: 3.5%;
+    top: 66.1%;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #ffffff;
+    text-decoration: none;
+    text-transform: uppercase;
+    line-height: 22px;
+    border: 1px solid #ffffff;
+    padding: 8px 16px;
+    border-radius: 100px;
+    z-index: 2;
+    opacity: 0;
+    animation: bagFadeUp 0.6s ease 0.5s forwards;
+    transition: background 0.2s ease, color 0.2s ease;
+
+    &:hover {
+      background: #f9f9f923;
+      color: #ebebeb;
+    }
+  }
+
+  // ── altura reducida (laptop pequeño / ventana sin maximizar) ───────────────
+  @media (max-height: 720px) {
+    .hero-s3-headline { font-size: unquote("min(9.7vw, 11.5vh)"); }
+    .hero-s3-body     { top: 60%; font-size: 14px; line-height: 20px; }
+    .hero-s3-btn      { top: 77%; }
+  }
+
+  // ── altura muy pequeña (landscape mobile / ~500px) ──────────────────────
+  @media (max-height: 500px) {
+    .hero-s3-eyebrow  { top: 10%; font-size: 11px; }
+    .hero-s3-headline { top: 16%; font-size: unquote("min(9.7vw, 9vh)"); }
+    .hero-s3-body     { display: none; }
+    .hero-s3-btn      { top: 68%; }
+  }
+
+  // ── ancho pequeño (móvil portrait) ──────────────────────────────────────
+  @media (max-width: 768px) {
+    .hero-s3-eyebrow  { font-size: 12px; white-space: normal; width: 85%; }
+    .hero-s3-headline { font-size: 18vw; }
+    .hero-s3-body     { width: 85%; top: 55%; }
+    .hero-s3-btn      { top: 82%; }
+  }
+}
+
+.hero-products-row {
+  position: absolute;
+  bottom: 20%;
+  left: 0;
+  right: 0;
+  border-top: 1px solid #e0ddd800;
+  background-color: #faf8f5;
+  z-index: 1;
+  padding: 20px 0;
+  @media (max-height: 720px) { padding: 12px 0; bottom: 16%; }
+  @media (max-height: 500px) { padding: 8px 0;  bottom: 10%; }
+}
+
+.hero-products-names {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 26px;
+  flex-wrap: wrap;
+  @media (max-width: 768px) { gap: 12px; }
+}
+
+.hero-product-name {
+  a {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 25px;
+    font-weight: 400;
+    color: #1e1e1c;
+    text-decoration: none;
+    line-height: 33.6px;
+    transition: opacity 0.2s ease;
+    &:hover { opacity: 0.6; }
+  }
+  @media (max-width: 768px) {
+    a { font-size: 18px; }
+  }
+}
+
+.hero-separator {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 28px;
+  color: #d0cdc8;
+  @media (max-width: 768px) { font-size: 18px; }
+}
+
+.hero-pagination {
+  position: absolute;
+  bottom: 85px !important;
+  z-index: 20;
+
+  .swiper-pagination-bullet {
+    width: 10px;
+    height: 10px;
+    background-color: #aeaeae;
+    opacity: 1;
+  }
+  .swiper-pagination-bullet-active {
+    background-color: #1e1e1c;
+  }
+}
+
+// ─── PROGRAMAS DE MEJORAMIENTO ──────────────────────────────────────────────
+.programas-section {
+  background-color: #edebe6;
+  padding: 80px 0;
+}
+
+.programas-inner {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  @media (max-width: 991px) {
+    flex-direction: column;
+    gap: 40px;
+  }
+}
+
+.programas-text {
+  flex: 0 0 320px;
+  @media (max-width: 991px) { flex: none; width: 100%; }
+}
+
+.programas-titulo {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 48px;
+  font-weight: 400;
+  color: #1e1e1c;
+  line-height: 44px;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.programas-desc {
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #696969;
+  line-height: 24px;
+  margin-bottom: 0;
+}
+
+.programas-images {
+  flex: 1;
+  display: flex;
+  gap: 24px;
+  @media (max-width: 576px) { gap: 12px; }
+}
+
+.programas-img-card {
+  flex: 1;
+  background-color: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  transition: box-shadow 0.2s ease;
+
+  &:hover {
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    text-decoration: none;
+  }
+}
+
+.programas-img-area {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 24px 0;
+  min-height: 0;
+}
+
+.programas-img {
+  width: 100%;
+  max-height: 320px;
+  object-fit: contain;
+}
+
+.programas-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+}
+
+.programas-img-label {
+  font-family: "Inter", sans-serif;
+  font-size: 24px;
+  font-weight: 500;
+  color: #1e1e1c;
+  line-height: 1;
+  margin-bottom: 0;
+}
+
+.programas-ver-mas {
+  display: none;
+  align-items: center;
+  gap: 4px;
+  @media (max-width: 576px) { display: flex; }
+}
+
+.programas-ver-mas-text {
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.programas-arrow {
+  flex-shrink: 0;
+  &--desktop {
+    display: block;
+    @media (max-width: 576px) { display: none; }
+  }
+}
+
+// ─── NUESTROS PRODUCTOS ─────────────────────────────────────────────────────
+.home-products-section {
+  background-color: #edebe6;
+  padding: 32px 0 48px;
+}
+
+.home-products-titulo {
+  font-family: "Inter", sans-serif;
+  font-size: 24px;
+  font-weight: 500;
+  color: #1e1e1c;
+  line-height: 30px;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.home-products-grid {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.home-product-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #ffffff;
+  border: 1px solid #edebe6;
+  border-radius: 48px;
+  padding: 12px 24px;
+  text-decoration: none;
+  transition: box-shadow 0.2s ease;
+  white-space: nowrap;
+
+  &:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  }
+
+  img { width: 28px; height: 28px; object-fit: contain; }
+}
+
+.home-product-name {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 28px;
+  font-weight: 400;
+  color: #1e1e1c;
+  line-height: 1;
+}
+
+// ─── BOSS / ALIANZA ─────────────────────────────────────────────────────────
+.boss-section {
+  background-image: url("https://storage.googleapis.com/zinmaimages/alianza.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 627px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0 80px;
+  position: relative;
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.35);
+    border-radius: 0;
+  }
+
+  @media (max-width: 768px) {
+    height: auto;
+    padding: 60px 24px;
+    justify-content: center;
+  }
+}
+
+.boss-inner {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  @media (max-width: 768px) { align-items: center; text-align: center; }
+}
+
+.boss-alianza {
+  font-family: "Inter", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  color: #ffffff;
+  line-height: 30px;
+  margin-bottom: 8px;
+}
+
+.boss-nombres {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 64px;
+  font-weight: 400;
+  color: #ffffff;
+  line-height: 0.85;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+}
+
+.boss-border {
+  width: 373px;
+  border: 2px solid transparent;
+  border-image-source: linear-gradient(90deg, #CE1A20 0%, #EE7515 32.69%, #667500 62.5%, #0092CB 100%);
+  border-image-slice: 1;
+  margin-bottom: 24px;
+  @media (max-width: 576px) { width: 100%; }
+}
+
+.boss-btn {
+  display: inline-block;
+  background-color: #ffffff;
+  color: #1e1e1c;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 10px 24px;
+  border-radius: 100px;
+  transition: background-color 0.2s ease;
+
+  &:hover {
+    background-color: #e8e8e8;
+    color: #1e1e1c;
+  }
+}
+
+// ─── VIDEO ───────────────────────────────────────────────────────────────────
+.video-section {
+  width: 100%;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.video-fullwidth {
+  width: 100%;
+  height: 800px;
+  object-fit: cover;
+  display: block;
+  @media (max-width: 768px) { height: 300px; }
+}
+
+// ─── DÓNDE ESTAMOS ──────────────────────────────────────────────────────────
+.donde-section {
+  background-color: #ffffff;
+  padding: 80px 0;
+}
+
+.donde-inner {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  @media (max-width: 991px) {
+    flex-direction: column;
+    gap: 40px;
+  }
+}
+
+.donde-text {
+  flex: 0 0 370px;
+  @media (max-width: 991px) { flex: none; width: 100%; }
+}
+
+.donde-titulo {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 64px;
+  font-weight: 400;
+  color: #1e1e1c;
+  line-height: 84px;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+}
+
+.donde-desc-new {
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #6a6a69;
+  line-height: 24px;
+  margin-bottom: 32px;
+}
+
+.donde-btn {
+  display: inline-block;
+  background-color: transparent;
+  color: #1e1e1c;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+  text-transform: uppercase;
+  border: 2px solid #1e1e1c;
+  padding: 10px 24px;
+  border-radius: 100px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+
+  &:hover {
+    background-color: #1e1e1c;
+    color: #ffffff;
+  }
+}
+
+.donde-map {
+  flex: 1;
+  min-height: 400px;
+  @media (max-width: 991px) { width: 100%; }
+}
+
+// ─── FOOTER ──────────────────────────────────────────────────────────────────
+.footer-new {
+  background-color: #1e1e1c;
+  padding: 60px 0 32px;
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 48px;
+  @media (max-width: 768px) {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 32px;
+  }
+}
+
+.footer-links {
+  display: flex;
+  gap: 48px;
+  @media (max-width: 576px) { gap: 32px; }
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-link {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 38px;
+  font-weight: 400;
+  color: #ffffff;
+  text-decoration: none;
+  line-height: 1;
+  text-transform: uppercase;
+  transition: opacity 0.2s ease;
+  &:hover { opacity: 0.7; color: #ffffff; }
+}
+
+.footer-logos {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.footer-socio {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+
+.footer-logo {
+  height: 40px;
+  width: auto;
+}
+
+.footer-social {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.footer-social-icon {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  @media (max-width: 576px) {
+    flex-direction: column;
+    gap: 8px;
+    align-items: flex-start;
+  }
+}
+
+.footer-copy {
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #696969;
+  margin-bottom: 0;
+}
+
+.footer-email {
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #ffffff;
+  text-decoration: none;
+  &:hover { opacity: 0.7; }
+}

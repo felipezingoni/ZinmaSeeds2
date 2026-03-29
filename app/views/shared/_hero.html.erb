@@ -1,0 +1,115 @@
+<link href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css" rel="stylesheet">
+
+<section class="hero-section">
+  <div class="swiper hero-swiper">
+    <div class="swiper-wrapper">
+
+      <%# ── Slide 1 ── %>
+      <div class="swiper-slide">
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/Home%201_desktop.png",
+            alt: "Zinma Seeds",
+            class: "hero-slide-bg" %>
+        <div class="hero-bags-overlay">
+          <%= image_tag "https://storage.googleapis.com/zinmaimages/image%209.png", alt:"", class:"hero-bag-item hero-bag-9" %>
+          <%= image_tag "https://storage.googleapis.com/zinmaimages/image%205.png", alt:"", class:"hero-bag-item hero-bag-5" %>
+          <%= image_tag "https://storage.googleapis.com/zinmaimages/image%208.png", alt:"", class:"hero-bag-item hero-bag-8" %>
+          <%= image_tag "https://storage.googleapis.com/zinmaimages/image%204.png", alt:"", class:"hero-bag-item hero-bag-4" %>
+          <%= image_tag "https://storage.googleapis.com/zinmaimages/image%203.png", alt:"", class:"hero-bag-item hero-bag-3" %>
+          <%= image_tag "https://storage.googleapis.com/zinmaimages/image%202.png", alt:"", class:"hero-bag-item hero-bag-2" %>
+        </div>
+         <div class="hero-products-row">
+            <div class="container">
+              <div class="hero-products-names">
+                <span class="hero-product-name"><%= link_to t('Cultivos'), products_path + "#cultivos" %></span>
+                <span class="hero-separator">|</span>
+                <span class="hero-product-name"><%= link_to t('Pasturas'), products_path + "#pasturas" %></span>
+                <span class="hero-separator">|</span>
+                <span class="hero-product-name"><%= link_to t('Alfalfa'), products_path + "#alfalfa" %></span>
+                <span class="hero-separator">|</span>
+                <span class="hero-product-name"><%= link_to t('Sorgo'), products_path + "#sorgo" %></span>
+                <span class="hero-separator">|</span>
+                <span class="hero-product-name"><%= link_to t('Maiz'), "#" %></span>
+                <span class="hero-separator">|</span>
+                <span class="hero-product-name"><%= link_to t('Girasol'), "#" %></span>
+              </div>
+            </div>
+          </div>
+      </div>
+
+      ── Slide 2 — Alfalfa ──
+      <div class="swiper-slide hero-slide--alfalfa">
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/Hero.png",
+            alt: "Alfalfa",
+            class: "hero-slide-bg" %>
+        <div class="hero-slide-overlay"></div>
+
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/image%203.png",
+            alt: "Alfalfa",
+            class: "hero-s2-bag hero-bag-item" %>
+
+        <h1 class="hero-s2-brand">ALPHATEC</h1>
+
+        <div class="hero-s2-blue-accent"></div>
+
+
+        <p class="hero-s2-subtitle">Alfalfa Premium</p>
+
+        <%= link_to "saber más", products_path + "#alfalfa", class: "hero-s2-btn" %>
+      </div>
+
+      <%# ── Slide 3 — Internacional ── %>
+      <div class="swiper-slide hero-slide--internacional">
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/Hero3.png",
+            alt: "Proyección Internacional",
+            class: "hero-slide-bg" %>
+        <div class="hero-slide-overlay"></div>
+
+        <p class="hero-s3-eyebrow">De Argentina y Estados Unidos al mundo.</p>
+        <h1 class="hero-s3-headline">PROYECCIÓN<br>INTERNACIONAL</h1>
+        <p class="hero-s3-body">Gracias a nuestras bases de producción y almacenamiento en Estados Unidos y Argentina, somos grandes exportadores de cultivos como Vicia, Raigras, Triticale, Lotus, Sorgo, Alfalfa, etc.</p>
+        <%= link_to "sobre nosotros", about_us_path, class: "hero-s3-btn" %>
+      </div>
+
+    </div>
+
+    <div class="swiper-pagination hero-pagination"></div>
+  </div>
+
+
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+<script>
+  (function () {
+    var heroSwiper = null;
+
+    function triggerBagAnimation(slide) {
+      var bags = slide.querySelectorAll(".hero-bag-item");
+      bags.forEach(function (bag) {
+        bag.style.animation = "none";
+        bag.offsetHeight; // reflow
+        bag.style.animation = "";
+      });
+    }
+
+    function initHero() {
+      if (!document.querySelector(".hero-swiper")) return;
+      if (heroSwiper) { heroSwiper.destroy(true, true); }
+      heroSwiper = new Swiper(".hero-swiper", {
+        slidesPerView: 1,
+        loop: true,
+        effect: "fade",
+        fadeEffect: { crossFade: true },
+        speed: 1200,
+        autoplay: { delay: 5000, disableOnInteraction: false },
+        pagination: { el: ".hero-pagination", clickable: true },
+        on: {
+          slideChangeTransitionStart: function () {
+            triggerBagAnimation(this.slides[this.activeIndex]);
+          }
+        }
+      });
+    }
+    document.addEventListener("turbolinks:load", initHero);
+  })();
+</script>
