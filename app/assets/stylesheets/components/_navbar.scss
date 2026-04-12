@@ -54,19 +54,21 @@
 // Botón CONTACTO pill
 .btn-contacto-nav {
   display: inline-block;
-  background-color: #1e1e1c;
-  color: #ffffff;
+  background-color: transparent;
+  color: #1e1e1c;
   font-family: "Inter", sans-serif;
-  font-size: 16px;
-  font-weight: 700;
+  font-size: 14px;
+  font-weight: 600;
   text-transform: uppercase;
+  letter-spacing: 0.08em;
   text-decoration: none;
-  padding: 10px 24px;
+  padding: 9px 22px;
   border-radius: 100px;
-  transition: background-color 0.2s ease;
+  border: 1.5px solid #1e1e1c;
+  transition: background-color 0.25s ease, color 0.25s ease;
 
   &:hover {
-    background-color: #3a3a38;
+    background-color: #1e1e1c;
     color: #ffffff;
   }
 }
@@ -125,32 +127,37 @@
 }
 
 .selector {
-  height: 50px;
+  height: auto;
+  position: relative;
 }
 
 .selectField {
-  width: 92px;
-  height: 61px;
-  padding: 11px;
-  margin-bottom: 10px;
+  width: auto;
+  height: auto;
+  padding: 6px 8px;
+  margin-bottom: 0;
   box-sizing: border-box;
-  border-radius: 5px;
-  text-align: center;
+  border-radius: 8px;
   display: flex;
-  align-content: center;
-  justify-content: space-between;
-  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  align-items: center;
+  gap: 4px;
+  transition: background-color 0.2s ease;
   cursor: pointer;
+
+  img { width: 24px; height: 24px; border-radius: 50%; object-fit: cover; }
+
+  #selectText img { width: 14px; height: 14px; opacity: 0.5; }
 }
+
 .selectField.active,
 .selectField:hover {
-  background-color: #f8f6f45b;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  background-color: rgba(0,0,0,0.05);
+  box-shadow: none;
 }
 
 .selectField:active {
-  background-color: #e0e0e0;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  background-color: rgba(0,0,0,0.08);
+  box-shadow: none;
   animation: clickAnimation 0.2s ease;
 }
 
@@ -174,23 +181,29 @@
 }
 
 .list {
-    width: 70px;
-    background: #eeeeeec9;
-    border-radius: 5px;
+    width: 56px;
+    background: #ffffff;
+    border-radius: 8px;
     overflow: hidden;
     text-align: center;
-    padding: 0;
-    box-shadow: 1px 1px 2px #d6d6d6;
-    z-index: 4;
-    position: relative;
+    padding: 4px 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    z-index: 100;
+    position: absolute;
+    top: calc(100% + 6px);
+    right: 0;
 }
 
 .options {
   width: 100%;
-  padding: 15px;
+  padding: 8px;
   list-style: none;
   cursor: pointer;
   box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+
+  img { width: 24px; height: 24px; border-radius: 50%; object-fit: cover; }
 }
 
 .options:hover {

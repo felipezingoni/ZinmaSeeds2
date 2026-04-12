@@ -6,39 +6,39 @@
         <p class="programas-desc"><%= t 'programas-desc' %></p>
       </div>
       <div class="programas-images">
-        <%= link_to products_path + "#alfalfa", class: "programas-img-card" do %>
+        <%= link_to products_path + "#alfalfa", class: "programas-img-card programas-img-card--alfalfa" do %>
           <div class="programas-img-area">
-            <%= image_tag "https://storage.googleapis.com/zinmaimages/alfalfa-cardhover_qt7xe2.svg", alt:"Alfalfa", class:"programas-img" %>
+            <%= image_tag "https://storage.googleapis.com/zinmaimages/Frame%201244833473.png", alt:"Alfalfa", class:"programas-img-bg" %>
+            <%= image_tag "https://storage.googleapis.com/zinmaimages/alfalfa-zinma.png", alt:"Alfalfa Zinma", class:"programas-img", data: { controller: "reveal", reveal_delay: "0.1" } %>
           </div>
           <div class="programas-card-bottom">
             <span class="programas-img-label"><%= t 'Alfalfa' %></span>
-            <div class="programas-ver-mas">
-              <span class="programas-ver-mas-text" style="color:#0092CB;">Ver más</span>
-              <svg class="programas-arrow" width="32" height="32" viewBox="0 0 24 24" fill="#0092CB" xmlns="http://www.w3.org/2000/svg">
-                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 7h4v3l4-4-4-4v3H7v2h4z"/>
-              </svg>
+            <div class="programas-arrow-wrapper">
+              <span class="programas-ver-mas-label">VER MÁS</span>
+              <div class="programas-arrow-circle">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
             </div>
-            <svg class="programas-arrow programas-arrow--desktop" width="32" height="32" viewBox="0 0 24 24" fill="#0092CB" xmlns="http://www.w3.org/2000/svg">
-              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 7h4v3l4-4-4-4v3H7v2h4z"/>
-            </svg>
           </div>
         <% end %>
 
-        <%= link_to products_path + "#sorgo", class: "programas-img-card" do %>
+        <%= link_to products_path + "#sorgo", class: "programas-img-card programas-img-card--sorgo" do %>
           <div class="programas-img-area">
-            <%= image_tag "https://storage.googleapis.com/zinmaimages/sorgo-cardhover_oxs8bn.svg", alt:"Sorgo", class:"programas-img" %>
+            <%= image_tag "https://storage.googleapis.com/zinmaimages/xorgo.png", alt:"Sorgo", class:"programas-img-bg" %>
+            <%= image_tag "https://storage.googleapis.com/zinmaimages/sorgo-zinma.png", alt:"Sorgo Zinma", class:"programas-img", data: { controller: "reveal", reveal_delay: "0.25" } %>
           </div>
           <div class="programas-card-bottom">
             <span class="programas-img-label"><%= t 'Sorgo' %></span>
-            <div class="programas-ver-mas">
-              <span class="programas-ver-mas-text" style="color:#EE7515;">Ver más</span>
-              <svg class="programas-arrow" width="32" height="32" viewBox="0 0 24 24" fill="#EE7515" xmlns="http://www.w3.org/2000/svg">
-                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 7h4v3l4-4-4-4v3H7v2h4z"/>
-              </svg>
+            <div class="programas-arrow-wrapper">
+              <span class="programas-ver-mas-label">VER MÁS</span>
+              <div class="programas-arrow-circle">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
             </div>
-            <svg class="programas-arrow programas-arrow--desktop" width="32" height="32" viewBox="0 0 24 24" fill="#EE7515" xmlns="http://www.w3.org/2000/svg">
-              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 7h4v3l4-4-4-4v3H7v2h4z"/>
-            </svg>
           </div>
         <% end %>
       </div>

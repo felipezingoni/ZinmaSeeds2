@@ -27,9 +27,6 @@
           <li class="nav-item px-4">
             <%= link_to t('nosotros'), about_us_path, class: "nav-letter nav2-link" %>
           </li>
-          <li class="nav-item px-4 d-none d-lg-block">
-            <%= link_to t('contacto'), contact_path, class: "btn-contacto-nav" %>
-          </li>
           <li class="nav-item px-4 d-lg-none">
             <%= link_to t('contacto'), contact_path, class: "nav-letter nav2-link" %>
           </li>
@@ -47,6 +44,9 @@
     </div>
 
     <div class="d-flex align-items-center gap-2">
+      <div class="d-none d-lg-block">
+        <%= link_to t('contacto'), contact_path, class: "btn-contacto-nav" %>
+      </div>
       <div class="selector" data-controller="language">
         <div class="selectField" data-action="click->language#toggle">
           <% if I18n.locale == :en %>

@@ -1,28 +1,28 @@
 <section class="home-products-section">
-  <div class="container">
+  <div class="container home-products-container">
     <h2 class="home-products-titulo"><%= t 'nuestros-productos' %></h2>
     <div class="home-products-grid">
-      <a href="<%= products_path + "#alfalfa" %>" class="home-product-item">
+      <a href="<%= products_path + "#alfalfa" %>" class="home-product-item home-product-item--alfalfa">
         <%= image_tag "https://storage.googleapis.com/zinmaimages/Icons.svg", alt:"Alfalfa" %>
         <span class="home-product-name"><%= t 'Alfalfa' %></span>
       </a>
-      <a href="<%= products_path + "#sorgo" %>" class="home-product-item">
+      <a href="<%= products_path + "#sorgo" %>" class="home-product-item home-product-item--sorgo">
         <%= image_tag "https://storage.googleapis.com/zinmaimages/Icons2.svg", alt:"Sorgo" %>
         <span class="home-product-name"><%= t 'Sorgo' %></span>
       </a>
-      <a href="<%= products_path + "#pasturas" %>" class="home-product-item">
+      <a href="<%= products_path + "#pasturas" %>" class="home-product-item home-product-item--pasturas">
         <%= image_tag "https://storage.googleapis.com/zinmaimages/Icons3.svg", alt:"Pasturas" %>
         <span class="home-product-name"><%= t 'Pasturas' %></span>
       </a>
-      <a href="<%= products_path + "#cultivos" %>" class="home-product-item">
+      <a href="<%= products_path + "#cultivos" %>" class="home-product-item home-product-item--cultivos">
         <%= image_tag "https://storage.googleapis.com/zinmaimages/Icons4.svg", alt:"Cultivos" %>
         <span class="home-product-name"><%= t 'Cultivos' %></span>
       </a>
-      <a href="#" class="home-product-item">
+      <a href="#" class="home-product-item home-product-item--maiz">
         <%= image_tag "https://storage.googleapis.com/zinmaimages/Icons5.svg", alt:"Maíz" %>
         <span class="home-product-name"><%= t 'Maiz' %></span>
       </a>
-      <a href="#" class="home-product-item">
+      <a href="#" class="home-product-item home-product-item--girasol">
         <%= image_tag "https://storage.googleapis.com/zinmaimages/Icons6.svg", alt:"Girasol" %>
         <span class="home-product-name"><%= t 'Girasol' %></span>
       </a>

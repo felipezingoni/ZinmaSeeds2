@@ -1,7 +1,26 @@
-.map:hover {
-  fill: #7F816D;
-  stroke: 0.25px solid #7F816D;
-  filter: drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.00993546));
-  fill-opacity: 1;
-  transition: all .9s ease;
+// .map:hover {
+//   fill: #7F816D;
+//   stroke: 0.25px solid #7F816D;
+//   filter: drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.00993546));
+//   fill-opacity: 1;
+//   transition: all .9s ease;
+// }
+
+// .map.map-no-hover:hover {
+//   fill: #A3A3A3;
+//   fill-opacity: 0.2;
+//   filter: none;
+// }
+
+.map-location-label {
+  opacity: 0;
+
+  @media (max-width: 768px) {
+    font-size: 18px !important;
+  }
+}
+
+.map-location-line {
+  stroke-dasharray: 300;
+  stroke-dashoffset: 300;
 }
