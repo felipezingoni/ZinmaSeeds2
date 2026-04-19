@@ -1,216 +1,250 @@
-.contact-banner {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)),
-    url(https://storage.googleapis.com/zinmaimages/contact_bv2smo.png);
+// ======== HERO ========
+.cn-hero {
+  position: relative;
   width: 100%;
-  height: 471px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  background-position: center;
+  height: 380px;
+  background-image: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+    url("https://storage.googleapis.com/zinmaimages/Maskgroup_wxvmcv_kxvwfh.webp");
   background-size: cover;
-
-    h1 {
-      color: #FFFFFF;
-      font-family: 'Trump Gothic';
-      font-weight: 700;
-      font-size: 100px;
-      line-height: 114.72%;
-    }
-}
-
-.contact-zinma {
-  font-family: "Trump Gothic" ;
-  font-weight: 700;
-  font-size: 35px;
-  line-height: 35.25px;
-  color: rgba(39, 39, 39, 1);
-
-}
-
-.espaciador {
-  width: 0px;
-  height: 150px;
-  border-right: 1px solid #D2D2D2;
-
-}
-
-.contact-palo {
-  width: 57px;
-  border: 3px solid rgba(165, 143, 115, 1);
-}
-
-.contact-form {
-  font-family: "Trump Gothic";
-  font-size: 60px;
-  font-weight: 700;
-  line-height: 60.43px;
-  color: #6C7059;
-}
-
-
-.contact-info {
-  font-family: 'Oakes Grotesk';
-  font-style: normal;
-  font-weight: 400;
-  font-size: 14px;
-  line-height: 182.72%;
-  color: #6C7059;
-}
-
-.message {
+  background-position: center;
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  align-content: center;
-  align-items: center;
-  margin: 81px;
-  border-radius: 8px;
-  background: #9c9c9c12;
-  box-shadow: 29px 29px 48px #e0e0e0, -29px -29px 48px #ffffff;
-  width: 680px;
-  h1 {
-    font-family: 'Trump Gothic';
-    font-style: normal;
-    font-weight: 700;
-    font-size: 60px;
-    line-height: 100.72%;
-    color: #6C7059;
-    margin: 10px;
+  justify-content: flex-end;
+
+  @media (max-width: 768px) {
+    height: 480px;
+    background-image: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+      url("https://storage.googleapis.com/zinmaimages/contact.jpg");
   }
+}
+
+.cn-hero-text {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 0 60px 24px;
+
+  @media (max-width: 768px) { padding: 0 24px 16px; }
+}
+
+.cn-hero-left,
+.cn-hero-right {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 120px;
+  font-weight: 400;
+  color: #ffffff;
+  line-height: 1;
+  letter-spacing: 0.02em;
+
+  @media (max-width: 768px) { font-size: 64px; }
+  @media (max-width: 480px) { font-size: 48px; }
+}
+
+.cn-hero-bar {
+  height: 6px;
+  width: 100%;
+  background: linear-gradient(to right, #CE1A20, #EE7515, #667500, #0092CB);
+}
+
+// ======== OFFICES ========
+.cn-offices-section {
+  padding: 56px 0;
+  background-color: #EDEBE6;
+
+  @media (max-width: 768px) { padding: 40px 0; }
+}
+
+.cn-offices {
+  display: flex;
+  align-items: flex-start;
+  gap: 0;
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    gap: 40px;
+  }
+}
+
+.cn-office-card {
+  flex: 1;
+  padding: 0 40px;
+
+  @media (max-width: 992px) { padding: 0 24px; }
+  @media (max-width: 768px) { padding: 0; }
+}
+
+
+.cn-flag-badge {
+  width: 73px;
+  height: 73px;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 16px;
+
+  svg {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+.cn-office-title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 64px;
+  font-weight: 400;
+  color: #1e1e1c;
+  line-height: 84px;
+  display: inline-block;
+
+  @media (max-width: 768px) {
+        font-size: 48px;
+      }
+}
+
+.cn-office-detail {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 14px;
+
   p {
-    width: 400px;
-    text-align: center;
-    font-family: 'Oakes Grotesk';
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
     font-style: normal;
     font-weight: 400;
-    font-size: 16px;
-    line-height: 145%;
-    color: #A58F73;
+    line-height: 24px;
+    letter-spacing: -0.54px;
+    color: #6A6A69;
+
+    a {
+      color: inherit;
+      text-decoration: none;
+
+      &:hover { text-decoration: underline; }
+    }
+  }
+    @media (max-width: 768px) {
+          padding: 0px 16px;
+    }
+}
+
+.cn-icon {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+}
+
+// ======== FORM SECTION ========
+.cn-form-section {
+  padding: 56px 0;
+  background-color: #EDEBE6;
+
+  @media (max-width: 768px) { padding: 40px 0; }
+}
+
+.cn-form-card {
+  display: flex;
+  align-items: stretch;
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 2px 24px rgba(0,0,0,0.07);
+
+  @media (max-width: 768px) {
+    flex-direction: column;
   }
 }
 
-.col-6se {
-  flex: 0 0 auto;
+.cn-form-body {
+  flex: 0 0 50%;
   width: 50%;
+  padding: 48px 40px;
+  display: flex;
+  flex-direction: column;
 
+  @media (max-width: 992px) { padding: 36px 28px; }
+  @media (max-width: 768px) { flex: none; width: 100%; padding: 28px 20px; }
 }
 
-.col-3s {
-  flex: 0 0 auto;
-  width: 25%;
+.cn-form-title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 28px;
+  font-weight: 400;
+  color: #1e1e1c;
+  line-height: 1;
+  margin: 0 0 28px;
 }
 
-.intros {
-  background-color: var(--main-bg-color);
-  height: 600px;
-}
-.introx {
-  background-color: var(--main-bg-color);
-  height: 642px;
+.cn-input {
+  width: 100%;
+  background: #F5F5F3;
+  border: 1.5px solid #E0DED8;
+  border-radius: 8px;
+  padding: 11px 14px;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  color: #1e1e1c;
+  outline: none;
+  transition: border-color 0.2s ease;
+
+  &::placeholder { color: #999; }
+  &:focus { border-color: #1e1e1c; }
 }
 
-
-.toc {
-  margin-top: 5rem;
+.cn-textarea {
+  resize: vertical;
+  min-height: 120px;
 }
 
-@media screen and (max-width: 768px) {
-  .col-1s {
-    display: none;
+.cn-char-hint {
+  font-family: "Inter", sans-serif;
+  font-size: 11px;
+  color: #aaa;
+  text-align: right;
+  margin: 4px 0 16px;
+}
+
+.cn-submit-btn {
+  display: inline-block;
+  padding: 11px 32px;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #1e1e1c;
+  background: transparent;
+  border: 1.5px solid #1e1e1c;
+  border-radius: 100px;
+  cursor: pointer;
+  transition: background-color 0.25s ease, color 0.25s ease;
+  align-self: flex-start;
+
+  &:hover {
+    background-color: #1e1e1c;
+    color: #ffffff;
   }
-
-  .col-3s {
-  flex: 0 0 auto;
-  width: 75%;
- }
- .intros {
-   background-color: var(--main-bg-color);
-  height: fit-content;
- }
- .col-6se {
-   flex: 0 0 auto;
-   width: 100%;
-   overflow-x: hidden;
- }
- .foto-contact {
-  width: fit-content;
-  position: relative;
-  left: -147px;
- }
- .toc {
-   margin-top: 0.5rem;
- }
- .introx {
-  height: 962px;
- }
-.tuu {
-  display: none;
 }
 
-
-}
-
-@media screen and (max-width: 655px) {
-  .foto-about{
-    width: -webkit-fill-available;
+// simple_form wrapper overrides
+.cn-form-body {
+  .form-group,
+  .input {
+    margin-bottom: 0;
   }
-.form-contact {
-  width: 100% !important;
 }
 
-}
+.cn-form-img {
+  flex: 0 0 50%;
+  width: 50%;
+  overflow: hidden;
+  padding: 24px;
 
+  @media (max-width: 768px) { flex: none; width: 100%; height: 260px; }
 
-@media (min-width: 769px) and (max-width: 1000px) {
-  .col-1s {
-      display: none;
-    }
-  .col-3s {
-    flex: 0 0 auto;
-    width: 50%;
-  }
-
-    .col-6se {
-      flex: 0 0 auto;
-      width: 100%;
-      overflow-x: hidden;
-    }
-
-    .foto-contact {
-      width: fit-content;
-    }
-         .intros {
-           background-color: var(--main-bg-color);
-           height: fit-content;
-         }
-                 .analisis-img {
-                   opacity: 0;
-                   height: 257px;
-                 }
-  .tuu {
-    display: none;
-  }
-     .introx {
-        height: 1255px;
-     }
-}
-
-@media (min-width: 1001px) and (max-width: 1189px) {
-  .foto-about {
-      // padding-top: 0;
-      // padding-left: 0;
-      max-width: 429px;
-      padding-top: 86px;
-      padding-left: 8px;
-    }
-  .analisis-img {
-    max-width: 429px;
-  }
-
-
-}
-@media (min-width: 1001px) and (max-width: 1227px) {
-.form-contact {
-    width: 100% !important;
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 24px;
   }
 }
