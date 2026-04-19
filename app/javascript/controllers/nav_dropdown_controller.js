@@ -1,18 +1,22 @@
 import { Controller } from "stimulus";
 
 const MOBILE_BREAKPOINT = 992;
+const HIDE_DELAY_MS     = 1500;
+const FADE_DURATION_MS  = 300;
 
 export default class extends Controller {
   static targets = ["menu"];
 
   connect() {
-    this.timer = null;
-    this.boundScroll = this.hide.bind(this);
+    this.hideDelayTimer = null;
+    this.fadingTimer    = null;
+    this.boundScroll    = this.hideImmediately.bind(this);
     window.addEventListener("scroll", this.boundScroll);
   }
 
   disconnect() {
-    clearTimeout(this.timer);
+    clearTimeout(this.hideDelayTimer);
+    clearTimeout(this.fadingTimer);
     window.removeEventListener("scroll", this.boundScroll);
   }
 
@@ -25,19 +29,27 @@ export default class extends Controller {
 
   show() {
     if (window.innerWidth < MOBILE_BREAKPOINT) return;
-    clearTimeout(this.timer);
+    clearTimeout(this.hideDelayTimer);
+    clearTimeout(this.fadingTimer);
+    this.menuTarget.classList.remove("hiding");
     this.menuTarget.classList.add("show");
   }
 
   scheduleHide() {
     if (window.innerWidth < MOBILE_BREAKPOINT) return;
-    this.timer = setTimeout(() => {
-      this.menuTarget.classList.remove("show");
-    }, 5000);
+    clearTimeout(this.hideDelayTimer);
+    clearTimeout(this.fadingTimer);
+    this.hideDelayTimer = setTimeout(() => {
+      this.menuTarget.classList.add("hiding");
+      this.fadingTimer = setTimeout(() => {
+        this.menuTarget.classList.remove("show", "hiding");
+      }, FADE_DURATION_MS);
+    }, HIDE_DELAY_MS);
   }
 
-  hide() {
-    clearTimeout(this.timer);
-    this.menuTarget.classList.remove("show");
+  hideImmediately() {
+    clearTimeout(this.hideDelayTimer);
+    clearTimeout(this.fadingTimer);
+    this.menuTarget.classList.remove("show", "hiding");
   }
 }

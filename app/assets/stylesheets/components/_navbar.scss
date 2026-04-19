@@ -10,14 +10,14 @@
 
 .nav-letter {
   color: #1e1e1c;
-  font-size: 18px;
+  font-size: 16px;
   font-family: "Inter", sans-serif;
   font-weight: 400;
   text-transform: uppercase;
 
   &.nav-home {
     font-size: 16px;
-    font-weight: 700;
+    font-weight: 600;
   }
 }
 
@@ -100,8 +100,16 @@
   gap: 48px;
   z-index: 1000;
 
+  transition: opacity 0.3s ease;
+
   &.show {
     display: flex !important;
+    opacity: 1;
+  }
+
+  &.hiding {
+    display: flex !important;
+    opacity: 0;
   }
 }
 
@@ -125,6 +133,13 @@
     color: #0092cb;
   }
 }
+
+.nav-dropdown-item--alfalfa:hover  { color: #0092CB; }
+.nav-dropdown-item--sorgo:hover    { color: #EE7515; }
+.nav-dropdown-item--pasturas:hover { color: #9CB10D; }
+.nav-dropdown-item--cultivos:hover { color: #F74248; }
+.nav-dropdown-item--maiz:hover     { color: #FFD84B; }
+.nav-dropdown-item--girasol:hover  { color: #d4d4d4; }
 
 .selector {
   height: auto;
@@ -188,7 +203,7 @@
     text-align: center;
     padding: 4px 0;
     box-shadow: 0 4px 12px rgba(0,0,0,0.12);
-    z-index: 100;
+    z-index: 9999;
     position: absolute;
     top: calc(100% + 6px);
     right: 0;
@@ -220,7 +235,9 @@
 .burger {
   display: none;
 }
-
+.down-navbar {
+  padding-left:50px ;
+}
 
 @media screen and (max-width: 991px) {
  .selector {
