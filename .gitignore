@@ -35,3 +35,9 @@
 yarn-debug.log*
 .yarn-integrity
 .env
+
+# Figma MCP (contains API key)
+.mcp.json
+
+# Claude Code local settings (machine-specific)
+.claude/settings.local.json
