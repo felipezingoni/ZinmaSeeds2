@@ -1,87 +1,487 @@
-.nosotros-banner {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)),
-      url(https://storage.googleapis.com/zinmaimages/Maskgroup_wxvmcv_kxvwfh.webp);
-    width: 100%;
-    height: 471px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    background-size: cover;
+// ======== HERO ========
+.nosotros-hero {
+  position: relative;
+  width: 100%;
+  height: 577px;
+  background-image: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+    url("https://storage.googleapis.com/zinmaimages/aboutus-zinma.jpg");
+  background-size: cover;
+  background-position: center -257px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
 
-    h1 {
-      color: #FFFFFF;
-      font-family: 'Trump Gothic';
-      font-weight: 700;
-      font-size: 100px;
-      line-height: 114.72%;
+  @media (max-width: 768px) {
+    // height: 320px;
+    height: 480px;
+    background-size: cover;
+    background-position: center;
+  }
+}
+
+.nosotros-hero-text {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 0 60px 24px;
+
+  @media (max-width: 768px) { padding: 0 24px 16px; }
+}
+
+.nosotros-hero-sobre,
+.nosotros-hero-zinma {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 120px;
+  font-weight: 400;
+  color: #ffffff;
+  line-height: 1;
+  letter-spacing: 0.02em;
+
+  @media (max-width: 768px) { font-size: 64px; }
+  @media (max-width: 480px) { font-size: 52px; }
+}
+
+.nosotros-hero-bar {
+  height: 6px;
+  width: 100%;
+  background: linear-gradient(to right, #CE1A20, #EE7515, #667500, #0092CB);
+}
+
+// ======== SECTIONS ========
+.nosotros-section {
+  padding: 48px 0;
+  background-color: #EDEBE6;
+
+  @media (max-width: 768px) { padding: 32px 0; }
+
+  &--gray {
+    background-color: #EDEBE6;
+  }
+}
+
+// ======== CARDS ========
+.nosotros-card {
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  padding: 0;
+  box-shadow: 0 2px 24px rgba(0,0,0,0.06);
+
+  .nosotros-card-body {
+    padding: 40px;
+  }
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+
+    .nosotros-card-body {
+      padding: 24px;
     }
   }
 
-.quienes-title {
-  font-family: 'Trump Gothic';
-  font-style: normal;
-  font-weight: 700;
-  font-size: 70px;
-  line-height: 100.72%;
-  color: #6C7059;
-  padding: 3rem ;
+  &--objetivos {
+    background: #f5f5f3;
+    box-shadow: none;
+
+    @media (max-width: 768px) {
+      flex-direction: column-reverse;
+    }
+  }
 }
 
-.quienes-descr {
-  padding-left: 3rem;
-  font-family: 'Oakes Grotesk';
-  font-style: normal;
+.nosotros-card-img {
+  flex: 0 0 50%;
+  width: 50%;
+  height: 552px;
+  padding: 24px;
+  overflow: hidden;
+
+  @media (max-width: 768px) { flex: none; width: 100%; height: 220px; }
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 28px;
+  }
+}
+
+.nosotros-card-body {
+  flex: 0 0 50%;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  justify-content: space-between;
+
+  @media (max-width: 768px) { flex: none; width: 100%; }
+}
+
+.nosotros-card-title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 56px;
   font-weight: 400;
-  font-size: 16px;
-  line-height: 145%;
-  color: #A58F73;
+  color: #1e1e1c;
+  line-height: 1;
+  margin: 0;
+
+  @media (max-width: 768px) { font-size: 40px; }
 }
 
-.title-obj {
-  font-family: 'Trump Gothic';
-  font-style: normal;
-  font-weight: 700;
-  font-size: 70px;
-  line-height: 100.72%;
+.nosotros-card-text {
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #444;
+  margin: 0;
+}
+
+// ======== BUTTONS ========
+.nosotros-btn {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 10px 24px;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #1e1e1c;
+  background: transparent;
+  border: 1.5px solid #1e1e1c;
+  border-radius: 100px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.25s ease, color 0.25s ease;
+  align-self: flex-start;
+
+  &:hover {
+    background-color: #1e1e1c;
+    color: #ffffff;
+  }
+
+  &--outline {
+    border-color: #1e1e1c;
+  }
+    @media (max-width: 768px) {
+      width: 100%;
+    }
+}
+
+.nosotros-card--objetivos {
+  @media (max-width: 768px) {
+      flex-direction: column-reverse;
+    }
+}
+
+// ======== GALLERY ========
+.nosotros-gallery-section {
+  padding: 56px 0;
+
+  @media (max-width: 768px) { padding: 40px 0; }
+}
+
+.nosotros-gallery-header {
   display: flex;
   align-items: center;
-  color: #6C7059;
+  justify-content: space-between;
+  margin-bottom: 32px;
 }
 
-.descr-obj {
-  font-family: 'Oakes Grotesk';
-  font-style: normal;
+.nosotros-gallery-title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 56px;
   font-weight: 400;
-  font-size: 16px;
-  line-height: 145%;
-  color: #A58F73;
-  margin-top: 30px;
-}
-.foto-about {
-  padding-top: 39px;
-  padding-left: 50px;
+  color: #1e1e1c;
+  margin: 0;
+  line-height: 1;
+
+  @media (max-width: 768px) { font-size: 40px; }
 }
 
-@media screen and (max-width: 767px) {
-  .foto-about {
-      padding-top: 0px;
-      padding-left: 0px;
-      width: 423px;
-      height: 397px;
-      overflow-x: hidden;
+.nosotros-gallery-nav {
+  display: flex;
+  gap: 8px;
+}
+
+.nosotros-gallery-arrow {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.7;
+  transition: opacity 0.2s ease;
+
+  &:hover { opacity: 1; }
+}
+
+.nosotros-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+.nosotros-gallery-item {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+  }
+}
+
+.nosotros-gallery-caption {
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  color: #888;
+  line-height: 1.4;
+}
+
+// ======== PRESENCIA ========
+.nosotros-presencia-section {
+  padding: 64px 0;
+  background: #ffffff;
+
+  @media (max-width: 768px) { padding: 40px 0; }
+}
+
+.nosotros-presencia-inner {
+  display: flex;
+  gap: 64px;
+  align-items: flex-start;
+
+  @media (max-width: 992px) { gap: 40px; }
+  @media (max-width: 768px) {
+    flex-direction: column;
+    gap: 32px;
+  }
+}
+
+.nosotros-presencia-left {
+  flex: 0 0 320px;
+  display: flex;
+  flex-direction: row;
+  gap: 74px;
+
+  @media (max-width: 992px) { flex: 0 0 260px; }
+  @media (max-width: 768px) {
+    flex: none;
+    width: 100%;
+    flex-direction: column;
+
+    .nosotros-btn { width: auto; }
+  }
+}
+
+.nosotros-presencia-title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 72px;
+  font-weight: 400;
+  color: #1e1e1c;
+  line-height: 1;
+  margin: 0 0 16px;
+  padding-bottom: 8px;
+  position: relative;
+
+  &::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 386px;
+    height: 1px;
+    background: linear-gradient(90deg, #CE1A20 0%, #EE7515 32.69%, #667500 62.5%, #0092CB 100%);
+  }
+
+  @media (max-width: 768px) {
+    font-size: 52px;
+
+    &::after { width: 100%; }
+  }
+}
+
+.nosotros-presencia-desc {
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #555;
+  margin: 0 0 24px;
+}
+
+.nosotros-presencia-map {
+  margin-bottom: 24px;
+}
+
+.nosotros-map-img {
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+}
+
+.nosotros-map-placeholder {
+  width: 200px;
+  height: 280px;
+  background-color: #e8e8e4;
+  border-radius: 8px;
+}
+
+.nosotros-presencia-right {
+  flex: 1;
+
+  @media (max-width: 768px) {
+      padding: 0px 20px;
     }
-  .quienes-descr,
-  .quienes-descr {
-    font-size: 12px;
-    padding: 0px;
+}
+
+.nosotros-provincias {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 48px;
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
   }
-  .quienes-title {
-    font-size: 50px;
-    text-align: center;
-    padding: 1rem;
+}
+
+.nosotros-provincia-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.nosotros-provincia-title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: #1e1e1c;
+  letter-spacing: 0.04em;
+  margin: 20px 0 6px;
+  position: relative;
+  width: fit-content;
+
+  &::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg, #CE1A20 0%, #EE7515 32.69%, #667500 62.5%, #0092CB 100%);
   }
-  .analisis-img {
-    opacity: 0;
-    height: 257px;
+
+  &:first-child { margin-top: 0; }
+}
+
+.nosotros-provincia-list {
+  list-style: disc;
+  padding-left: 18px;
+  margin: 0;
+
+  li {
+    font-family: "Inter", sans-serif;
+    font-size: 13px;
+    color: #555;
+    line-height: 1.8;
+  }
+}
+
+// ======== CTA BANNER ========
+.nosotros-cta-section {
+  margin: 40px;
+  border-radius: 24px;
+  position: relative;
+  height: 316px;
+  background-image: url("https://storage.googleapis.com/zinmaimages/aboutus-zinma4.jpg");
+  background-size: 117%;
+  background-position: right center;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 56px 80px;
+  overflow: hidden;
+
+  @media (max-width: 768px) {
+    padding: 40px 24px;
+    justify-content: flex-start;
+    height: 490px;
+    margin: 20px;
+    background-size: cover;
+    background-position: center;
+  }
+}
+
+.nosotros-cta-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(20, 20, 18, 0.72);
+}
+
+.nosotros-cta-content {
+  position: relative;
+  z-index: 1;
+  max-width: 480px;
+  text-align: right;
+
+  @media (max-width: 768px) {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+  }
+}
+
+.nosotros-cta-title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 48px;
+  font-weight: 400;
+  color: #ffffff;
+  line-height: 1;
+  margin: 0 0 12px;
+  letter-spacing: 0.02em;
+
+  @media (max-width: 768px) { font-size: 36px; }
+}
+
+.nosotros-cta-text {
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  color: rgba(255,255,255,0.75);
+  line-height: 1.6;
+  margin: 0 0 20px;
+}
+
+.nosotros-cta-btn {
+  display: inline-block;
+  padding: 11px 28px;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #1e1e1c;
+  background: #ffffff;
+  border: none;
+  border-radius: 100px;
+  cursor: pointer;
+  transition: background-color 0.25s ease, color 0.25s ease;
+
+  &:hover {
+    background-color: #e0e0e0;
   }
 }
