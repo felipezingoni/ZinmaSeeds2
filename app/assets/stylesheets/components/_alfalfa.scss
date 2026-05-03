@@ -1,0 +1,539 @@
+$alf-blue: #0092CB;
+$alf-dark: #1E1E1C;
+$alf-gray: #6B6B6B;
+$alf-bg:   #F7F7F5;
+
+// ── HERO ──────────────────────────────────────────────────────────
+.alf-hero {
+  position: relative;
+  width: 100%;
+  height: 520px;
+  background-image: linear-gradient(rgba(0,0,0,0.38), rgba(0,0,0,0.38)),
+    url("https://storage.googleapis.com/zinmaimages/Alfalfa%201.png");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  @media (max-width: 768px) { height: 380px; }
+}
+
+.alf-hero-text {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 0 60px 28px;
+
+  @media (max-width: 768px) { padding: 0 24px 20px; }
+}
+
+.alf-hero-left,
+.alf-hero-right {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 100px;
+  font-weight: 400;
+  color: #ffffff;
+  line-height: 1;
+  letter-spacing: 0.02em;
+
+  @media (max-width: 768px) { font-size: 64px; }
+  @media (max-width: 480px) { font-size: 48px; }
+}
+
+
+.alf-hero-line {
+  flex: 1;
+  align-self: center;
+  display: block;
+  margin: 0 24px;
+}
+
+// ── DESCRIPCIÓN ───────────────────────────────────────────────────
+.alf-desc-section {
+  padding: 80px 0 64px;
+  background: #ffffff;
+}
+
+.alf-desc-inner {
+  display: flex;
+  gap: 80px;
+  align-items: flex-start;
+
+  @media (max-width: 768px) { flex-direction: column; gap: 24px; }
+}
+
+.alf-desc-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+  padding-top: 6px;
+}
+
+.alf-accent-bar {
+  display: block;
+  width: 3px;
+  height: 40px;
+  background-color: $alf-blue;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.alf-label-text {
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: $alf-blue;
+  white-space: nowrap;
+}
+
+.alf-desc-title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 56px;
+  font-weight: 400;
+  color: $alf-dark;
+  line-height: 1;
+  margin-bottom: 20px;
+
+  @media (max-width: 768px) { font-size: 40px; }
+}
+
+.alf-desc-text {
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  color: $alf-gray;
+  max-width: 640px;
+  margin: 0;
+}
+
+// ── VARIEDADES ────────────────────────────────────────────────────
+.alf-varieties-section {
+  background: #EDEBE6;
+  padding: 64px 0 80px;
+}
+
+// Tabs
+.alf-tabs-row {
+  width: 70%;
+  border-bottom: 1px solid #6a69699e;
+  margin: 0 auto 32px;
+  display: flex;
+  justify-content: center;
+}
+
+.alf-tabs {
+  display: flex;
+  width: 67%;
+}
+
+.alf-tab {
+  flex: 1;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 28px;
+  font-weight: 400;
+  // letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: $alf-dark;
+  background: transparent;
+  border: none;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -1px;
+  padding: 16px 20px;
+  margin-right: 14px;
+  cursor: pointer;
+  transition: color 0.2s ease, border-color 0.2s ease;
+
+  &:hover {
+    color: $alf-blue;
+  }
+
+  &.active {
+    color: $alf-blue;
+    border-bottom-color: $alf-blue;
+  }
+
+  @media (max-width: 576px) {
+    font-size: 12px;
+    padding: 12px 4px;
+  }
+}
+
+// ── LAYOUT ────────────────────────────────────────────────────────
+.alf-layout {
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+  gap: 16px;
+  align-items: start;
+  max-width: 1025px;
+  margin: 0 auto;
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+// Left list
+.alf-list {
+
+
+  @media (max-width: 768px) {
+    border-right: none;
+    border-bottom: 1px solid #E5E5E3;
+  }
+}
+
+.alf-list-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-left: 3px solid transparent;
+  transition: background 0.15s ease, border-color 0.15s ease;
+
+
+
+}
+
+.alf-list-name {
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  color: #6A6A69;
+  line-height: 24px;
+  transition: color 0.2s ease;
+
+  .alf-list-item.active & {
+    color: $alf-blue;
+  }
+}
+
+.alf-list-icon {
+  visibility: hidden;
+  flex-shrink: 0;
+
+  .alf-list-item.active & {
+    visibility: visible;
+  }
+}
+
+// Right detail panels
+.alf-detail-panels {
+  display: flex;
+  flex-direction: column;
+
+}
+
+.alf-detail-panel {
+  display: none;
+  flex-direction: row;
+  align-items: stretch;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 670px;
+  border-radius: 24px;
+  height: 393px;
+
+  &.active {
+    display: flex;
+  }
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+  }
+}
+
+.alf-detail-left-img {
+  width: 215px;
+  height: 300px;
+  flex-shrink: 0;
+  object-fit: cover;
+  align-self: center;
+  padding-left: 36px;
+
+  @media (max-width: 768px) {
+    width: 100%;
+    height: 220px;
+    align-self: auto;
+  }
+}
+
+.alf-detail-body {
+  padding: 40px 48px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  justify-content: center;
+
+  @media (max-width: 768px) {
+    padding: 28px 24px;
+  }
+}
+
+.alf-detail-name {
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #FFFFFF;
+  line-height: 24px;;
+  margin-bottom: 16px;
+  letter-spacing: -0.54px;
+}
+
+.alf-detail-desc {
+  font-family: "Inter", sans-serif;
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 24px;
+  color: #FFFFFF;
+  margin-bottom: 28px;
+}
+
+// CTA button
+.alf-card-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: "Inter", sans-serif;
+  text-transform: uppercase;
+  font-size: 13px;
+  font-weight: 600;
+  color: #ffffff;
+  text-decoration: none;
+  border: 1.5px solid #ffffff;
+  border-radius: 100px;
+  padding: 9px 18px;
+  align-self: flex-start;
+  transition: background 0.2s ease, color 0.2s ease;
+
+
+  &:hover {
+    background: $alf-blue;
+    color: #ffffff;
+  }
+}
+
+// ── PROGRAMA DE MEJORAMIENTO ──────────────────────────────────────
+.alf-programa-section {
+  background: #EDEBE6;
+  padding: 80px 0;
+}
+
+.alf-programa-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 32px rgba(0,0,0,0.08);
+
+  @media (max-width: 768px) { grid-template-columns: 1fr; }
+}
+
+.alf-programa-img-wrap {
+  overflow: hidden;
+  min-height: 380px;
+}
+
+.alf-programa-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.alf-programa-content {
+  padding: 56px 52px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #ffffff;
+
+  @media (max-width: 768px) { padding: 36px 28px; }
+}
+
+.alf-programa-label {
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: -0.54px;
+  text-transform: uppercase;
+  color: $alf-gray;
+  margin-bottom: 20px;
+}
+
+.alf-programa-title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 48px;
+  font-weight: 400;
+  color: $alf-dark;
+  line-height: 1;
+  margin-bottom: 32px;
+  margin-top: 10px;
+
+  @media (max-width: 768px) { font-size: 36px; }
+}
+
+.text-alf {
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 30px; /* 125% */
+  letter-spacing: -0.72px;
+  color: #1E1E1C;
+}
+
+.alf-programa-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-family: "Inter", sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    color: $alf-dark;
+
+    svg { flex-shrink: 0; margin-top: 1px; }
+  }
+}
+
+.alf-programa-btn {
+  display: inline-block;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #ffffff;
+  background-color: #1E1E1C;
+  text-decoration: none;
+  border: 1.5px solid $alf-dark;
+  border-radius: 100px;
+  padding: 10px 24px;
+  align-self: flex-start;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+
+  &:hover {
+    background: $alf-blue;
+    border-color: $alf-blue;
+    color: #ffffff;
+  }
+}
+
+// ── BANNER ALFALFAS PREMIUM ───────────────────────────────────────
+.alf-banner-section {
+  overflow: hidden;
+}
+
+.alf-banner-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 0;
+  height: 500px;
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+}
+
+.alf-banner-side {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+
+  @media (max-width: 768px) { min-height: 220px; }
+}
+
+.alf-banner-side--left {
+  border-radius: 24px 0 0 24px;
+  overflow: hidden;
+}
+
+.alf-banner-side--right {
+  border-radius: 0 24px 24px 0;
+  overflow: hidden;
+}
+
+.alf-banner-layer-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.alf-banner-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  padding: 0 40px;
+}
+
+.alf-banner-word {
+  position: relative;
+  z-index: 1;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 96px;
+  font-weight: 400;
+  color: #ffffff;
+  line-height: 1;
+  letter-spacing: 0.02em;
+
+  @media (max-width: 768px) { font-size: 56px; }
+}
+
+.alf-banner-center {
+  position: relative;
+  width: 380px;
+  overflow: hidden;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+
+  @media (max-width: 768px) { width: 100%; height: 320px; }
+}
+
+.alf-banner-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.alf-banner-line {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 40%;
+  transform: translate(-50%, -50%) rotate(180deg);
+  display: block;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.alf-banner-container {
+  margin-top: 60px;
+  margin-bottom: 60px;
+}

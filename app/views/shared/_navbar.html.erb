@@ -13,14 +13,14 @@
             <%= link_to "Home", root_path, class: "nav-letter nav-home nav2-link" %>
           </li>
           <li class="nav-item nav-item-dropdown px-4" data-controller="nav-dropdown" data-action="mouseenter->nav-dropdown#show mouseleave->nav-dropdown#scheduleHide">
-            <%= link_to t('productos'), products_path + "#alfalfa", class: "nav-letter nav2-link", data: { action: "click->nav-dropdown#handleClick" } %>
+            <%= link_to t('productos'), product_path("alfalfa"), class: "nav-letter nav2-link", data: { action: "click->nav-dropdown#handleClick" } %>
             <ul class="nav-dropdown-menu" data-nav-dropdown-target="menu" data-action="mouseenter->nav-dropdown#show mouseleave->nav-dropdown#scheduleHide">
-              <li><%= link_to t('Alfalfa'), products_path + "#alfalfa", class: "nav-dropdown-item nav-dropdown-item--alfalfa" %></li>
-              <li><%= link_to t('Sorgo'), products_path + "#sorgo", class: "nav-dropdown-item nav-dropdown-item--sorgo" %></li>
-              <li><%= link_to t('Pasturas'), products_path + "#pasturas", class: "nav-dropdown-item nav-dropdown-item--pasturas" %></li>
-              <li><%= link_to t('Cultivos'), products_path + "#cultivos", class: "nav-dropdown-item nav-dropdown-item--cultivos" %></li>
-              <li><%= link_to t('Maiz'), products_path + "#maiz", class: "nav-dropdown-item nav-dropdown-item--maiz" %></li>
-              <li><%= link_to t('Girasol'), products_path + "#girasol", class: "nav-dropdown-item nav-dropdown-item--girasol" %></li>
+              <li><%= link_to t('Alfalfa'),  product_path("alfalfa"),  class: "nav-dropdown-item nav-dropdown-item--alfalfa" %></li>
+              <li><%= link_to t('Sorgo'),    product_path("sorgo"),    class: "nav-dropdown-item nav-dropdown-item--sorgo" %></li>
+              <li><%= link_to t('Pasturas'), product_path("pasturas"), class: "nav-dropdown-item nav-dropdown-item--pasturas" %></li>
+              <li><%= link_to t('Cultivos'), product_path("cultivos"), class: "nav-dropdown-item nav-dropdown-item--cultivos" %></li>
+              <li><%= link_to t('Maiz'),     product_path("maiz"),     class: "nav-dropdown-item nav-dropdown-item--maiz" %></li>
+              <li><%= link_to t('Girasol'),  product_path("girasol"),  class: "nav-dropdown-item nav-dropdown-item--girasol" %></li>
             </ul>
           </li>
           <li class="nav-item px-4">

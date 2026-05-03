@@ -27,7 +27,7 @@ export default class extends Controller {
             tl.to(spokane.label, { opacity: 1, duration: 0.6, ease: "power2.out" }, "-=0.3");
 
             // Pergamino 2 segundos después
-            tl.to(pergamino.line,  { strokeDashoffset: 0, duration: 0.9, ease: "power2.inOut" }, "+=1.5");
+            tl.to(pergamino.line,  { strokeDashoffset: 0, duration: 0.9, ease: "power2.inOut" }, "+=0.2");
             tl.to(pergamino.label, { opacity: 1, duration: 0.6, ease: "power2.out" }, "-=0.3");
 
             observer.unobserve(this.element);

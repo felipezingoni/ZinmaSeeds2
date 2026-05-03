@@ -1,150 +1,191 @@
+<%# H1 semántico para SEO — visualmente oculto, visible para crawlers %>
+<h1 class="seo-only">Alfalfa Zinma Seeds — Variedades GL6 a GL9</h1>
 
-<div class="container" data-controller="infopanel" data-infopanel-index="0">
-        <div class="row">
-            <div class="col-7">
-                <div class="d-flex flex-row">
-                    <a href="#" class="categoria active2" data-action="click->infopanel#show" data-target="infopanel.item">ALL</a>
-                    <li class="list-inline"><h5 class="espaciador"></h5></li>
-                    <a href="#" class="categoria" data-action="click->infopanel#show" data-target="infopanel.item">GL6</a>
-                    <li class="list-inline"><h5 class="espaciador"></h5></li>
-                    <a href="#" class="categoria" data-action="click->infopanel#show" data-target="infopanel.item">GL7</a>
-                    <li class="list-inline"><h5 class="espaciador"></h5></li>
-                    <a href="#" class="categoria" data-action="click->infopanel#show" data-target="infopanel.item">GL8</a>
-                    <li class="list-inline"><h5 class="espaciador"></h5></li>
-                    <a href="#" class="categoria" data-action="click->infopanel#show" data-target="infopanel.item">GL9</a>
-                </div>
+<%# ── HERO ──────────────────────────────────────────────────────── %>
+<section class="alf-hero">
+  <div class="alf-hero-text">
+    <span class="alf-hero-left">ALPHATEC</span>
+    <svg class="alf-hero-line" xmlns="http://www.w3.org/2000/svg" height="7" viewBox="0 0 580 7" fill="none" preserveAspectRatio="none">
+      <path d="M0 3.5H580" stroke="url(#alf-hero-grad)" stroke-width="7"/>
+      <defs>
+        <linearGradient id="alf-hero-grad" x1="0" y1="2" x2="580" y2="2" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#4FCAF9"/>
+          <stop offset="0.5" stop-color="#0092CB"/>
+          <stop offset="1" stop-color="#034C68"/>
+        </linearGradient>
+      </defs>
+    </svg>
+    <span class="alf-hero-right">ALFALFAS PREMIUM</span>
+  </div>
+</section>
+
+<%# ── VARIEDADES ──────────────────────────────────────────────── %>
+<section class="alf-varieties-section" data-controller="alfalfa-filter">
+  <div class="container">
+
+    <%# Tabs %>
+    <div class="alf-tabs-row">
+      <div class="alf-tabs">
+        <button class="alf-tab active" data-grade="all" data-action="click->alfalfa-filter#filter">TODAS</button>
+        <button class="alf-tab" data-grade="gl6"  data-action="click->alfalfa-filter#filter">GL6</button>
+        <button class="alf-tab" data-grade="gl7"  data-action="click->alfalfa-filter#filter">GL7</button>
+        <button class="alf-tab" data-grade="gl8"  data-action="click->alfalfa-filter#filter">GL8</button>
+        <button class="alf-tab" data-grade="gl9"  data-action="click->alfalfa-filter#filter">GL9</button>
+      </div>
+    </div>
+
+    <div class="alf-layout">
+      <%# LEFT: lista de variedades %>
+      <div class="alf-list">
+
+        <% [
+          { grade: "gl6", variety: "hybriforce-3600", name: "HYBRIFORCE 3600", active: true },
+          { grade: "gl6", variety: "alphatec-621",    name: "ALPHATEC 621" },
+          { grade: "gl7", variety: "magna-790",       name: "MAGNA 790" },
+          { grade: "gl8", variety: "magna-868",       name: "MAGNA 868" },
+          { grade: "gl8", variety: "alphatec-821",    name: "ALPHATEC 821" },
+          { grade: "gl9", variety: "magna-995",       name: "MAGNA 995" },
+          { grade: "gl9", variety: "alphatec-921",    name: "ALPHATEC 921" },
+          { grade: "gl9", variety: "alphatec-923",    name: "ALPHATEC 923" },
+        ].each do |v| %>
+          <div class="alf-list-item <%= 'active' if v[:active] %>"
+               data-grade="<%= v[:grade] %>" data-variety="<%= v[:variety] %>"
+               data-action="click->alfalfa-filter#select" data-alfalfa-filter-target="item">
+            <svg class="alf-list-icon" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 40 40" fill="none">
+              <mask id="alf-icon-<%= v[:variety] %>" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="40" height="40">
+                <rect width="40" height="40" fill="#D9D9D9"/>
+              </mask>
+              <g mask="url(#alf-icon-<%= v[:variety] %>)">
+                <path d="M20.0013 26.0746L26.0751 20.0008L20.0013 13.9271L18.2609 15.6675L21.3442 18.7508H13.7513V21.2508H21.3442L18.2609 24.3341L20.0013 26.0746ZM20.0042 35.8341C17.8142 35.8341 15.7557 35.4186 13.8288 34.5875C11.9019 33.7564 10.2257 32.6285 8.80047 31.2037C7.37519 29.779 6.24672 28.1036 5.41505 26.1775C4.58366 24.2514 4.16797 22.1935 4.16797 20.0037C4.16797 17.8137 4.58352 15.7553 5.41464 13.8283C6.24575 11.9014 7.37366 10.2253 8.79839 8.79998C10.2231 7.3747 11.8985 6.24623 13.8246 5.41456C15.7507 4.58317 17.8087 4.16748 19.9984 4.16748C22.1884 4.16748 24.2469 4.58304 26.1738 5.41415C28.1007 6.24526 29.7769 7.37318 31.2021 8.7979C32.6274 10.2226 33.7559 11.898 34.5876 13.8241C35.4189 15.7503 35.8346 17.8082 35.8346 19.9979C35.8346 22.1879 35.4191 24.2464 34.588 26.1733C33.7569 28.1003 32.6289 29.7764 31.2042 31.2017C29.7795 32.6269 28.1041 33.7554 26.178 34.5871C24.2519 35.4185 22.1939 35.8341 20.0042 35.8341ZM20.0013 33.3341C23.7235 33.3341 26.8763 32.0425 29.4596 29.4591C32.043 26.8758 33.3346 23.723 33.3346 20.0008C33.3346 16.2786 32.043 13.1258 29.4596 10.5425C26.8763 7.95915 23.7235 6.66748 20.0013 6.66748C16.2791 6.66748 13.1263 7.95915 10.543 10.5425C7.95964 13.1258 6.66797 16.2786 6.66797 20.0008C6.66797 23.723 7.95964 26.8758 10.543 29.4591C13.1263 32.0425 16.2791 33.3341 20.0013 33.3341Z" fill="#0092CB"/>
+              </g>
+            </svg>
+            <span class="alf-list-name"><%= v[:name] %></span>
+          </div>
+        <% end %>
+
+      </div><%# /alf-list %>
+
+      <%# RIGHT: paneles de detalle %>
+      <div class="alf-detail-panels">
+
+        <% [
+          { variety: "hybriforce-3600", name: "HYBRIFORCE 3600", badge: "GL 6", t_key: "HYBRIFORCE",  pdf: "https://storage.googleapis.com/zinmaseedsnew/Alfalfa/Alfalfa_HybriForce%203600_c.pdf", img: "https://storage.googleapis.com/zinmaimages/alfalfa-produ.png", active: true },
+          { variety: "alphatec-621",    name: "ALPHATEC 621",    badge: "GL 6", t_key: "ALPHATEC621", pdf: "https://storage.googleapis.com/zinmaseedsnew/Alfalfa/AlfalfaAlphatec%20621.pdf",         img: "https://storage.googleapis.com/zinmaimages/alfalfa-produ.png" },
+          { variety: "magna-790",       name: "MAGNA 790",       badge: "GL 7", t_key: "MAGNA790",    pdf: "https://storage.googleapis.com/zinmaseedsnew/Alfalfa/Alfalfa_Magna%20790_c.pdf",         img: "https://storage.googleapis.com/zinmaimages/alfalfa-produ.png" },
+          { variety: "magna-868",       name: "MAGNA 868",       badge: "GL 8", t_key: "MAGNA868",    pdf: "https://storage.googleapis.com/zinmaseedsnew/Alfalfa/Alfalfa_Magna%20868_c.pdf",         img: "https://storage.googleapis.com/zinmaimages/alfalfa-produ.png" },
+          { variety: "alphatec-821",    name: "ALPHATEC 821",    badge: "GL 8", t_key: "ALPHATEC821", pdf: "https://storage.googleapis.com/zinmaseedsnew/Alfalfa/AlfalfaAlphaTec%20821.pdf",         img: "https://storage.googleapis.com/zinmaimages/alfalfa-produ.png" },
+          { variety: "magna-995",       name: "MAGNA 995",       badge: "GL 9", t_key: "MAGNA995",    pdf: "https://storage.googleapis.com/zinmaseedsnew/Alfalfa/Alfalfa_Magna%20995_c.pdf",         img: "https://storage.googleapis.com/zinmaimages/alfalfa-produ.png" },
+          { variety: "alphatec-921",    name: "ALPHATEC 921",    badge: "GL 9", t_key: "ALPHATEC921", pdf: "https://storage.googleapis.com/zinmaseedsnew/Alfalfa/AlfalfaAlphaTec%20921.pdf",         img: "https://storage.googleapis.com/zinmaimages/alfalfa-produ.png" },
+          { variety: "alphatec-923",    name: "ALPHATEC 923",    badge: "GL 9", t_key: "ALPHATEC923", pdf: "https://storage.googleapis.com/cultivos/CS%20compri/Zinma_AlphaTec%20923wniw.pdf",      img: "https://storage.googleapis.com/zinmaimages/alfalfa-produ.png" },
+        ].each do |p| %>
+          <div class="alf-detail-panel <%= 'active' if p[:active] %>"
+               data-variety="<%= p[:variety] %>" data-alfalfa-filter-target="panel"
+               style="background-image: url('<%= p[:img] %>')">
+            <%= image_tag "https://storage.googleapis.com/zinmaimages/alfalfa-zinma.png", alt: p[:name], class: "alf-detail-left-img" %>
+            <div class="alf-detail-body">
+              <h3 class="alf-detail-name"><%= p[:name] %></h3>
+              <p class="alf-detail-desc"><%= t(p[:t_key]) %></p>
+              <%= link_to p[:pdf], target: "_blank", class: "alf-card-btn" do %>
+                <span>descargar ficha tecnica</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <mask id="mask0_207_3019" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+                    <rect width="24" height="24" fill="#D9D9D9"/>
+                  </mask>
+                  <g mask="url(#mask0_207_3019)">
+                    <path d="M12 15.4115C11.8795 15.4115 11.7673 15.3923 11.6635 15.3538C11.5597 15.3154 11.4609 15.2494 11.3672 15.1558L8.25775 12.0463C8.10908 11.8974 8.03567 11.7233 8.0375 11.524C8.0395 11.3247 8.11292 11.1474 8.25775 10.9922C8.41292 10.8372 8.59108 10.7572 8.79225 10.752C8.99358 10.7468 9.17183 10.8218 9.327 10.977L11.25 12.9V5.25C11.25 5.03717 11.3218 4.859 11.4655 4.7155C11.609 4.57183 11.7872 4.5 12 4.5C12.2128 4.5 12.391 4.57183 12.5345 4.7155C12.6782 4.859 12.75 5.03717 12.75 5.25V12.9L14.673 10.977C14.8218 10.8283 14.9984 10.7549 15.2028 10.7568C15.4073 10.7588 15.5871 10.8372 15.7423 10.9922C15.8871 11.1474 15.9621 11.3231 15.9672 11.5192C15.9724 11.7154 15.8974 11.8911 15.7423 12.0463L12.6328 15.1558C12.5391 15.2494 12.4403 15.3154 12.3365 15.3538C12.2327 15.3923 12.1205 15.4115 12 15.4115ZM6.30775 19.5C5.80258 19.5 5.375 19.325 5.025 18.975C4.675 18.625 4.5 18.1974 4.5 17.6923V15.7308C4.5 15.5179 4.57183 15.3398 4.7155 15.1962C4.859 15.0526 5.03717 14.9808 5.25 14.9808C5.46283 14.9808 5.641 15.0526 5.7845 15.1962C5.92817 15.3398 6 15.5179 6 15.7308V17.6923C6 17.7692 6.03208 17.8398 6.09625 17.9038C6.16025 17.9679 6.23075 18 6.30775 18H17.6923C17.7692 18 17.8398 17.9679 17.9038 17.9038C17.9679 17.8398 18 17.7692 18 17.6923V15.7308C18 15.5179 18.0718 15.3398 18.2155 15.1962C18.359 15.0526 18.5372 14.9808 18.75 14.9808C18.9628 14.9808 19.141 15.0526 19.2845 15.1962C19.4282 15.3398 19.5 15.5179 19.5 15.7308V17.6923C19.5 18.1974 19.325 18.625 18.975 18.975C18.625 19.325 18.1974 19.5 17.6923 19.5H6.30775Z" fill="white"/>
+                  </g>
+                </svg>
+              <% end %>
             </div>
           </div>
-            <div class="row">
-                <div class="col-7">
-                    <div class="tab-pane fade show active grid-card list-inline list-group" role="tabpanel" data-target="infopanel.content">
-                      <li><button class="card-type" data-bs-toggle="collapse" data-bs-target="#HYBRIFORCE" >HYBRIFORCE 3600</button></li>
-                      <li><button class="card-type" data-bs-toggle="collapse" data-bs-target="#ALPHATEC621">ALPHATEC 621</button></li>
-                      <li><button class="card-type" data-bs-toggle="collapse" data-bs-target="#MAGNA790">MAGNA 790</button></li>
-                      <li><button class="card-type" data-bs-toggle="collapse" data-bs-target="#MAGNA868">MAGNA 868</button></li>
-                      <li><button class="card-type" data-bs-toggle="collapse" data-bs-target="#ALPHATEC821">ALPHATEC 821</button></li>
-                      <li><button class="card-type" data-bs-toggle="collapse" data-bs-target="#MAGNA995">MAGNA 995</button></li>
-                      <li><button class="card-type" data-bs-toggle="collapse" data-bs-target="#ALPHATEC921">ALPHATEC 921</button></li>
-                      <li><button class="card-type" data-bs-toggle="collapse" data-bs-target="#ALPHATEC923">ALPHATEC 923</button></li>
-                    </div>
-                    <div class="tab-pane fade grid-card list-inline" role="tabpanel" data-target="infopanel.content">
-                      <li><button class="card-type" data-bs-toggle="collapse" data-bs-target="#HYBRIFORCE">HYBRIFORCE 3600</button></li>
-                      <li><button class="card-type" data-bs-toggle="collapse" data-bs-target="#ALPHATEC621">ALPHATEC 621</button></li>
-                    </div>
-                    <div class="tab-pane fade grid-card list-inline" role="tabpanel" data-target="infopanel.content">
-                      <li><button class="card-type" data-bs-toggle="collapse" data-bs-target="#MAGNA790">MAGNA 790</button></li>
-                    </div>
-                    <div class="tab-pane fade grid-card list-inline" role="tabpanel" data-target="infopanel.content">
-                      <li><button class="card-type" data-bs-toggle="collapse" data-bs-target="#ALPHATEC821">ALPHATEC 821</button></li>
-                      <li><button class="card-type" data-bs-toggle="collapse" data-bs-target="#MAGNA868">MAGNA 868</button></li>
-                    </div>
-                    <div class="tab-pane fade grid-card list-inline" role="tabpanel" data-target="infopanel.content">
-                      <li><button class="card-type" data-bs-toggle="collapse" data-bs-target="#MAGNA995">MAGNA 995</button></li>
-                      <li><button class="card-type" data-bs-toggle="collapse" data-bs-target="#ALPHATEC921">ALPHATEC 921</button></li>
-                      <li><button class="card-type" data-bs-toggle="collapse" data-bs-target="#ALPHATEC923">ALPHATEC 923</button></li>
+        <% end %>
 
-                    </div>
-                </div>
-                <div class="col-5s d-flex">
-                  <div class="espaciador2"></div>
-                  <div class="tab-content accordion accordion-flush" id="accordionFlushExample">
-                    <div class="accordion-collapse collapse show" aria-expanded="true" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample" id="HYBRIFORCE">
-                      <h1 class="font-pro" style="font-size: 35px;">HYBRIFORCE 3600</h1>
-                      <p class="desc-pro2"><%= t'HYBRIFORCE' %></p>
-                      <div class="m-5">
-                        <%= link_to "https://storage.googleapis.com/zinmaseedsnew/Alfalfa/Alfalfa_HybriForce%203600_c.pdf", target:"_blank", class:"btn-ficha" do %>
-                          <p class="m-0 mx-1"><%= t'ficha' %></p>
-                          <p class="m-0 mx-1"><%= image_tag("https://storage.googleapis.com/zinmaimages/Vector-1_w6xmqf%20(1).svg") %></p>
-                        <% end %>
-                      </div>
-                      </div>
-                    <div class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample" id="ALPHATEC621">
-                      <h1 class="font-pro" style="font-size: 35px;">ALPHATEC 621</h1>
-                      <p class="desc-pro2"><%= t'ALPHATEC621' %></p>
-                      <div class="m-5">
-                        <%= link_to "https://storage.googleapis.com/zinmaseedsnew/Alfalfa/AlfalfaAlphatec%20621.pdf", target:"_blank", class:"btn-ficha" do %>
-                          <p class="m-0 mx-1"><%= t'ficha' %></p>
-                          <p class="m-0 mx-1"><%= image_tag("https://storage.googleapis.com/zinmaimages/Vector-1_w6xmqf%20(1).svg") %></p>
-                        <% end %>
-                      </div>
-                    </div>
-                    <div class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample" id="MAGNA790">
-                      <h1 class="font-pro" style="font-size: 35px;">MAGNA 790</h1>
-                      <p class="desc-pro2"><%= t'MAGNA790' %></p>
-                      <div class="m-5">
-                        <%= link_to "https://storage.googleapis.com/zinmaseedsnew/Alfalfa/Alfalfa_Magna%20790_c.pdf", target:"_blank", class:"btn-ficha" do %>
-                          <p class="m-0 mx-1"><%= t'ficha' %></p>
-                          <p class="m-0 mx-1"><%= image_tag("https://storage.googleapis.com/zinmaimages/Vector-1_w6xmqf%20(1).svg") %></p>
-                        <% end %>
-                       </div>
-                    </div>
-                    <div class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample" id="MAGNA868">
-                      <h1 class="font-pro" style="font-size: 35px;">MAGNA 868</h1>
-                      <p class="desc-pro2"><%= t'MAGNA868' %></p>
-                       <div class="m-5">
-                        <%= link_to "https://storage.googleapis.com/zinmaseedsnew/Alfalfa/Alfalfa_Magna%20868_c.pdf", target:"_blank", class:"btn-ficha" do %>
-                          <p class="m-0 mx-1"><%= t'ficha' %></p>
-                          <p class="m-0 mx-1"><%= image_tag("https://storage.googleapis.com/zinmaimages/Vector-1_w6xmqf.svg") %></p>
-                        <% end %>
-                       </div>
-                    </div>
-                    <div class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample" id="ALPHATEC821">
-                      <h1 class="font-pro" style="font-size: 35px;">ALPHATEC 821</h1>
-                      <p class="desc-pro2"><%= t'ALPHATEC821' %></p>
-                       <div class="m-5">
-                        <%= link_to "https://storage.googleapis.com/zinmaseedsnew/Alfalfa/AlfalfaAlphaTec%20821.pdf", target:"_blank", class:"btn-ficha" do %>
-                          <p class="m-0 mx-1"><%= t'ficha' %></p>
-                          <p class="m-0 mx-1"><%= image_tag("https://storage.googleapis.com/zinmaimages/Vector-1_w6xmqf.svg") %></p>
-                        <% end %>
-                       </div>
-                    </div>
-                    <div class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample" id="MAGNA995">
-                      <h1 class="font-pro" style="font-size: 35px;">MAGNA 995</h1>
-                      <p class="desc-pro2"><%= t'MAGNA995' %></p>
-                       <div class="m-5">
-                        <%= link_to "https://storage.googleapis.com/zinmaseedsnew/Alfalfa/Alfalfa_Magna%20995_c.pdf", target:"_blank",class:"btn-ficha" do %>
-                          <p class="m-0 mx-1"><%= t'ficha' %></p>
-                          <p class="m-0 mx-1"><%= image_tag("https://storage.googleapis.com/zinmaimages/Vector-1_w6xmqf.svg") %></p>
-                        <% end %>
-                       </div>
-                    </div>
-                    <div class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample" id="ALPHATEC921">
-                      <h1 class="font-pro" style="font-size: 35px;">ALPHATEC 921</h1>
-                      <p class="desc-pro2"><%= t'ALPHATEC921' %></p>
-                       <div class="m-5">
-                        <%= link_to "https://storage.googleapis.com/zinmaseedsnew/Alfalfa/AlfalfaAlphaTec%20921.pdf", target:"_blank",class:"btn-ficha" do %>
-                          <p class="m-0 mx-1"><%= t'ficha' %></p>
-                          <p class="m-0 mx-1"><%= image_tag("https://storage.googleapis.com/zinmaimages/Vector-1_w6xmqf.svg") %></p>
-                        <% end %>
-                       </div>
-                    </div>
-                    <div class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample" id="ALPHATEC923">
-                      <h1 class="font-pro" style="font-size: 35px;">ALPHATEC 923</h1>
-                      <p class="desc-pro2"><%= t'ALPHATEC923' %></p>
-                       <div class="m-5">
-                        <%= link_to "https://storage.googleapis.com/cultivos/CS%20compri/Zinma_AlphaTec%20923wniw.pdf", target:"_blank",class:"btn-ficha" do %>
-                          <p class="m-0 mx-1"><%= t'ficha' %></p>
-                          <p class="m-0 mx-1"><%= image_tag("https://storage.googleapis.com/zinmaimages/Vector-1_w6xmqf.svg") %></p>
-                        <% end %>
-                       </div>
-                    </div>
-                 </div>
-                </div>
-        </div>
-</div>
-  <div class="intro mt-5" style="height: 696px;">
-    <div class="container">
-      <div class="d-flex justify-content-center flex-column align-items-center p-5 products-zinmas" >
-        <%= image_tag("https://storage.googleapis.com/zinmaimages/sorgo_1_qpsrr0.png",alt:"ilustration", class:"position-absolute opacity-50", loading:"lazy") %>
-        <h1 class="font-pro m-4"><%= t'alfalfa' %></h1>
-        <p class="desc-pro m-4"><%= t('description-alfalfa') %></p>
+      </div><%# /alf-detail-panels %>
+    </div><%# /alf-layout %>
+  </div>
+</section>
+
+<%# ── PROGRAMA DE MEJORAMIENTO ────────────────────────────────── %>
+<section class="alf-programa-section">
+  <div class="container">
+    <div class="alf-programa-card">
+      <div class="alf-programa-img-wrap">
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/Frame%201244833484.png", alt: "Programa de Mejoramiento", class: "alf-programa-img" %>
       </div>
-      <div class="d-flex justify-content-center" style="position: relative;">
-          <p class="pro-primer"><%= t'primera-calida' %></p>
-          <%= image_tag("https://storage.googleapis.com/zinmaimages/Arrow_16_futvng.svg", class:"flechas-pro", alt:"arrow",style:"rotate: 8deg;") %>
-          <%= image_tag("https://storage.googleapis.com/zinmaimages/Alfalfa_web%20(1).png",  class:"bolsa",  alt:"bolsa alfalfa",loading:"lazy") %>
-          <%= image_tag("https://storage.googleapis.com/zinmaimages/Arrow_17_udmr0w.svg", class:"flechas-pro", alt:"arrow", style:"rotate: 353deg;" ) %>
-          <p class="pro-rend"><%= t'rendimiento-com' %></p>
+      <div class="alf-programa-content">
+        <div>
+          <span class="alf-programa-label">Alianza estratégica</span>
+          <h2 class="alf-programa-title">PROGRAMA DE MEJORAMIENTO</h2>
+        </div>
+        <div>
+
+          <ul class="alf-programa-list">
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <mask id="mask0_207_3030" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="28" height="28">
+                  <rect width="28" height="28" fill="#D9D9D9"/>
+                </mask>
+                <g mask="url(#mask0_207_3030)">
+                  <path d="M14.0003 25.0833C12.029 25.0833 10.4182 24.8006 9.1677 24.2352C7.91723 23.6699 7.29199 22.9393 7.29199 22.0433C7.29199 21.6888 7.41206 21.356 7.6522 21.0449C7.89215 20.7338 8.23349 20.4533 8.67624 20.2035C8.88119 20.0689 9.1048 20.0229 9.34708 20.0655C9.58935 20.1081 9.77787 20.2319 9.91262 20.4368C10.0472 20.6417 10.0883 20.8635 10.036 21.1021C9.98369 21.3407 9.85506 21.5272 9.65012 21.6618C9.52295 21.7067 9.40142 21.7628 9.28553 21.8301C9.16945 21.8974 9.10023 21.9646 9.07787 22.0319C9.27076 22.3806 9.84476 22.6846 10.7999 22.944C11.7548 23.2035 12.8216 23.3333 14.0003 23.3333C15.179 23.3333 16.2459 23.2035 17.2008 22.944C18.1559 22.6846 18.7299 22.3806 18.9228 22.0319C18.9004 21.9646 18.8312 21.8974 18.7151 21.8301C18.5992 21.7628 18.4777 21.7067 18.3505 21.6618C18.1456 21.5272 18.017 21.3407 17.9647 21.1021C17.9124 20.8635 17.9535 20.6417 18.088 20.4368C18.2228 20.2319 18.4113 20.1081 18.6536 20.0655C18.8959 20.0229 19.1195 20.0689 19.3244 20.2035C19.7672 20.4533 20.1085 20.7338 20.3485 21.0449C20.5886 21.356 20.7087 21.6888 20.7087 22.0433C20.7087 22.9393 20.0834 23.6699 18.833 24.2352C17.5825 24.8006 15.9716 25.0833 14.0003 25.0833ZM14.0003 21.0741C13.7894 21.0741 13.5785 21.037 13.3677 20.963C13.1567 20.8889 12.9615 20.7815 12.782 20.641C10.6447 18.918 9.04958 17.2368 7.99666 15.5975C6.94355 13.9581 6.41699 12.3472 6.41699 10.7648C6.41699 9.46653 6.64624 8.32903 7.10474 7.35234C7.56324 6.37564 8.15513 5.55781 8.88041 4.89884C9.60588 4.24006 10.4192 3.745 11.3205 3.41367C12.2215 3.08234 13.1148 2.91667 14.0003 2.91667C14.8858 2.91667 15.7791 3.08234 16.6802 3.41367C17.5814 3.745 18.3948 4.24006 19.1202 4.89884C19.8455 5.55781 20.4374 6.37564 20.8959 7.35234C21.3544 8.32903 21.5837 9.46653 21.5837 10.7648C21.5837 12.3472 21.0571 13.9581 20.004 15.5975C18.9511 17.2368 17.356 18.918 15.2186 20.641C15.0391 20.7815 14.8439 20.8889 14.633 20.963C14.4222 21.037 14.2113 21.0741 14.0003 21.0741ZM14.0003 12.71C14.5821 12.71 15.079 12.5058 15.491 12.0975C15.9033 11.6891 16.1094 11.1903 16.1094 10.6009C16.1094 10.0191 15.9033 9.52224 15.491 9.11021C15.079 8.69799 14.5821 8.49188 14.0003 8.49188C13.4259 8.49188 12.9309 8.69799 12.5152 9.11021C12.0992 9.52224 11.8913 10.0191 11.8913 10.6009C11.8913 11.1903 12.0992 11.6891 12.5152 12.0975C12.9309 12.5058 13.4259 12.71 14.0003 12.71Z" fill="#0092CB"/>
+                </g>
+              </svg>
+              <span class="text-alf">¿Porqué producimos en <br> Estados Unidos?</span>
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <mask id="mask0_207_3035" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="28" height="28">
+                  <rect width="28" height="28" fill="#D9D9D9"/>
+                </mask>
+                <g mask="url(#mask0_207_3035)">
+                  <path d="M12.7757 15.2436L10.8822 13.3679C10.7207 13.2063 10.5206 13.1237 10.282 13.12C10.0434 13.1163 9.8336 13.2049 9.65257 13.3857C9.4836 13.5549 9.39911 13.7598 9.39911 14.0005C9.39911 14.2413 9.4836 14.4462 9.65257 14.6154L12.0375 17.0003C12.2485 17.2111 12.4946 17.3165 12.7757 17.3165C13.0569 17.3165 13.303 17.2111 13.5139 17.0003L18.3489 12.1654C18.5223 11.9917 18.6079 11.7886 18.6056 11.5561C18.6034 11.3235 18.5179 11.1167 18.3489 10.9357C18.1679 10.7549 17.9599 10.6614 17.725 10.6554C17.4903 10.6494 17.2825 10.7369 17.1014 10.9179L12.7757 15.2436ZM9.81211 24.7137L8.1989 22.0012L5.14748 21.3459C4.88576 21.2951 4.67673 21.1575 4.5204 20.9332C4.36407 20.7088 4.30165 20.4657 4.33315 20.204L4.63153 17.0654L2.55632 14.6915C2.37685 14.5002 2.28711 14.2698 2.28711 14.0005C2.28711 13.7312 2.37685 13.5009 2.55632 13.3096L4.63153 10.9357L4.33315 7.79707C4.30165 7.53535 4.36407 7.2923 4.5204 7.06791C4.67673 6.84352 4.88576 6.70595 5.14748 6.6552L8.1989 5.99982L9.81211 3.28732C9.95269 3.0571 10.1441 2.90009 10.3864 2.81628C10.6287 2.73248 10.8747 2.74521 11.1246 2.85449L14.0007 4.07045L16.8769 2.85449C17.1267 2.74521 17.3728 2.73248 17.6151 2.81628C17.8573 2.90009 18.0488 3.0571 18.1894 3.28732L19.8026 5.99982L22.854 6.6552C23.1157 6.70595 23.3247 6.84352 23.4811 7.06791C23.6374 7.2923 23.6998 7.53535 23.6683 7.79707L23.3699 10.9357L25.4452 13.3096C25.6246 13.5009 25.7144 13.7312 25.7144 14.0005C25.7144 14.2698 25.6246 14.5002 25.4452 14.6915L23.3699 17.0654L23.6683 20.204C23.6998 20.4657 23.6374 20.7088 23.4811 20.9332C23.3247 21.1575 23.1157 21.2951 22.854 21.3459L19.8026 22.0012L18.1894 24.7137C18.0488 24.944 17.8573 25.101 17.6151 25.1848C17.3728 25.2686 17.1267 25.2558 16.8769 25.1466L14.0007 23.9306L11.1246 25.1466C10.8747 25.2558 10.6287 25.2686 10.3864 25.1848C10.1441 25.101 9.95269 24.944 9.81211 24.7137Z" fill="#0092CB"/>
+                </g>
+              </svg>
+              <span class="text-alf">Estamos únicamente en el <br>segmento premium de alfalfas.</span>
+            </li>
+            <li>
+              <div class="p-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 19 19" fill="none">
+                  <path d="M9.50175 19C8.18775 19 6.95267 18.7507 5.7965 18.252C4.64033 17.7533 3.63467 17.0766 2.7795 16.2218C1.92433 15.3669 1.24725 14.3617 0.74825 13.206C0.249417 12.0503 0 10.8156 0 9.50175C0 8.18775 0.249333 6.95267 0.748 5.7965C1.24667 4.64033 1.92342 3.63467 2.77825 2.7795C3.63308 1.92433 4.63833 1.24725 5.794 0.74825C6.94967 0.249417 8.18442 0 9.49825 0C10.8123 0 12.0473 0.249333 13.2035 0.748C14.3597 1.24667 15.3653 1.92342 16.2205 2.77825C17.0757 3.63308 17.7528 4.63833 18.2518 5.794C18.7506 6.94967 19 8.18442 19 9.49825C19 10.8123 18.7507 12.0473 18.252 13.2035C17.7533 14.3597 17.0766 15.3653 16.2218 16.2205C15.3669 17.0757 14.3617 17.7528 13.206 18.2518C12.0503 18.7506 10.8156 19 9.50175 19ZM8.5 17.45V15.5C7.95 15.5 7.47917 15.3042 7.0875 14.9125C6.69583 14.5208 6.5 14.05 6.5 13.5V12.5L1.7 7.7C1.65 8 1.60417 8.3 1.5625 8.6C1.52083 8.9 1.5 9.2 1.5 9.5C1.5 11.5167 2.1625 13.2833 3.4875 14.8C4.8125 16.3167 6.48333 17.2 8.5 17.45ZM15.4 14.9C16.0833 14.15 16.6042 13.3125 16.9625 12.3875C17.3208 11.4625 17.5 10.4988 17.5 9.4965C17.5 7.85917 17.0474 6.36392 16.1423 5.01075C15.2371 3.65742 14.023 2.68075 12.5 2.08075V2.5C12.5 3.05 12.3042 3.52083 11.9125 3.9125C11.5208 4.30417 11.05 4.5 10.5 4.5H8.5V6.5C8.5 6.78333 8.40417 7.02083 8.2125 7.2125C8.02083 7.40417 7.78333 7.5 7.5 7.5H5.5V9.5H11.5C11.7833 9.5 12.0208 9.59583 12.2125 9.7875C12.4042 9.97917 12.5 10.2167 12.5 10.5V13.5H13.5C13.9333 13.5 14.325 13.6292 14.675 13.8875C15.025 14.1458 15.2667 14.4833 15.4 14.9Z" fill="#0092CB"/>
+                </svg>
+              </div>
+              <span class="text-alf">Alphatec es un programa <br> global.</span>
+            </li>
+          </ul>
+          <%= link_to "#", class: "alf-programa-btn" do %>
+            VER PROGRAMA
+          <% end %>
+        </div>
       </div>
     </div>
   </div>
+</section>
+
+<%# ── BANNER ALFALFAS PREMIUM ─────────────────────────────────── %>
+<section class="alf-banner-section">
+  <div class="container alf-banner-container">
+    <div class="alf-banner-grid">
+      <div class="alf-banner-side alf-banner-side--left">
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/layer1.png", alt: "Alfalfas", class: "alf-banner-layer-img" %>
+        <span class="alf-banner-word">ALFALFAS</span>
+      </div>
+      <svg class="alf-banner-line" xmlns="http://www.w3.org/2000/svg" height="4" viewBox="0 0 580 4" fill="none" preserveAspectRatio="none">
+        <path d="M0 2H580" stroke="url(#alf-grad)" stroke-width="4"/>
+        <defs>
+          <linearGradient id="alf-grad" x1="0" y1="2.5" x2="580" y2="2.5" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#CE1A20"/>
+            <stop offset="0.326923" stop-color="#EE7515"/>
+            <stop offset="0.625" stop-color="#667500"/>
+            <stop offset="1" stop-color="#0092CB"/>
+          </linearGradient>
+        </defs>
+      </svg>
+      <div class="alf-banner-center">
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/layer2.png", alt: "Alfalfas Premium", class: "alf-banner-img" %>
+      </div>
+      <div class="alf-banner-side alf-banner-side--right">
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/layer3.png", alt: "Premium", class: "alf-banner-layer-img" %>
+        <span class="alf-banner-word">PREMIUM</span>
+      </div>
+    </div>
+  </div>
+</section>

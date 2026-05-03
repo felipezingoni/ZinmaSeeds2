@@ -12,7 +12,8 @@ Rails.application.routes.draw do
   resources :users, except: [:new, :create]
 
   scope '(:locale)', locale: /#{I18n.available_locales.join("|")}/ do
-    resources :products, only: [:index, :show], param: :slug
+    resources :products, only: [:show], param: :slug
+    get 'products', to: redirect { |p, r| "/#{p[:locale]}/products/alfalfa".delete_prefix("//") }
 
     get 'about-us', to: 'pages#aboutus', as: :about_us
     get 'servicios', to: 'pages#servicios', as: :servicios

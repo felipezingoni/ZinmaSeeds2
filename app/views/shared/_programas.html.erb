@@ -6,7 +6,7 @@
         <p class="programas-desc"><%= t 'programas-desc' %></p>
       </div>
       <div class="programas-images">
-        <%= link_to products_path + "#alfalfa", class: "programas-img-card programas-img-card--alfalfa" do %>
+        <%= link_to product_path("alfalfa"), class: "programas-img-card programas-img-card--alfalfa" do %>
           <div class="programas-img-area">
             <%= image_tag "https://storage.googleapis.com/zinmaimages/Frame%201244833473.png", alt:"Alfalfa", class:"programas-img-bg" %>
             <%= image_tag "https://storage.googleapis.com/zinmaimages/alfalfa-zinma.png", alt:"Alfalfa Zinma", class:"programas-img", data: { controller: "reveal", reveal_delay: "0.1" } %>
@@ -24,7 +24,7 @@
           </div>
         <% end %>
 
-        <%= link_to products_path + "#sorgo", class: "programas-img-card programas-img-card--sorgo" do %>
+        <%= link_to product_path("sorgo"), class: "programas-img-card programas-img-card--sorgo" do %>
           <div class="programas-img-area">
             <%= image_tag "https://storage.googleapis.com/zinmaimages/xorgo.png", alt:"Sorgo", class:"programas-img-bg" %>
             <%= image_tag "https://storage.googleapis.com/zinmaimages/sorgo-zinma.png", alt:"Sorgo Zinma", class:"programas-img", data: { controller: "reveal", reveal_delay: "0.25" } %>

@@ -5,6 +5,7 @@
 @import "components/intro";
 @import "components/home";
 @import "components/products";
+@import "components/alfalfa";
 @import "components/contact";
 @import "components/nosotros";
 @import "components/map";
@@ -18,6 +19,19 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+// Accesible para screen readers y crawlers, invisible visualmente
+.seo-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 body {
   --main-bg-color: rgba(255, 247, 240, 1);
   --main-font-color: rgba(108, 112, 89, 1) ;
