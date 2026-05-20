@@ -1,3 +1,14 @@
+@keyframes navSlideDown {
+  from {
+    top: -108px;
+    opacity: 0;
+  }
+  to {
+    top: 0;
+    opacity: 1;
+  }
+}
+
 .logo {
   height: 37px;
   width: 135px;
@@ -8,6 +19,12 @@
   box-shadow: 0px 4px 20px 2px rgba(208, 208, 208, 0.15);
 }
 
+body.pages.home .navbar {
+  position: relative;
+  z-index: 1001;
+  animation: navSlideDown 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
 .nav-letter {
   color: #1e1e1c;
   font-size: 16px;
@@ -16,7 +33,7 @@
   text-transform: uppercase;
 
   &.nav-home {
-    font-size: 16px;
+    // font-size: 16px;
     font-weight: 600;
   }
 }

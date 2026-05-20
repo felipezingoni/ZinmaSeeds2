@@ -1,0 +1,177 @@
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<%# H1 semántico para SEO — visualmente oculto %>
+<h1 class="seo-only">Programa de Mejoramiento Alfalfa — Zinma Seeds</h1>
+
+<% check_icon = raw('<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M12.3436 16.504L9.63339 13.7935C9.47181 13.6321 9.26871 13.5495 9.0241 13.5456C8.77968 13.5419 8.57289 13.6245 8.40372 13.7935C8.23475 13.9627 8.15027 14.1676 8.15027 14.4083C8.15027 14.6491 8.23475 14.854 8.40372 15.0232L11.6053 18.2248C11.8163 18.4356 12.0624 18.541 12.3436 18.541C12.6247 18.541 12.8708 18.4356 13.0818 18.2248L19.5725 11.734C19.7339 11.5725 19.8165 11.3694 19.8204 11.1248C19.8241 10.8803 19.7415 10.6735 19.5725 10.5044C19.4033 10.3354 19.1984 10.2509 18.9577 10.2509C18.717 10.2509 18.512 10.3354 18.3428 10.5044L12.3436 16.504ZM14.0014 25.0833C12.4684 25.0833 11.0275 24.7924 9.6786 24.2107C8.32974 23.6289 7.15646 22.8394 6.15877 21.842C5.16107 20.8447 4.37114 19.6719 3.78897 18.3237C3.207 16.9754 2.91602 15.5349 2.91602 14.002C2.91602 12.469 3.2069 11.0281 3.78868 9.67925C4.37046 8.33039 5.16 7.15712 6.15731 6.15942C7.15461 5.16173 8.3274 4.3718 9.67568 3.78963C11.024 3.20766 12.4645 2.91667 13.9973 2.91667C15.5303 2.91667 16.9712 3.20756 18.3201 3.78934C19.669 4.37112 20.8422 5.16066 21.8399 6.15796C22.8376 7.15527 23.6276 8.32806 24.2097 9.67634C24.7917 11.0246 25.0827 12.4652 25.0827 13.998C25.0827 15.531 24.7918 16.9719 24.21 18.3208C23.6282 19.6696 22.8387 20.8429 21.8414 21.8406C20.8441 22.8383 19.6713 23.6282 18.323 24.2104C16.9747 24.7924 15.5342 25.0833 14.0014 25.0833Z" fill="#0092CB"/></svg>') %>
+
+<%# ── HERO ──────────────────────────────────────────────────────── %>
+<section class="alfprog-hero">
+  <%= image_tag "https://storage.googleapis.com/zinmaimages/image%203.png", alt: "Bolsa Alfalfa Zinma", class: "alfprog-hero-bag" %>
+  <div class="alfprog-hero-content">
+    <h2 class="alfprog-hero-title">PROGRAMA DE<br><%= I18n.locale == :en ? "IMPROVEMENT PROGRAM".split.last : "MEJORAMIENTO" %></h2>
+    <svg class="alfprog-hero-line" xmlns="http://www.w3.org/2000/svg" height="7" viewBox="0 0 580 7" fill="none" preserveAspectRatio="none">
+      <path d="M0 3.5H580" stroke="url(#alfprog-hero-grad)" stroke-width="7"/>
+      <defs>
+        <linearGradient id="alfprog-hero-grad" x1="0" y1="3.5" x2="580" y2="3.5" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#CE1A20"/>
+          <stop offset="0.326923" stop-color="#EE7515"/>
+          <stop offset="0.625" stop-color="#667500"/>
+          <stop offset="1" stop-color="#0092CB"/>
+        </linearGradient>
+      </defs>
+    </svg>
+  </div>
+</section>
+
+<%# ── BREEDING PROGRAM ───────────────────────────────────────── %>
+<section class="alfprog-breeding-section">
+  <div class="container">
+    <h2 class="alfprog-breeding-title">BREEDING PROGRAM</h2>
+    <div class="alfprog-steps">
+      <% [
+        { num: "1", label: "REP. ARGENTINA", name_key: "alfprog-step1-name", desc_key: "alfprog-step1-desc",
+          icon: "https://storage.googleapis.com/zinmaimages/arg.png" },
+        { num: "2", label: "OESTE USA",      name_key: "alfprog-step2-name", desc_key: "alfprog-step2-desc",
+          icon: "https://storage.googleapis.com/zinmaimages/usa.png" },
+        { num: "3", label: "GLOBAL",         name_key: "alfprog-step3-name", desc_key: "alfprog-step3-desc",
+          icon: "https://storage.googleapis.com/zinmaimages/mundo.png" },
+      ].each do |s| %>
+        <div class="alfprog-step">
+          <span class="alfprog-step-num"><%= s[:num] %></span>
+          <div class="alfprog-step-icon-wrap">
+            <%= image_tag s[:icon], alt: s[:label], class: "alfprog-step-icon" %>
+          </div>
+          <p class="alfprog-step-label"><%= s[:label] %></p>
+          <h3 class="alfprog-step-name"><%= t(s[:name_key]) %></h3>
+          <p class="alfprog-step-desc"><%= t(s[:desc_key]) %></p>
+        </div>
+      <% end %>
+    </div>
+  </div>
+</section>
+
+<%# ── BREEDER ─────────────────────────────────────────────────── %>
+<section class="alfprog-breeder-section">
+  <div class="container d-flex justify-content-center">
+    <div class="alfprog-breeder-card">
+      <%= image_tag "https://storage.googleapis.com/zinmaimages/dan.jpg", alt: "Dan Darfners", class: "alfprog-breeder-photo" %>
+      <div class="alfprog-breeder-content">
+        <h2 class="alfprog-breeder-name">BREEDER: DAN DARFNERS</h2>
+        <ul class="alfprog-check-list">
+          <li><%= check_icon %><%= t('alfprog-breeder-1') %></li>
+          <li><%= check_icon %><%= t('alfprog-breeder-2') %></li>
+          <li><%= check_icon %>Magna (2005)</li>
+          <li><%= check_icon %>Alphatec (2020)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<%# ── CARACTERÍSTICAS PROGRAMA ───────────────────────────────── %>
+<section class="alfprog-caract-section">
+  <div class="container">
+    <div class="alfprog-caract-card">
+      <div class="alfprog-caract-img-wrap">
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/programa-de-mejoramiento.png", alt: "Programa Zinma", class: "alfprog-caract-img" %>
+      </div>
+      <div class="alfprog-caract-content">
+        <div>
+          <p class="alfprog-caract-label"><%= t('alfprog-prog-label') %></p>
+          <h2 class="alfprog-caract-title"><%= t('alfprog-prog-title') %></h2>
+        </div>
+        <ul class="alfprog-check-list">
+          <li><%= check_icon %><%= t('alfprog-prog-1') %></li>
+          <li><%= check_icon %><%= t('alfprog-prog-2') %></li>
+          <li><%= check_icon %><%= t('alfprog-prog-3') %></li>
+          <li><%= check_icon %><%= t('alfprog-prog-4') %></li>
+          <li><%= check_icon %><%= t('alfprog-prog-5') %></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<%# ── CARACTERÍSTICAS ALFALFA ────────────────────────────────── %>
+<section class="alfprog-caract-section alfprog-caract-section--alt">
+  <div class="container">
+    <div class="alfprog-caract-card">
+      <div class="alfprog-caract-content">
+        <div>
+          <p class="alfprog-caract-label"><%= t('alfprog-alf-label') %></p>
+          <h2 class="alfprog-caract-title">ALFALFA</h2>
+        </div>
+        <ul class="alfprog-check-list">
+          <li><%= check_icon %><%= t('alfprog-alf-1') %></li>
+          <li><%= check_icon %><%= t('alfprog-alf-2') %></li>
+          <li><%= check_icon %><%= t('alfprog-alf-3') %></li>
+          <li><%= check_icon %><%= t('alfprog-alf-4') %></li>
+        </ul>
+      </div>
+      <div class="alfprog-caract-img-wrap">
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/programa-de-mejoramiento2.png", alt: "Alfalfa Zinma", class: "alfprog-caract-img" %>
+      </div>
+    </div>
+  </div>
+</section>
+
+<%# ── GALERÍA ─────────────────────────────────────────────────── %>
+<section class="alfprog-gallery-section">
+  <div class="container">
+    <div class="alfprog-gallery-header">
+      <h2 class="alfprog-gallery-title"><%= t('alfprog-gallery-title') %></h2>
+      <div class="alfprog-gallery-nav">
+        <button class="alfprog-nav-btn alfprog-swiper-prev" aria-label="Anterior">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <button class="alfprog-nav-btn alfprog-swiper-next" aria-label="Siguiente">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="swiper alfprog-swiper">
+      <div class="swiper-wrapper">
+        <% [
+          { img: "https://storage.googleapis.com/zinmaimages/Image-1.png", caption_key: "alfprog-caption-1" },
+          { img: "https://storage.googleapis.com/zinmaimages/Image-2.png", caption_key: "alfprog-caption-2" },
+          { img: "https://storage.googleapis.com/zinmaimages/Image.png",   caption_key: "alfprog-caption-3" },
+          { img: "https://storage.googleapis.com/zinmaimages/Image-2.png", caption_key: "alfprog-caption-2" },
+          { img: "https://storage.googleapis.com/zinmaimages/Image.png",   caption_key: "alfprog-caption-3" },
+        ].each do |slide| %>
+          <div class="swiper-slide alfprog-slide">
+            <%= image_tag slide[:img], alt: t(slide[:caption_key]), class: "alfprog-slide-img" %>
+            <p class="alfprog-slide-caption"><%= t(slide[:caption_key]) %></p>
+          </div>
+        <% end %>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+(function() {
+  function initAlfprogSwiper() {
+    if (typeof Swiper === 'undefined') { setTimeout(initAlfprogSwiper, 100); return; }
+    new Swiper('.alfprog-swiper', {
+      slidesPerView: 3,
+      spaceBetween: 0,
+      navigation: {
+        nextEl: '.alfprog-swiper-next',
+        prevEl: '.alfprog-swiper-prev',
+      },
+      breakpoints: {
+        0:   { slidesPerView: 1, spaceBetween: 0 },
+        640: { slidesPerView: 2, spaceBetween: 0 },
+        1024: { slidesPerView: 3, spaceBetween: 0 },
+      }
+    });
+  }
+  initAlfprogSwiper();
+})();
+</script>

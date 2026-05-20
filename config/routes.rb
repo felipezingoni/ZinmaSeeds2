@@ -16,7 +16,7 @@ Rails.application.routes.draw do
     get 'products', to: redirect { |p, r| "/#{p[:locale]}/products/alfalfa".delete_prefix("//") }
 
     get 'about-us', to: 'pages#aboutus', as: :about_us
-    get 'servicios', to: 'pages#servicios', as: :servicios
+    get 'servicios/programa-de-mejoramiento', to: 'pages#alfalfa_programa', as: :programa_mejoramiento
     # get 'contact', to: 'pages#contact', as: :contact
     resources :contacts, only: [ :create]
     get 'contact', to: 'contacts#new', as: :contact

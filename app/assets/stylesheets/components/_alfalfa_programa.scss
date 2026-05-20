@@ -1,0 +1,403 @@
+$alfprog-dark: #1E1E1C;
+$alfprog-gray: #6B6B6B;
+$alfprog-teal: #2B7A6B;
+
+// ── HERO ──────────────────────────────────────────────────────────
+.alfprog-hero {
+  position: relative;
+  width: 100%;
+  height: 620px;
+  background-image: linear-gradient(rgba(0,0,0,0.32), rgba(0,0,0,0.32)),
+    url("https://storage.googleapis.com/zinmaimages/Hero22332.png");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 8%;
+  overflow: hidden;
+
+  @media (max-width: 1024px) { height: 480px; }
+  @media (max-width: 768px)  { height: 380px; padding: 0 24px; justify-content: center; }
+}
+
+.alfprog-hero-bag {
+  position: absolute;
+  left: 15%;
+  bottom: 16%;
+  height: 68%;
+  width: auto;
+  object-fit: contain;
+  z-index: 1;
+
+  @media (max-width: 1024px) { left: 4%; height: 60%; }
+  @media (max-width: 768px)  { display: none; }
+}
+
+.alfprog-hero-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 50%;
+  padding-left: 90px;
+
+  @media (max-width: 1024px) { width: 60%; }
+  @media (max-width: 768px)  { width: 100%; }
+}
+
+.alfprog-hero-title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 88px;
+  font-weight: 400;
+  color: #ffffff;
+  line-height: 1;
+  margin: 0 0 20px;
+
+  @media (max-width: 1024px) { font-size: 68px; }
+  @media (max-width: 768px)  { font-size: 52px; }
+}
+
+.alfprog-hero-line {
+  width: 100%;
+  display: block;
+}
+
+// ── BREEDING PROGRAM ─────────────────────────────────────────────
+.alfprog-breeding-section {
+  background: #ffffff;
+  padding: 80px 0 72px;
+
+  @media (max-width: 768px) { padding: 48px 0 40px; }
+}
+
+.alfprog-breeding-title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 36px;
+  font-weight: 400;
+  color: $alfprog-dark;
+  text-align: center;
+  letter-spacing: 0.05em;
+  margin: 0 0 56px;
+}
+
+.alfprog-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+
+  @media (max-width: 768px) { grid-template-columns: 1fr; gap: 40px; }
+}
+
+.alfprog-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 0 40px;
+  position: relative;
+
+  @media (max-width: 1024px) { padding: 0 20px; }
+  @media (max-width: 768px)  { padding: 0 16px; }
+
+  &:not(:last-child) {
+    border-right: 1px solid #e8e8e8;
+    @media (max-width: 768px) { border-right: none; border-bottom: 1px solid #e8e8e8; padding-bottom: 40px; }
+  }
+}
+
+.alfprog-step-num {
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: $alfprog-gray;
+  width: 28px;
+  height: 28px;
+  border: 1.5px solid #d0d0d0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.alfprog-step-icon-wrap {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-bottom: 16px;
+  background: #f0f0f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.alfprog-step-icon {
+  width: 100%;
+  height: 26%;
+  object-fit: contain;
+}
+
+.alfprog-step-label {
+  font-family: "Inter", sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  color: $alfprog-gray;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin: 0 0 6px;
+}
+
+.alfprog-step-name {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 30px;
+  font-weight: 400;
+  color: $alfprog-dark;
+  line-height: 1;
+  margin: 0 0 12px;
+}
+
+.alfprog-step-desc {
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: $alfprog-gray;
+  margin: 0;
+}
+
+// ── BREEDER ─────────────────────────────────────────────────────
+.alfprog-breeder-section {
+  padding: 64px 0;
+
+  @media (max-width: 768px) { padding: 40px 0; }
+}
+
+.alfprog-breeder-card {
+  background-color: #EDEBE6;
+  width: 70%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 48px;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 40px 52px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+
+  @media (max-width: 1024px) { width: 90%; gap: 32px; padding: 36px 40px; }
+  @media (max-width: 768px)  {
+    width: 100%;
+    flex-direction: column;
+    padding: 32px 24px;
+    gap: 24px;
+    text-align: center;
+  }
+}
+
+.alfprog-breeder-photo {
+  width: 348px;
+  height: 348px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  object-position: bottom;
+
+  @media (max-width: 1024px) { width: 240px; height: 240px; }
+  @media (max-width: 768px)  { width: 180px; height: 180px; }
+}
+
+.alfprog-breeder-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.alfprog-breeder-name {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 36px;
+  font-weight: 400;
+  color: $alfprog-dark;
+  line-height: 1.1;
+  margin: 0;
+}
+
+// ── CHECK LIST ────────────────────────────────────────────────────
+.alfprog-check-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: $alfprog-dark;
+
+    svg { flex-shrink: 0; margin-top: 1px; }
+  }
+}
+
+// ── CARACTERÍSTICAS ──────────────────────────────────────────────
+.alfprog-caract-section {
+  padding: 64px 0;
+  background: #ffffff;
+
+  @media (max-width: 768px) { padding: 40px 0; }
+
+  &--alt {
+    background: #f8f8f6;
+  }
+}
+
+.alfprog-caract-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 32px rgba(0,0,0,0.08);
+
+  @media (max-width: 768px) { grid-template-columns: 1fr; }
+}
+
+.alfprog-caract-img-wrap {
+  overflow: hidden;
+  min-height: 380px;
+
+  @media (max-width: 768px) { min-height: 240px; }
+}
+
+.alfprog-caract-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.alfprog-caract-content {
+  padding: 52px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  background: #ffffff;
+  justify-content: space-between;
+
+  @media (max-width: 1024px) { padding: 40px 32px; }
+  @media (max-width: 768px)  { padding: 36px 24px; }
+}
+
+.alfprog-caract-label {
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  color: $alfprog-gray;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin: 0 0 6px;
+}
+
+.alfprog-caract-title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 48px;
+  font-weight: 400;
+  color: $alfprog-dark;
+  line-height: 1;
+  margin: 0;
+
+  @media (max-width: 1024px) { font-size: 40px; }
+  @media (max-width: 768px)  { font-size: 36px; }
+}
+
+// ── GALERÍA ──────────────────────────────────────────────────────
+.alfprog-gallery-section {
+  background: #ffffff;
+  padding: 64px 0 80px;
+
+  @media (max-width: 768px) { padding: 40px 0 56px; }
+}
+
+.alfprog-gallery-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 32px;
+}
+
+.alfprog-gallery-title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 36px;
+  font-weight: 400;
+  color: $alfprog-dark;
+  margin: 0;
+}
+
+.alfprog-gallery-nav {
+  display: flex;
+  gap: 10px;
+}
+
+.alfprog-nav-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1.5px solid #d0d0d0;
+  background: transparent;
+  color: $alfprog-dark;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease;
+
+  &:hover {
+    border-color: $alfprog-dark;
+    background: $alfprog-dark;
+    color: #ffffff;
+  }
+}
+
+.alfprog-swiper {
+  overflow: hidden;
+
+  .swiper-wrapper {
+    gap: 10px;
+  }
+}
+
+.alfprog-slide {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 539px;
+
+  @media (max-width: 768px) { height: auto; }
+}
+
+.alfprog-slide-img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+
+  @media (max-width: 1024px) { height: 240px; }
+  @media (max-width: 768px)  { height: 220px; }
+}
+
+.alfprog-slide-caption {
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  color: $alfprog-gray;
+  margin: 0;
+  line-height: 1.4;
+}

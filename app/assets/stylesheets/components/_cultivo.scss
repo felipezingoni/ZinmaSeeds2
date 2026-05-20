@@ -1,0 +1,482 @@
+$cult-color: #CE1A20;
+$cult-dark:  #1E1E1C;
+$cult-gray:  #6B6B6B;
+
+// ── HERO ──────────────────────────────────────────────────────────
+.cult-hero {
+  position: relative;
+  width: 100%;
+  height: 520px;
+  background-image: url("https://storage.googleapis.com/zinmaimages/cultivos%20de%20servicios.png");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  @media (max-width: 1024px) { height: 440px; }
+  @media (max-width: 768px)  { height: 360px; }
+}
+
+.cult-hero-center-img {
+  position: absolute;
+  bottom: -139px;
+  left: 52.5%;
+  transform: translateX(-50%);
+  height: 143%;
+  width: auto;
+  object-fit: contain;
+  pointer-events: none;
+  z-index: 1;
+
+  @media (max-width: 1024px) { height: 110%; bottom: -80px; }
+  @media (max-width: 768px)  { height: 70%; bottom: 0; }
+}
+
+.cult-hero-text {
+  position: relative;
+  z-index: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding: 0 72px 32px;
+  gap: 131px;
+
+  @media (max-width: 1024px) { gap: 48px; padding: 0 40px 28px; }
+  @media (max-width: 768px)  { gap: 16px; padding: 0 24px 24px; flex-direction: column; align-items: flex-start; }
+}
+
+.cult-hero-title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 95px;
+  font-weight: 400;
+  color: #ffffff;
+  line-height: 89.332px;
+  letter-spacing: 0.02em;
+
+  @media (max-width: 1024px) { font-size: 72px; line-height: 1; }
+  @media (max-width: 768px)  { font-size: 52px; line-height: 1; }
+}
+
+.cult-hero-sub {
+  font-family: "Inter", sans-serif;
+  font-size: 30px;
+  font-weight: 400;
+  color: #ffffff;
+  line-height: 1.1;
+  text-align: right;
+  text-shadow: 0 0 10.528px rgba(0, 0, 0, 0.25);
+
+  @media (max-width: 1024px) { font-size: 22px; }
+  @media (max-width: 768px)  { font-size: 18px; text-align: left; }
+}
+
+// ── VARIEDADES ────────────────────────────────────────────────────
+.cult-varieties-section {
+  background: #EDEBE6;
+  padding: 64px 0 80px;
+
+  @media (max-width: 768px) { padding: 40px 0 56px; }
+}
+
+// Tabs
+.cult-tabs-row {
+  width: 70%;
+  border-bottom: 1px solid #6a69699e;
+  margin: 0 auto 32px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  &::-webkit-scrollbar { display: none; }
+
+  @media (max-width: 768px) { width: 90%; }
+}
+
+.cult-tabs {
+  display: flex;
+  width: max-content;
+  min-width: 100%;
+  justify-content: center;
+}
+
+.cult-tab {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 26px;
+  font-weight: 400;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: $cult-dark;
+  background: transparent;
+  border: none;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -1px;
+  padding: 14px 24px;
+  cursor: pointer;
+  transition: color 0.2s ease, border-color 0.2s ease;
+
+  &:hover { color: $cult-color; }
+
+  &.active {
+    color: $cult-color;
+    border-bottom-color: $cult-color;
+  }
+
+  @media (max-width: 576px) {
+    font-size: 18px;
+    padding: 10px 14px;
+  }
+}
+
+// ── LAYOUT ────────────────────────────────────────────────────────
+.cult-layout {
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+  gap: 16px;
+  align-items: start;
+  max-width: 1025px;
+  margin: 0 auto;
+
+  @media (max-width: 768px) { grid-template-columns: 1fr; }
+}
+
+.cult-list {
+  @media (max-width: 768px) {
+    border-right: none;
+    margin: auto 20px;
+  }
+}
+
+.cult-list-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-left: 3px solid transparent;
+  transition: background 0.15s ease, border-color 0.15s ease;
+
+  @media (max-width: 768px) { border-bottom: 1px solid #80808036; }
+}
+
+.cult-list-chevron {
+  display: none;
+  margin-left: auto;
+  flex-shrink: 0;
+  transition: transform 0.25s ease;
+
+  @media (max-width: 768px) { display: block; }
+
+  .cult-list-item.active & { transform: rotate(180deg); }
+}
+
+.cult-list-name {
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  color: #6A6A69;
+  line-height: 24px;
+  transition: color 0.2s ease;
+
+  .cult-list-item.active & { color: $cult-color; }
+}
+
+.cult-list-icon {
+  visibility: hidden;
+  flex-shrink: 0;
+
+  .cult-list-item.active & { visibility: visible; }
+}
+
+// Right detail panels
+.cult-detail-panels {
+  display: flex;
+  flex-direction: column;
+
+  @media (max-width: 768px) { display: none; }
+}
+
+.cult-detail-panel {
+  display: none;
+  flex-direction: row;
+  align-items: stretch;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 670px;
+  border-radius: 24px;
+  height: 393px;
+
+  &.active { display: flex; }
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    margin-bottom: 8px;
+    min-height: 320px;
+  }
+}
+
+.cult-detail-left-img {
+  width: 215px;
+  height: 300px;
+  flex-shrink: 0;
+  object-fit: contain;
+  align-self: center;
+  padding-left: 36px;
+
+  @media (max-width: 768px) {
+    width: 158px;
+    height: 220px;
+    padding-top: 20px;
+    align-self: center;
+    padding-left: 0;
+  }
+}
+
+.cult-detail-body {
+  padding: 40px 48px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  justify-content: center;
+
+  @media (max-width: 768px) { padding: 28px 24px; }
+}
+
+.cult-detail-name {
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #FFFFFF;
+  line-height: 24px;
+  margin-bottom: 16px;
+  letter-spacing: -0.54px;
+}
+
+.cult-detail-desc {
+  font-family: "Inter", sans-serif;
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 24px;
+  color: #FFFFFF;
+  margin-bottom: 28px;
+}
+
+.cult-card-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: "Inter", sans-serif;
+  text-transform: uppercase;
+  font-size: 13px;
+  font-weight: 600;
+  color: #ffffff;
+  text-decoration: none;
+  border: 1.5px solid #ffffff;
+  border-radius: 100px;
+  padding: 9px 18px;
+  align-self: flex-start;
+  transition: background 0.2s ease, color 0.2s ease;
+
+  &:hover {
+    background: $cult-color;
+    color: #ffffff;
+  }
+}
+
+// ── PROGRAMA ──────────────────────────────────────────────────────
+.cult-programa-section {
+  background: #ffffff;
+  padding: 80px 0;
+
+  @media (max-width: 768px) { padding: 48px 0; }
+}
+
+.cult-programa-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 32px rgba(0,0,0,0.08);
+
+  @media (max-width: 768px) { grid-template-columns: 1fr; }
+}
+
+.cult-programa-img-wrap {
+  overflow: hidden;
+  min-height: 380px;
+
+  @media (max-width: 768px) { min-height: 240px; }
+}
+
+.cult-programa-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.cult-programa-content {
+  padding: 56px 52px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #ffffff;
+
+  @media (max-width: 1024px) { padding: 40px 36px; }
+  @media (max-width: 768px)  { padding: 36px 24px; }
+}
+
+.cult-programa-label {
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: $cult-gray;
+  margin-bottom: 12px;
+}
+
+.cult-programa-title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 48px;
+  font-weight: 400;
+  color: $cult-dark;
+  line-height: 1.05;
+  margin-bottom: 32px;
+
+  @media (max-width: 1024px) { font-size: 40px; }
+  @media (max-width: 768px)  { font-size: 34px; margin-bottom: 20px; }
+}
+
+.cult-programa-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: $cult-dark;
+
+    svg { flex-shrink: 0; margin-top: 1px; }
+  }
+}
+
+.cult-programa-btn {
+  display: inline-block;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #ffffff;
+  background-color: $cult-dark;
+  text-decoration: none;
+  border: 1.5px solid $cult-dark;
+  border-radius: 100px;
+  padding: 10px 24px;
+  align-self: flex-start;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+
+  &:hover {
+    background: $cult-color;
+    border-color: $cult-color;
+    color: #ffffff;
+  }
+}
+
+// ── BANNER ────────────────────────────────────────────────────────
+.cult-banner-section {
+  overflow: hidden;
+}
+
+.cult-banner-container {
+  margin-top: 60px;
+  margin-bottom: 60px;
+
+  @media (max-width: 768px) { margin-top: 32px; margin-bottom: 32px; }
+}
+
+.cult-banner-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  height: 500px;
+  border-radius: 24px;
+  overflow: hidden;
+
+  @media (max-width: 1024px) { height: 380px; }
+  @media (max-width: 768px)  { grid-template-columns: 1fr; height: auto; }
+}
+
+.cult-banner-side {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  overflow: hidden;
+
+  @media (max-width: 768px) { min-height: 240px; }
+}
+
+.cult-banner-side--right {
+  justify-content: flex-end;
+}
+
+.cult-banner-layer-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.cult-banner-content {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  pointer-events: none;
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    justify-content: space-around;
+  }
+}
+
+.cult-banner-word {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 75px;
+  font-weight: 400;
+  color: #ffffff;
+  line-height: 0.95;
+  letter-spacing: 0.02em;
+
+  @media (max-width: 1024px) { font-size: 58px; }
+  @media (max-width: 768px)  { font-size: 44px; }
+}
+
+.cult-banner-line {
+  width: 40%;
+  display: block;
+  pointer-events: none;
+  flex-shrink: 0;
+
+  @media (max-width: 768px) { width: 62%; }
+  @media (max-width: 480px) { width: 62%; rotate: 90deg; }
+}

@@ -14,6 +14,12 @@ class PagesController < ApplicationController
   def servicios
   end
 
+  def alfalfa_programa
+    @title            = "Programa de Mejoramiento Alfalfa | Zinma Seeds"
+    @meta_description = "Conocé el programa de mejoramiento genético de alfalfa de Zinma Seeds: selección en Argentina, producción en Oeste USA y venta global."
+    @canonical_url    = request.original_url
+  end
+
   # def contact
   # end
 end

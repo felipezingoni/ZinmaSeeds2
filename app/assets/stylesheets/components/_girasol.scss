@@ -1,0 +1,349 @@
+$gir-gold:  #C9A227;
+$gir-dark:  #1E1E1C;
+$gir-gray:  #6B6B6B;
+
+// ── HERO ──────────────────────────────────────────────────────────
+.gir-hero {
+  position: relative;
+  width: 100%;
+  height: 520px;
+  background-image: linear-gradient(rgba(0,0,0,0.28), rgba(0,0,0,0.28)),
+    url("https://storage.googleapis.com/zinmaimages/girasol-hero.png");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 48px;
+
+  @media (max-width: 1024px) { height: 420px; }
+  @media (max-width: 768px)  { height: 340px; padding-bottom: 28px; }
+}
+
+.girasol2 {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  bottom: 0;
+  z-index: 103;
+
+  @media (max-width: 768px) { object-fit: cover; }
+}
+
+.gir-hero-title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 180px;
+  font-weight: 400;
+  color: #ffffff;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  position: relative;
+  z-index: 101;
+  bottom: 35%;
+
+  @media (max-width: 1024px) { font-size: 130px; }
+  @media (max-width: 768px)  { font-size: 72px; bottom: 40%; }
+  @media (max-width: 480px)  { font-size: 80px; }
+}
+
+// ── VARIEDAD — SINGLE CARD ────────────────────────────────────────
+.gir-varieties-section {
+  padding: 64px 0;
+
+  @media (max-width: 768px) { padding: 40px 0; }
+}
+
+.gir-card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  border-radius: 20px;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  max-width: 740px;
+  margin: 0 auto;
+  min-height: 352px;
+  padding: 32px 36px;
+  gap: 24px;
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    max-width: 100%;
+    padding: 24px;
+  }
+}
+
+.gir-card-bag {
+  height: 245px;
+  width: auto;
+  object-fit: contain;
+  flex-shrink: 0;
+
+  @media (max-width: 576px) { height: 150px; }
+}
+
+.gir-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.gir-card-name {
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.3;
+  letter-spacing: -0.3px;
+  margin: 0;
+}
+
+.gir-card-desc {
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 1.6;
+  color: rgba(255,255,255,0.85);
+  margin: 0;
+}
+
+.gir-card-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: "Inter", sans-serif;
+  text-transform: uppercase;
+  font-size: 11px;
+  font-weight: 600;
+  color: #ffffff;
+  text-decoration: none;
+  border: 1.5px solid #ffffff;
+  border-radius: 100px;
+  padding: 8px 16px;
+  align-self: flex-start;
+  transition: background 0.2s ease, color 0.2s ease;
+
+  &:hover {
+    background: $gir-gold;
+    border-color: $gir-gold;
+    color: #ffffff;
+  }
+}
+
+// ── CARACTERÍSTICAS ────────────────────────────────────────────────
+.gir-caract-section {
+  background: #ffffff;
+  padding: 80px 0;
+
+  @media (max-width: 768px) { padding: 48px 0; }
+}
+
+.gir-caract-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 32px rgba(0,0,0,0.08);
+
+  @media (max-width: 768px) { grid-template-columns: 1fr; }
+}
+
+.gir-caract-img-wrap {
+  overflow: hidden;
+  min-height: 380px;
+
+  @media (max-width: 768px) { min-height: 260px; }
+}
+
+.gir-caract-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.gir-caract-content {
+  padding: 56px 52px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #ffffff;
+
+  @media (max-width: 1024px) { padding: 40px 36px; }
+  @media (max-width: 768px)  { padding: 36px 24px; }
+}
+
+.gir-caract-label {
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  color: $gir-gray;
+  margin: 0 0 8px;
+}
+
+.gir-caract-title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 48px;
+  font-weight: 400;
+  color: $gir-dark;
+  line-height: 1.05;
+  margin: 0 0 32px;
+
+  @media (max-width: 1024px) { font-size: 40px; }
+  @media (max-width: 768px)  { font-size: 36px; }
+}
+
+.gir-caract-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-family: "Inter", sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    color: $gir-dark;
+
+    &::before {
+      content: "•";
+      color: $gir-gold;
+      font-size: 18px;
+      line-height: 1.2;
+      flex-shrink: 0;
+    }
+  }
+}
+
+.gir-caract-key {
+  color: $gir-gray;
+}
+
+.gir-caract-btn {
+  display: inline-block;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #ffffff;
+  background-color: $gir-dark;
+  text-decoration: none;
+  border: 1.5px solid $gir-dark;
+  border-radius: 100px;
+  padding: 10px 24px;
+  align-self: flex-start;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+
+  &:hover {
+    background: $gir-gold;
+    border-color: $gir-gold;
+    color: #ffffff;
+  }
+}
+
+// ── BANNER 3 PANELES ──────────────────────────────────────────────
+.gir-banner-section {
+  overflow: hidden;
+}
+
+.gir-banner-container {
+  margin-top: 60px;
+  margin-bottom: 60px;
+
+  @media (max-width: 768px) { margin-top: 32px; margin-bottom: 32px; }
+}
+
+.gir-banner-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 380px 1fr;
+  gap: 0;
+  height: 500px;
+
+  @media (max-width: 1024px) { grid-template-columns: 1fr 280px 1fr; height: 380px; }
+  @media (max-width: 768px)  { grid-template-columns: 1fr; height: auto; }
+}
+
+.gir-banner-side {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+
+  @media (max-width: 768px) { min-height: 220px; }
+}
+
+.gir-banner-side--left {
+  border-radius: 24px 0 0 24px;
+
+  @media (max-width: 768px) { border-radius: 24px 24px 0 0; }
+}
+
+.gir-banner-side--right {
+  border-radius: 0 24px 24px 0;
+
+  @media (max-width: 768px) { border-radius: 0 0 24px 24px; }
+}
+
+.gir-banner-layer-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.gir-banner-word {
+  position: relative;
+  z-index: 1;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 96px;
+  font-weight: 400;
+  color: #ffffff;
+  line-height: 1;
+  letter-spacing: 0.02em;
+
+  @media (max-width: 1024px) { font-size: 72px; }
+  @media (max-width: 768px)  { font-size: 56px; }
+}
+
+.gir-banner-center {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  @media (max-width: 768px) { height: 280px; }
+}
+
+.gir-banner-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.gir-banner-line {
+  position: absolute;
+  top: 50%;
+  left: 30%;
+  width: 42%;
+  transform: translateY(-50%) rotate(180deg);
+  display: block;
+  z-index: 10;
+  pointer-events: none;
+
+  @media (max-width: 768px) { display: none; }
+}

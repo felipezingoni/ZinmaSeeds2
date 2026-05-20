@@ -119,7 +119,7 @@
     left: 40.3%;
     top: 36.7%;
     font-family: "Bebas Neue", sans-serif;
-    font-size: unquote("min(192.2413px, 21.4vh)");
+    font-size: 13.3vw;
     font-weight: 400;
     letter-spacing: 0px;
     color: #ffffff;
@@ -302,21 +302,23 @@
     left: 3.2%;
     top: 23.1%;
     font-family: "Bebas Neue", sans-serif;
-    font-size: unquote("min(9.7vw, 16vh)");
+    font-size: 9.7vw;
     font-weight: 400;
     color: #ffffff;
-    line-height: 0.95;
+    line-height: 0.85;
     margin: 0;
     z-index: 2;
     opacity: 0;
     animation: bagFadeUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.2s forwards;
+
+    @media (min-width: 1480px) { font-size: 143px; }
   }
 
-  // Body text — Inter 16px w400, top=440/900=48.9%, width=490/1440=34%
+  // Body text — Inter 16px w400, width=490/1440=34%
   .hero-s3-body {
     position: absolute;
     left: 3.2%;
-    top: 53.9%;
+    top: 58%;
     width: 34%;
     font-family: "Inter", sans-serif;
     font-size: 16px;
@@ -329,11 +331,11 @@
     animation: bagFadeUp 0.7s ease 0.35s forwards;
   }
 
-  // "sobre nosotros" button — Inter 16px w700, top=721/900=80.1%
+  // "sobre nosotros" button — Inter 16px w700
   .hero-s3-btn {
     position: absolute;
     left: 3.5%;
-    top: 66.1%;
+    top: 74%;
     font-family: "Inter", sans-serif;
     font-size: 16px;
     font-weight: 700;
@@ -357,25 +359,25 @@
 
   // ── altura reducida (laptop pequeño / ventana sin maximizar) ───────────────
   @media (max-height: 720px) {
-    .hero-s3-headline { font-size: unquote("min(9.7vw, 11.5vh)"); }
-    .hero-s3-body     { top: 60%; font-size: 14px; line-height: 20px; }
-    .hero-s3-btn      { top: 77%; }
+    .hero-s3-headline { font-size: 9.7vw; }
+    .hero-s3-body     { top: 62%; font-size: 14px; line-height: 20px; }
+    .hero-s3-btn      { top: 80%; }
   }
 
   // ── altura muy pequeña (landscape mobile / ~500px) ──────────────────────
   @media (max-height: 500px) {
     .hero-s3-eyebrow  { top: 10%; font-size: 11px; }
-    .hero-s3-headline { top: 16%; font-size: unquote("min(9.7vw, 9vh)"); }
+    .hero-s3-headline { top: 16%; font-size: 9.7vw; }
     .hero-s3-body     { display: none; }
-    .hero-s3-btn      { top: 68%; }
+    .hero-s3-btn      { top: 72%; }
   }
 
   // ── ancho pequeño (móvil portrait) ──────────────────────────────────────
   @media (max-width: 768px) {
     .hero-s3-eyebrow  { font-size: 12px; white-space: normal; width: 85%; }
     .hero-s3-headline { font-size: 18vw; }
-    .hero-s3-body     { width: 85%; top: 47%; }
-    .hero-s3-btn      { top: 68%; }
+    .hero-s3-body     { width: 85%; top: 45%; }
+    .hero-s3-btn      { top: 75%; }
   }
 }
 
@@ -426,17 +428,18 @@
 
 .hero-pagination {
   position: absolute;
-  bottom: 85px !important;
+  bottom: 45px !important;
   z-index: 20;
 
   .swiper-pagination-bullet {
     width: 10px;
     height: 10px;
-    background-color: #aeaeae;
+    background-color: rgba(255, 255, 255, 0.4);
     opacity: 1;
   }
   .swiper-pagination-bullet-active {
-    background-color: #1e1e1c;
+    background-color: #ffffff;
+    transform: scale(1.3);
   }
 }
 
@@ -658,8 +661,8 @@
 
 .home-products-container {
   background-color: #FAF8F5;
-  padding: 20px;
-  border-radius: 15px;
+  padding: 31px 40px;
+  border-radius: 24px;
 }
 
 .home-products-titulo {
@@ -737,7 +740,7 @@
   background-size: cover;
   background-position: bottom;
   background-repeat: no-repeat;
-  border-radius: 16px;
+  border-radius: 24px;
   overflow: hidden;
   min-height: 480px;
   height: 547px;

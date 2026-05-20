@@ -1,78 +1,169 @@
-<div>
+<%# H1 semántico para SEO — visualmente oculto, visible para crawlers %>
+<h1 class="seo-only">Cultivos de Servicios Zinma Seeds — Avena Strigosa, Vicia Villosa, Triticale, Rababito</h1>
+
+<%# ── HERO ──────────────────────────────────────────────────────── %>
+<section class="cult-hero">
+  <%# <%= image_tag "https://storage.googleapis.com/zinmaimages/rabanito22.png", alt: "", class: "cult-hero-center-img" %>
+  <div class="cult-hero-text">
+    <span class="cult-hero-title"><%= t('Cultivos').upcase %></span>
+    <p class="cult-hero-sub"><%= t('cult-hero-sub') %></p>
+  </div>
+</section>
+
+<%# ── VARIEDADES ──────────────────────────────────────────────── %>
+<section class="cult-varieties-section" data-controller="cultivos-filter">
   <div class="container">
-    <div class="row container">
-        <div class="col-7">
-        <div class="grid-card list-inline">
-            <li><button class="card-type" data-bs-toggle="collapse" data-bs-target="#RABANITO">RABANITO</button></li>
-            <li><button class="card-type" data-bs-toggle="collapse" data-bs-target="#VICIA">VICIA</button></li>
-            <li><button class="card-type" data-bs-toggle="collapse" data-bs-target="#AVENANEGRA">AVENA NEGRA</button></li>
-            <li><button class="card-type" data-bs-toggle="collapse" data-bs-target="#CENTENO">CENTENO</button></li>
-        </div>
-        </div>
-        <div class="col-5s d-flex">
-            <div class="espaciador2"></div>
-              <div class="tab-content accordion accordion-flush" id="accordionFlushExample">
-                <div class="accordion-collapse collapse show" aria-expanded="true" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample" id="RABANITO">
-                  <h1 class="font-pro" style="font-size: 35px;"><%= t'rabanito-nom' %></h1>
-                  <p class="desc-pro2"><%= t'RABANITO' %></p>
-                  <div class="m-5">
-                    <%= link_to "https://storage.googleapis.com/cultivos/CS%20compri/Cultivo%20de%20Servicio_Rabanito%20Forrajero%20BOKITO_c.pdf", target:"_blank",class:"btn-ficha" do %>
-                      <p class="m-0 mx-1"><%= t'ficha' %></p>
-                      <p class="m-0 mx-1"><%= image_tag("https://storage.googleapis.com/zinmaimages/Vector-1_w6xmqf.svg") %></p>
-                    <% end %>
-                  </div>
-                </div>
-                <div class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample" id="VICIA">
-                  <h1 class="font-pro" style="font-size: 35px;"><%= t'vicia-nom' %></h1>
-                  <p class="desc-pro2"><%= t'VICIA' %></p>
-                  <div class="m-5">
-                    <%= link_to "https://storage.googleapis.com/cultivos/CS%20compri/Cultivo%20de%20Servicio_Vicia%20Villosa%20MASSA_c.pdf", target:"_blank",class:"btn-ficha" do %>
-                      <p class="m-0 mx-1"><%= t'ficha' %></p>
-                      <p class="m-0 mx-1"><%= image_tag("https://storage.googleapis.com/zinmaimages/Vector-1_w6xmqf.svg") %></p>
-                    <% end %>
-                  </div>
-                </div>
-                <div class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample" id="AVENANEGRA">
-                  <h1 class="font-pro" style="font-size: 35px;"><%= t'avena-nom' %></h1>
-                  <p class="desc-pro2"><%= t'AVENA-NEGRA' %></p>
-                  <div class="m-5">
-                    <%= link_to "https://storage.googleapis.com/cultivos/CS%20compri/Cultivo%20de%20Servicio_Avena%20Negra%20ITACUA%CC%81_c.pdf", target:"_blank",class:"btn-ficha" do %>
-                      <p class="m-0 mx-1"><%= t'ficha' %></p>
-                      <p class="m-0 mx-1"><%= image_tag("https://storage.googleapis.com/zinmaimages/Vector-1_w6xmqf.svg") %></p>
-                    <% end %>
-                  </div>
-                </div>
-                <div class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample" id="CENTENO">
-                  <h1 class="font-pro" style="font-size: 35px;"><%= t'centeno-nom' %></h1>
-                  <p class="desc-pro2"><%= t'CENTENO' %></p>
-                  <div class="m-5">
-                    <%= link_to "https://storage.googleapis.com/cultivos/CS%20compri/Cultivo%20de%20Servicio_Centeno%20Don%20Ewald%20INTA_c.pdf", target:"_blank",class:"btn-ficha" do %>
-                      <p class="m-0 mx-1"><%= t'ficha' %></p>
-                      <p class="m-0 mx-1"><%= image_tag("https://storage.googleapis.com/zinmaimages/Vector-1_w6xmqf.svg") %></p>
-                    <% end %>
-                  </div>
-                </div>
-              </div>
-        </div>
-    </div>
-  </div>
 
-
-
-  <div class="intro mt-5" style="height: 696px;">
-    <div class="container">
-      <div class="d-flex justify-content-center flex-column align-items-center p-5 products-zinmas" >
-        <%= image_tag("https://storage.googleapis.com/zinmaimages/sorgo_1_qpsrr0.png",alt:"ilustrations", class:"position-absolute opacity-50") %>
-        <h1 class="font-pro m-4"><%= t'Cultivos' %></h1>
-        <p class="desc-pro m-4"><%= t'description-cultivos' %></p>
+    <%# Tabs %>
+    <div class="cult-tabs-row">
+      <div class="cult-tabs">
+        <button class="cult-tab active" data-grade="avena-strigosa"  data-action="click->cultivos-filter#filter">AVENA STRIGOSA</button>
+        <button class="cult-tab"        data-grade="rababito"        data-action="click->cultivos-filter#filter">RABABITO</button>
+        <button class="cult-tab"        data-grade="vicia-villosa"   data-action="click->cultivos-filter#filter">VICIA VILLOSA</button>
+        <button class="cult-tab"        data-grade="triticale"       data-action="click->cultivos-filter#filter">TRITICALE</button>
       </div>
-        <div class="d-flex justify-content-center" style="position: relative;">
-          <p class="pro-primer"><%= t'primera-calida' %></p>
-          <%= image_tag("https://storage.googleapis.com/zinmaimages/Arrow_16_futvng.svg",alt:"arrow", class:"flechas-pro", style:"rotate: 8deg;") %>
-          <%= image_tag("https://storage.googleapis.com/zinmaimages/Cultivos_web.png",alt:"Bolsa de Cultivos",  class:"bolsa") %>
-          <%= image_tag("https://storage.googleapis.com/zinmaimages/Arrow_17_udmr0w.svg",alt:"arrow", class:"flechas-pro", style:"rotate: 353deg;") %>
-          <p class="pro-rend"><%= t'rendimiento-com' %></p>
+    </div>
+
+    <div class="cult-layout">
+      <%# LEFT: lista de variedades %>
+      <div class="cult-list">
+
+        <% [
+          { grade: "avena-strigosa", variety: "itacua",       name: "ITACUA",  active: true },
+          { grade: "rababito",       variety: "bokito",        name: "BOKITO" },
+          { grade: "vicia-villosa",  variety: "pampa",         name: "PAMPA" },
+          { grade: "vicia-villosa",  variety: "massa",         name: "MASSA" },
+          { grade: "triticale",      variety: "yavu",          name: "YAVÚ" },
+        ].each do |v| %>
+          <div class="cult-list-item <%= 'active' if v[:active] %>"
+               data-grade="<%= v[:grade] %>" data-variety="<%= v[:variety] %>"
+               data-action="click->cultivos-filter#select" data-cultivos-filter-target="item">
+            <svg class="cult-list-icon" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 40 40" fill="none">
+              <mask id="cult-icon-<%= v[:variety] %>" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="40" height="40">
+                <rect width="40" height="40" fill="#D9D9D9"/>
+              </mask>
+              <g mask="url(#cult-icon-<%= v[:variety] %>)">
+                <path d="M20.0013 26.0746L26.0751 20.0008L20.0013 13.9271L18.2609 15.6675L21.3442 18.7508H13.7513V21.2508H21.3442L18.2609 24.3341L20.0013 26.0746ZM20.0042 35.8341C17.8142 35.8341 15.7557 35.4186 13.8288 34.5875C11.9019 33.7564 10.2257 32.6285 8.80047 31.2037C7.37519 29.779 6.24672 28.1036 5.41505 26.1775C4.58366 24.2514 4.16797 22.1935 4.16797 20.0037C4.16797 17.8137 4.58352 15.7553 5.41464 13.8283C6.24575 11.9014 7.37366 10.2253 8.79839 8.79998C10.2231 7.3747 11.8985 6.24623 13.8246 5.41456C15.7507 4.58317 17.8087 4.16748 19.9984 4.16748C22.1884 4.16748 24.2469 4.58304 26.1738 5.41415C28.1007 6.24526 29.7769 7.37318 31.2021 8.7979C32.6274 10.2226 33.7559 11.898 34.5876 13.8241C35.4189 15.7503 35.8346 17.8082 35.8346 19.9979C35.8346 22.1879 35.4191 24.2464 34.588 26.1733C33.7569 28.1003 32.6289 29.7764 31.2042 31.2017C29.7795 32.6269 28.1041 33.7554 26.178 34.5871C24.2519 35.4185 22.1939 35.8341 20.0042 35.8341ZM20.0013 33.3341C23.7235 33.3341 26.8763 32.0425 29.4596 29.4591C32.043 26.8758 33.3346 23.723 33.3346 20.0008C33.3346 16.2786 32.043 13.1258 29.4596 10.5425C26.8763 7.95915 23.7235 6.66748 20.0013 6.66748C16.2791 6.66748 13.1263 7.95915 10.543 10.5425C7.95964 13.1258 6.66797 16.2786 6.66797 20.0008C6.66797 23.723 7.95964 26.8758 10.543 29.4591C13.1263 32.0425 16.2791 33.3341 20.0013 33.3341Z" fill="#CE1A20"/>
+              </g>
+            </svg>
+            <span class="cult-list-name"><%= v[:name] %></span>
+            <svg class="cult-list-chevron" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <mask id="cult-chev-<%= v[:variety] %>" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="20" height="20">
+                <rect x="8.74228e-07" y="20" width="20" height="20" transform="rotate(-90 8.74228e-07 20)" fill="#D9D9D9"/>
+              </mask>
+              <g mask="url(#cult-chev-<%= v[:variety] %>)">
+                <path d="M9.99891 12.3463L16.2762 6.06897C16.4418 5.90341 16.6367 5.82272 16.861 5.82688C17.0854 5.83119 17.2804 5.91612 17.446 6.08167C17.6116 6.24737 17.6943 6.44237 17.6943 6.66668C17.6943 6.89098 17.6116 7.08598 17.446 7.25168L11.0662 13.6442C10.9155 13.7949 10.7467 13.9065 10.5597 13.9792C10.3728 14.0518 10.1859 14.0881 9.99891 14.0881C9.81197 14.0881 9.62503 14.0518 9.43808 13.9792C9.25114 13.9065 9.08232 13.7949 8.93162 13.6442L2.53891 7.25168C2.37336 7.08598 2.29273 6.88883 2.29704 6.66022C2.30135 6.43161 2.38628 6.23452 2.55183 6.06897C2.71739 5.90341 2.91239 5.82063 3.13683 5.82063C3.36114 5.82063 3.55607 5.90341 3.72162 6.06897L9.99891 12.3463Z" fill="#AFAFAF"/>
+              </g>
+            </svg>
+          </div>
+        <% end %>
+
+      </div><%# /cult-list %>
+
+      <%# RIGHT: paneles de detalle %>
+      <div class="cult-detail-panels">
+
+        <% img_bg  = "https://storage.googleapis.com/zinmaimages/Frame%201244833558.png"
+           img_bag = "https://storage.googleapis.com/zinmaimages/image%202cult.png"
+        %>
+
+        <% [
+          { variety: "itacua", name: "AVENA STRIGOSA ITACUA", desc: "Avena negra de ciclo largo, ideal como cobertura y supresora de malezas.", pdf: "#", img: img_bg, left_img: img_bag, active: true },
+          { variety: "bokito", name: "RABABITO BOKITO",        desc: "Excelente cultivo de cobertura con alta producción de biomasa.",          pdf: "#", img: img_bg, left_img: img_bag },
+          { variety: "pampa",  name: "VICIA VILLOSA PAMPA",   desc: "Leguminosa fijadora de nitrógeno, alta palatabilidad.",                    pdf: "#", img: img_bg, left_img: img_bag },
+          { variety: "massa",  name: "VICIA VILLOSA MASSA",   desc: "Variedad de mayor vigor y producción de materia seca.",                    pdf: "#", img: img_bg, left_img: img_bag },
+          { variety: "yavu",   name: "TRITICALE YAVÚ",        desc: "Híbrido trigo-centeno de alto rendimiento forrajero y resistencia.",       pdf: "#", img: img_bg, left_img: img_bag },
+        ].each do |p| %>
+          <div class="cult-detail-panel <%= 'active' if p[:active] %>"
+               data-variety="<%= p[:variety] %>" data-cultivos-filter-target="panel"
+               style="background-image: url('<%= p[:img] %>')">
+            <%= image_tag p[:left_img], alt: p[:name], class: "cult-detail-left-img" %>
+            <div class="cult-detail-body">
+              <h3 class="cult-detail-name"><%= p[:name] %></h3>
+              <p class="cult-detail-desc"><%= p[:desc] %></p>
+              <%= link_to p[:pdf], target: "_blank", class: "cult-card-btn" do %>
+                <span><%= t('ficha').upcase %></span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <mask id="cult-dl-<%= p[:variety] %>" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+                    <rect width="24" height="24" fill="#D9D9D9"/>
+                  </mask>
+                  <g mask="url(#cult-dl-<%= p[:variety] %>)">
+                    <path d="M12 15.4115C11.8795 15.4115 11.7673 15.3923 11.6635 15.3538C11.5597 15.3154 11.4609 15.2494 11.3672 15.1558L8.25775 12.0463C8.10908 11.8974 8.03567 11.7233 8.0375 11.524C8.0395 11.3247 8.11292 11.1474 8.25775 10.9922C8.41292 10.8372 8.59108 10.7572 8.79225 10.752C8.99358 10.7468 9.17183 10.8218 9.327 10.977L11.25 12.9V5.25C11.25 5.03717 11.3218 4.859 11.4655 4.7155C11.609 4.57183 11.7872 4.5 12 4.5C12.2128 4.5 12.391 4.57183 12.5345 4.7155C12.6782 4.859 12.75 5.03717 12.75 5.25V12.9L14.673 10.977C14.8218 10.8283 14.9984 10.7549 15.2028 10.7568C15.4073 10.7588 15.5871 10.8372 15.7423 10.9922C15.8871 11.1474 15.9621 11.3231 15.9672 11.5192C15.9724 11.7154 15.8974 11.8911 15.7423 12.0463L12.6328 15.1558C12.5391 15.2494 12.4403 15.3154 12.3365 15.3538C12.2327 15.3923 12.1205 15.4115 12 15.4115ZM6.30775 19.5C5.80258 19.5 5.375 19.325 5.025 18.975C4.675 18.625 4.5 18.1974 4.5 17.6923V15.7308C4.5 15.5179 4.57183 15.3398 4.7155 15.1962C4.859 15.0526 5.03717 14.9808 5.25 14.9808C5.46283 14.9808 5.641 15.0526 5.7845 15.1962C5.92817 15.3398 6 15.5179 6 15.7308V17.6923C6 17.7692 6.03208 17.8398 6.09625 17.9038C6.16025 17.9679 6.23075 18 6.30775 18H17.6923C17.7692 18 17.8398 17.9679 17.9038 17.9038C17.9679 17.8398 18 17.7692 18 17.6923V15.7308C18 15.5179 18.0718 15.3398 18.2155 15.1962C18.359 15.0526 18.5372 14.9808 18.75 14.9808C18.9628 14.9808 19.141 15.0526 19.2845 15.1962C19.4282 15.3398 19.5 15.5179 19.5 15.7308V17.6923C19.5 18.1974 19.325 18.625 18.975 18.975C18.625 19.325 18.1974 19.5 17.6923 19.5H6.30775Z" fill="white"/>
+                  </g>
+                </svg>
+              <% end %>
+            </div>
+          </div>
+        <% end %>
+
+      </div><%# /cult-detail-panels %>
+    </div><%# /cult-layout %>
+  </div>
+</section>
+
+<%# ── PROGRAMA ─────────────────────────────────────────────────── %>
+<section class="cult-programa-section">
+  <div class="container">
+    <div class="cult-programa-card">
+      <div class="cult-programa-img-wrap">
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/cultivo.png", alt: "Cultivos de Servicio", class: "cult-programa-img" %>
+      </div>
+      <div class="cult-programa-content">
+        <div>
+          <p class="cult-programa-label"><%= t('cult-prog-label') %></p>
+          <h2 class="cult-programa-title"><%= t('cult-prog-title') %></h2>
+          <ul class="cult-programa-list">
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="#CE1A20"/><path d="M5.5 10.5L8.5 13.5L14.5 7" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span><%= t('cult-prog-bullet1') %></span>
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="#CE1A20"/><path d="M5.5 10.5L8.5 13.5L14.5 7" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span><%= t('cult-prog-bullet2') %></span>
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="#CE1A20"/><path d="M5.5 10.5L8.5 13.5L14.5 7" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span><%= t('cult-prog-bullet3') %></span>
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="#CE1A20"/><path d="M5.5 10.5L8.5 13.5L14.5 7" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span><%= t('cult-prog-bullet4') %></span>
+            </li>
+          </ul>
         </div>
+        <%= link_to contact_path, class: "cult-programa-btn" do %>
+          <%= t('contacto').upcase %>
+        <% end %>
+      </div>
     </div>
   </div>
-</div>
+</section>
+
+<%# ── BANNER ──────────────────────────────────────────────────── %>
+<section class="cult-banner-section">
+  <div class="container cult-banner-container">
+    <div class="cult-banner-grid">
+      <div class="cult-banner-side cult-banner-side--left">
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/cultivo%202.png", alt: "Rentabilidad", class: "cult-banner-layer-img" %>
+      </div>
+      <div class="cult-banner-side cult-banner-side--right">
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/cultivo4.png", alt: "Tu Campo", class: "cult-banner-layer-img" %>
+      </div>
+      <div class="cult-banner-content">
+        <span class="cult-banner-word"><%= t('cult-banner-word1') %></span>
+        <svg class="cult-banner-line" xmlns="http://www.w3.org/2000/svg" height="7" viewBox="0 0 580 7" fill="none" preserveAspectRatio="none">
+          <path d="M0 3.5H580" stroke="url(#cult-grad)" stroke-width="7"/>
+          <defs>
+            <linearGradient id="cult-grad" x1="0" y1="3.5" x2="580" y2="3.5" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#CE1A20"/>
+              <stop offset="0.326923" stop-color="#EE7515"/>
+              <stop offset="0.625" stop-color="#667500"/>
+              <stop offset="1" stop-color="#0092CB"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <span class="cult-banner-word"><%= t('cult-banner-word2') %></span>
+      </div>
+    </div>
+  </div>
+</section>

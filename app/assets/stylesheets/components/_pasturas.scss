@@ -1,0 +1,741 @@
+$past-green: #9CB10D;
+$past-dark: #1E1E1C;
+$past-gray: #6B6B6B;
+$past-bg:   #F7F7F5;
+
+// ── HERO SWIPER ───────────────────────────────────────────────────
+.past-hero-swiper-section {
+  position: relative;
+  width: 100%;
+}
+
+.past-hero-swiper {
+  width: 100%;
+  height: 520px;
+
+  @media (max-width: 1024px) { height: 440px; }
+  @media (max-width: 768px)  { height: 360px; }
+}
+
+.past-hero {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.past-hero--slide1 {
+  background-image: linear-gradient(rgba(0,0,0,0.38), rgba(0,0,0,0.38)),
+    url("https://storage.googleapis.com/zinmaimages/close-up-sainfoin-flower-with-green-background%202%201.png");
+}
+
+.past-hero--slide2 {
+  background-image: linear-gradient(rgba(0,0,0,0.38), rgba(0,0,0,0.38)),
+    url("https://storage.googleapis.com/zinmaimages/Pastura%201.png");
+}
+
+// Slide 1 content
+.past-slide1-content {
+  position: absolute;
+  inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+  gap: 10px;
+}
+
+.past-slide1-bag {
+  height: 390px;
+  width: auto;
+  object-fit: contain;
+  position: absolute;
+  left: 10%;
+  top: 87px;
+
+  @media (max-width: 1024px) { height: 280px; top: 60px; }
+  @media (max-width: 768px)  { height: 180px; top: auto; bottom: 0; left: 50%; transform: translateX(-50%); opacity: 0.3; }
+}
+
+.past-slide1-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.past-slide1-title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 60px;
+  font-weight: 400;
+  color: #ffffff;
+  line-height: 1;
+
+  @media (max-width: 1024px) { font-size: 48px; }
+  @media (max-width: 768px)  { font-size: 36px; }
+}
+
+.past-slide1-subtitle {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 130px;
+  font-weight: 400;
+  color: #ffffff;
+  text-transform: uppercase;
+  line-height: 85px;
+
+  @media (max-width: 1024px) { font-size: 88px; line-height: 1; }
+  @media (max-width: 768px)  { font-size: 56px; line-height: 1; }
+}
+
+.past-hero-pagination {
+  bottom: 16px !important;
+
+  .swiper-pagination-bullet {
+    background: rgba(255,255,255,0.5);
+    opacity: 1;
+  }
+
+  .swiper-pagination-bullet-active {
+    background: $past-green;
+  }
+}
+.descr-pas {
+  position: absolute;
+  bottom: 30px;
+  left: 0;
+  right: 0;
+  font-family: 'Inter', sans-serif;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 24px;
+  letter-spacing: -0.54px;
+  text-align: center;
+  color: #FFF;
+  text-shadow: 0 0 18.1px rgba(0, 0, 0, 0.25);
+
+  @media (max-width: 768px) { font-size: 13px; }
+}
+
+@keyframes past-img-kenburns {
+  from {
+    opacity: 0.5;
+    transform: translateX(-50%) scale(1.18);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) scale(1);
+  }
+}
+
+.past-hero-bottom-img {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  height: 100%;
+  width: auto;
+  object-fit: contain;
+  pointer-events: none;
+  animation: past-img-kenburns 2.4s ease-out forwards;
+}
+
+.past-hero-text {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: flex-end;
+  padding: 0 60px 28px;
+
+  @media (max-width: 768px) {
+    padding: 0 24px 20px;
+    justify-content: space-between;
+  }
+}
+
+.past-hero-left {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 160px;
+  font-weight: 400;
+  color: #ffffff;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  margin-left: 54px;
+
+  @media (max-width: 768px) { font-size: 64px;
+  margin-left: 0px;}
+  @media (max-width: 480px) { font-size: 48px; }
+}
+
+.past-hero-right-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0;
+  margin-right: 18%;
+  @media (max-width: 768px) {
+      margin-right: 0%;
+    }
+
+  span {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 48px;
+    font-weight: 400;
+    color: #ffffff;
+    line-height: 1.1;
+    letter-spacing: 0.02em;
+
+    @media (max-width: 768px) { font-size: 32px; }
+    @media (max-width: 480px) { font-size: 24px; }
+  }
+}
+
+// ── DESCRIPCIÓN ───────────────────────────────────────────────────
+.past-desc-section {
+  padding: 80px 0 64px;
+  background: #ffffff;
+}
+
+.past-desc-inner {
+  display: flex;
+  gap: 80px;
+  align-items: flex-start;
+
+  @media (max-width: 768px) { flex-direction: column; gap: 24px; }
+}
+
+.past-desc-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+  padding-top: 6px;
+}
+
+.past-accent-bar {
+  display: block;
+  width: 3px;
+  height: 40px;
+  background-color: $past-green;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.past-label-text {
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: $past-green;
+  white-space: nowrap;
+}
+
+.past-desc-title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 56px;
+  font-weight: 400;
+  color: $past-dark;
+  line-height: 1;
+  margin-bottom: 20px;
+
+  @media (max-width: 768px) { font-size: 40px; }
+}
+
+.past-desc-text {
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  color: $past-gray;
+  max-width: 640px;
+  margin: 0;
+}
+
+// ── VARIEDADES ────────────────────────────────────────────────────
+.past-varieties-section {
+  background: #EDEBE6;
+  padding: 64px 0 80px;
+
+  @media (max-width: 768px) { padding: 40px 0 56px; }
+}
+
+// Tabs — pill toggle
+.past-tabs-row {
+  display: flex;
+  justify-content: center;
+  margin: 0 auto 32px;
+}
+
+.past-tabs {
+  display: inline-flex;
+  background: #ffffff;
+  border-radius: 100px;
+  padding: 4px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.10);
+  gap: 0;
+}
+
+.past-tab {
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+  color: $past-dark;
+  background: transparent;
+  border: none;
+  border-radius: 100px;
+  padding: 10px 32px;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+
+  &:hover {
+    color: $past-green;
+  }
+
+  &.active {
+    background: $past-dark;
+    color: #ffffff;
+  }
+
+  @media (max-width: 576px) {
+    font-size: 13px;
+    padding: 8px 20px;
+  }
+}
+
+// Category tabs
+.past-cat-row {
+  display: none;
+  width: 70%;
+  border-bottom: 1px solid #6a69699e;
+  margin: 0 auto 32px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  &::-webkit-scrollbar { display: none; }
+
+  &.active { display: block; }
+
+  @media (max-width: 768px) { width: 90%; }
+}
+
+.past-cat-tabs {
+  display: flex;
+  width: max-content;
+  min-width: 100%;
+  justify-content: center;
+}
+
+.past-cat-tab {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 22px;
+  font-weight: 400;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: $past-dark;
+  background: transparent;
+  border: none;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -1px;
+  padding: 12px 18px;
+  cursor: pointer;
+  transition: color 0.2s ease, border-color 0.2s ease;
+
+  &:hover { color: $past-green; }
+
+  &.active {
+    color: $past-green;
+    border-bottom-color: $past-green;
+  }
+
+  @media (max-width: 576px) {
+    font-size: 16px;
+    padding: 8px 12px;
+  }
+}
+
+// ── LAYOUT ────────────────────────────────────────────────────────
+.past-layout {
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+  gap: 16px;
+  align-items: start;
+  max-width: 1025px;
+  margin: 0 auto;
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+// Left list
+.past-list {
+
+
+  @media (max-width: 768px) {
+    border-right: none;
+    border-bottom: 1px solid #E5E5E3;
+    margin: auto 20px;
+  }
+}
+
+.past-list-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-left: 3px solid transparent;
+  transition: background 0.15s ease, border-color 0.15s ease;
+
+  @media (max-width: 768px) {
+    border-bottom: 1px solid #80808036;
+  }
+}
+
+.past-list-chevron {
+  display: none;
+  margin-left: auto;
+  flex-shrink: 0;
+  transition: transform 0.25s ease;
+
+  @media (max-width: 768px) {
+    display: block;
+  }
+
+  .past-list-item.active & {
+    transform: rotate(180deg);
+  }
+}
+
+.past-list-name {
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  color: #6A6A69;
+  line-height: 24px;
+  transition: color 0.2s ease;
+
+  .past-list-item.active & {
+    color: $past-green;
+  }
+}
+
+.past-list-icon {
+  visibility: hidden;
+  flex-shrink: 0;
+
+  .past-list-item.active & {
+    visibility: visible;
+  }
+}
+
+// Right detail panels
+.past-detail-panels {
+  display: flex;
+  flex-direction: column;
+
+  @media (max-width: 768px) { display: none; }
+}
+
+.past-detail-panel {
+  display: none;
+  flex-direction: row;
+  align-items: stretch;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 670px;
+  border-radius: 24px;
+  height: 393px;
+
+  &.active {
+    display: flex;
+  }
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    margin-bottom: 8px;
+    min-height: 320px;
+  }
+}
+
+.past-detail-left-img {
+  width: 215px;
+  height: 300px;
+  flex-shrink: 0;
+  object-fit: cover;
+  align-self: center;
+  padding-left: 36px;
+
+  @media (max-width: 768px) {
+    width: 158px;
+    height: 250px;
+    padding-top: 20px;
+    align-self: center;
+    padding-left: 0;
+  }
+}
+
+.past-detail-body {
+  padding: 40px 48px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  justify-content: center;
+
+  @media (max-width: 768px) {
+    padding: 28px 24px;
+  }
+}
+
+.past-detail-name {
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #FFFFFF;
+  line-height: 24px;;
+  margin-bottom: 16px;
+  letter-spacing: -0.54px;
+}
+
+.past-detail-desc {
+  font-family: "Inter", sans-serif;
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 24px;
+  color: #FFFFFF;
+  margin-bottom: 28px;
+}
+
+// CTA button
+.past-card-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: "Inter", sans-serif;
+  text-transform: uppercase;
+  font-size: 13px;
+  font-weight: 600;
+  color: #ffffff;
+  text-decoration: none;
+  border: 1.5px solid #ffffff;
+  border-radius: 100px;
+  padding: 9px 18px;
+  align-self: flex-start;
+  transition: background 0.2s ease, color 0.2s ease;
+
+
+  &:hover {
+    background: $past-green;
+    color: #ffffff;
+  }
+}
+
+// ── PROGRAMA DE MEJORAMIENTO ──────────────────────────────────────
+.past-programa-section {
+  background: #EDEBE6;
+  padding: 80px 0;
+
+  @media (max-width: 768px) { padding: 48px 0; }
+}
+
+.past-programa-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 32px rgba(0,0,0,0.08);
+
+  @media (max-width: 768px) { grid-template-columns: 1fr; }
+}
+
+.past-programa-img-wrap {
+  overflow: hidden;
+  min-height: 380px;
+
+  @media (max-width: 768px) { min-height: 240px; }
+}
+
+.past-programa-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.past-programa-content {
+  padding: 56px 52px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #ffffff;
+
+  @media (max-width: 768px) { padding: 36px 28px; }
+}
+
+.past-programa-label {
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: -0.54px;
+  color: $past-gray;
+  margin-bottom: 20px;
+}
+
+.past-programa-title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 100px;
+  font-weight: 400;
+  line-height: 96px;
+  text-transform: capitalize;
+  color: $past-dark;
+  margin-bottom: 32px;
+  margin-top: 10px;
+
+  @media (max-width: 1024px) { font-size: 72px; line-height: 1; }
+  @media (max-width: 768px)  { font-size: 40px; line-height: 1; margin-bottom: 16px; }
+}
+
+.descp-pas{
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  color: #6A6A69;
+  line-height: 24px;
+}
+
+
+.text-alf {
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 30px; /* 125% */
+  letter-spacing: -0.72px;
+  color: #1E1E1C;
+}
+
+.past-programa-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-family: "Inter", sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    color: $past-dark;
+
+    svg { flex-shrink: 0; margin-top: 1px; }
+  }
+}
+
+.past-programa-btn {
+  display: inline-block;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #ffffff;
+  background-color: #1E1E1C;
+  text-decoration: none;
+  border: 1.5px solid $past-dark;
+  border-radius: 100px;
+  padding: 10px 24px;
+  align-self: flex-start;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+
+  &:hover {
+    background: $past-green;
+    border-color: $past-green;
+    color: #ffffff;
+  }
+}
+
+// ── BANNER PASTURAS ───────────────────────────────────────────────
+.past-banner-section {
+  overflow: hidden;
+  padding: 60px;
+
+  @media (max-width: 1024px) { padding: 40px; }
+  @media (max-width: 768px)  { padding: 24px 16px; }
+}
+
+.past-banner-img-wrap {
+  position: relative;
+}
+
+.past-banner-full-img {
+  width: 100%;
+  display: block;
+
+  @media (max-width: 768px) {
+    height: 400px;
+    object-fit: cover;
+    border-radius: 24px;
+  }
+}
+
+.past-banner-overlay-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+  width: 100%;
+  padding: 0 24px;
+}
+
+.past-banner-logo {
+  width: 160px;
+  height: auto;
+  display: block;
+
+  @media (max-width: 1024px) { width: 120px; }
+  @media (max-width: 768px)  { width: 80px; }
+  @media (max-width: 480px)  { width: 60px; }
+}
+
+.past-banner-title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 129px;
+  font-weight: 400;
+  color: #ffffff;
+  line-height: 1;
+  letter-spacing: 0.02em;
+
+  @media (max-width: 1024px) { font-size: 88px; }
+  @media (max-width: 768px)  { font-size: 52px; }
+  @media (max-width: 480px)  { font-size: 40px; }
+}
+
+.past-banner-subtitle {
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  color: #ffffff;
+  line-height: 1.4;
+
+  @media (max-width: 768px) { font-size: 14px; }
+}
