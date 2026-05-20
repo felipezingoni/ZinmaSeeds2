@@ -81,7 +81,7 @@
           <div class="alf-detail-panel <%= 'active' if p[:active] %>"
                data-variety="<%= p[:variety] %>" data-alfalfa-filter-target="panel"
                style="background-image: url('<%= p[:img] %>')">
-            <%= image_tag "https://storage.googleapis.com/zinmaimages/alfalfa-zinma.png", alt: p[:name], class: "alf-detail-left-img" %>
+            <%= image_tag "https://storage.googleapis.com/zinmaimages/alfalfa-zinma.png", alt: p[:name], class: "alf-detail-left-img", loading: "lazy" %>
             <div class="alf-detail-body">
               <h3 class="alf-detail-name"><%= p[:name] %></h3>
               <p class="alf-detail-desc"><%= t(p[:t_key]) %></p>
@@ -110,7 +110,7 @@
   <div class="container">
     <div class="alf-programa-card">
       <div class="alf-programa-img-wrap">
-        <%= image_tag "https://storage.googleapis.com/zinmaimages/Frame%201244833484.png", alt: "Programa de Mejoramiento", class: "alf-programa-img" %>
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/Frame%201244833484.png", alt: "Programa de Mejoramiento", class: "alf-programa-img", loading: "lazy" %>
       </div>
       <div class="alf-programa-content">
         <div>
@@ -165,7 +165,7 @@
   <div class="container alf-banner-container">
     <div class="alf-banner-grid">
       <div class="alf-banner-side alf-banner-side--left">
-        <%= image_tag "https://storage.googleapis.com/zinmaimages/layer1.png", alt: "Alfalfas", class: "alf-banner-layer-img" %>
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/layer1.png", alt: "Alfalfas", class: "alf-banner-layer-img", loading: "lazy" %>
         <span class="alf-banner-word">ALFALFAS</span>
       </div>
       <svg class="alf-banner-line" xmlns="http://www.w3.org/2000/svg" height="4" viewBox="0 0 580 4" fill="none" preserveAspectRatio="none">
@@ -180,10 +180,10 @@
         </defs>
       </svg>
       <div class="alf-banner-center">
-        <%= image_tag "https://storage.googleapis.com/zinmaimages/layer2.png", alt: "Alfalfas Premium", class: "alf-banner-img" %>
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/layer2.png", alt: "Alfalfas Premium", class: "alf-banner-img", loading: "lazy" %>
       </div>
       <div class="alf-banner-side alf-banner-side--right">
-        <%= image_tag "https://storage.googleapis.com/zinmaimages/layer3.png", alt: "Premium", class: "alf-banner-layer-img" %>
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/layer3.png", alt: "Premium", class: "alf-banner-layer-img", loading: "lazy" %>
         <span class="alf-banner-word">PREMIUM</span>
       </div>
     </div>

@@ -85,7 +85,7 @@
           <div class="sorg-detail-panel <%= 'active' if p[:active] %>"
                data-variety="<%= p[:variety] %>" data-sorgo-filter-target="panel"
                style="background-image: url('<%= p[:img] %>')">
-            <%= image_tag p[:left_img], alt: p[:name], class: "sorg-detail-left-img" %>
+            <%= image_tag p[:left_img], alt: p[:name], class: "sorg-detail-left-img", loading: "lazy" %>
             <div class="sorg-detail-body">
               <h3 class="sorg-detail-name"><%= p[:name] %></h3>
               <p class="sorg-detail-desc"><%= p[:t_key] ? t(p[:t_key]) : "SORGHUM Fortin Forage" %></p>
@@ -114,7 +114,7 @@
   <div class="container">
     <div class="sorg-programa-card">
       <div class="sorg-programa-img-wrap">
-        <%= image_tag "https://storage.googleapis.com/zinmaimages/programa-dev-sorgo.png", alt: "Programa de Mejoramiento Sorgo", class: "sorg-programa-img" %>
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/programa-dev-sorgo.png", alt: "Programa de Mejoramiento Sorgo", class: "sorg-programa-img", loading: "lazy" %>
       </div>
       <div class="sorg-programa-content">
         <div>
@@ -166,13 +166,13 @@
   <div class="container sorg-banner-container">
     <div class="sorg-banner-grid">
       <div class="sorg-banner-side sorg-banner-side--left">
-        <%= image_tag "https://storage.googleapis.com/zinmaimages/Zinma-46.png", alt: "Sorgos", class: "sorg-banner-layer-img" %>
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/Zinma-46.png", alt: "Sorgos", class: "sorg-banner-layer-img", loading: "lazy" %>
       </div>
       <div class="sorg-banner-center">
-        <%= image_tag "https://storage.googleapis.com/zinmaimages/zinma-56.png", alt: "Sorgos Premium", class: "sorg-banner-img" %>
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/zinma-56.png", alt: "Sorgos Premium", class: "sorg-banner-img", loading: "lazy" %>
       </div>
       <div class="sorg-banner-side sorg-banner-side--right">
-        <%= image_tag "https://storage.googleapis.com/zinmaimages/zinma-563.png", alt: "Forrajeros", class: "sorg-banner-layer-img" %>
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/zinma-563.png", alt: "Forrajeros", class: "sorg-banner-layer-img", loading: "lazy" %>
       </div>
     </div>
   </div>

@@ -167,7 +167,7 @@
           <div class="past-detail-panel <%= 'active' if p[:active] %>"
                data-variety="<%= p[:variety] %>" data-pasturas-filter-target="panel"
                style="background-image: url('<%= p[:img] %>')">
-            <%= image_tag p[:left_img], alt: p[:name], class: "past-detail-left-img" %>
+            <%= image_tag p[:left_img], alt: p[:name], class: "past-detail-left-img", loading: "lazy" %>
             <div class="past-detail-body">
               <h3 class="past-detail-name"><%= p[:name] %></h3>
               <p class="past-detail-desc"><%= p[:t_key] ? t(p[:t_key]) : p[:name] %></p>
@@ -196,7 +196,7 @@
   <div class="container">
     <div class="past-programa-card">
       <div class="past-programa-img-wrap">
-        <%= image_tag "https://storage.googleapis.com/zinmaimages/pasturadwe.png", alt: "Programa de Mejoramiento Pasturas", class: "past-programa-img" %>
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/pasturadwe.png", alt: "Programa de Mejoramiento Pasturas", class: "past-programa-img", loading: "lazy" %>
       </div>
       <div class="past-programa-content">
         <div>
@@ -217,11 +217,11 @@
 <%# ── BANNER PASTURAS ─────────────────────────────────────────── %>
 <section class="past-banner-section">
   <div class="past-banner-img-wrap">
-    <%= image_tag "https://storage.googleapis.com/zinmaimages/vacas.png", alt: "Pasturas Zinma", class: "past-banner-full-img" %>
+    <%= image_tag "https://storage.googleapis.com/zinmaimages/vacas.png", alt: "Pasturas Zinma", class: "past-banner-full-img", loading: "lazy" %>
     <div class="past-banner-overlay-text">
       <div class="d-flex align-items-center">
         <span class="past-banner-title"><%= t('past-banner-title').upcase %></span>
-        <%= image_tag "https://storage.googleapis.com/zinmaimages/Zinma_full_color_ymgqie_1_1_xgboiv.webp", alt: "Zinma", class: "past-banner-logo" %>
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/Zinma_full_color_ymgqie_1_1_xgboiv.webp", alt: "Zinma", class: "past-banner-logo", loading: "lazy" %>
       </div>
       <span class="past-banner-subtitle"><%= t('past-banner-subtitle') %></span>
     </div>

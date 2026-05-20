@@ -41,7 +41,7 @@
         <div class="alfprog-step">
           <span class="alfprog-step-num"><%= s[:num] %></span>
           <div class="alfprog-step-icon-wrap">
-            <%= image_tag s[:icon], alt: s[:label], class: "alfprog-step-icon" %>
+            <%= image_tag s[:icon], alt: s[:label], class: "alfprog-step-icon", loading: "lazy" %>
           </div>
           <p class="alfprog-step-label"><%= s[:label] %></p>
           <h3 class="alfprog-step-name"><%= t(s[:name_key]) %></h3>
@@ -56,7 +56,7 @@
 <section class="alfprog-breeder-section">
   <div class="container d-flex justify-content-center">
     <div class="alfprog-breeder-card">
-      <%= image_tag "https://storage.googleapis.com/zinmaimages/dan.jpg", alt: "Dan Darfners", class: "alfprog-breeder-photo" %>
+      <%= image_tag "https://storage.googleapis.com/zinmaimages/dan.jpg", alt: "Dan Darfners", class: "alfprog-breeder-photo", loading: "lazy" %>
       <div class="alfprog-breeder-content">
         <h2 class="alfprog-breeder-name">BREEDER: DAN DARFNERS</h2>
         <ul class="alfprog-check-list">
@@ -75,7 +75,7 @@
   <div class="container">
     <div class="alfprog-caract-card">
       <div class="alfprog-caract-img-wrap">
-        <%= image_tag "https://storage.googleapis.com/zinmaimages/programa-de-mejoramiento.png", alt: "Programa Zinma", class: "alfprog-caract-img" %>
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/programa-de-mejoramiento.png", alt: "Programa Zinma", class: "alfprog-caract-img", loading: "lazy" %>
       </div>
       <div class="alfprog-caract-content">
         <div>
@@ -111,7 +111,7 @@
         </ul>
       </div>
       <div class="alfprog-caract-img-wrap">
-        <%= image_tag "https://storage.googleapis.com/zinmaimages/programa-de-mejoramiento2.png", alt: "Alfalfa Zinma", class: "alfprog-caract-img" %>
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/programa-de-mejoramiento2.png", alt: "Alfalfa Zinma", class: "alfprog-caract-img", loading: "lazy" %>
       </div>
     </div>
   </div>
@@ -145,7 +145,7 @@
           { img: "https://storage.googleapis.com/zinmaimages/Image.png",   caption_key: "alfprog-caption-3" },
         ].each do |slide| %>
           <div class="swiper-slide alfprog-slide">
-            <%= image_tag slide[:img], alt: t(slide[:caption_key]), class: "alfprog-slide-img" %>
+            <%= image_tag slide[:img], alt: t(slide[:caption_key]), class: "alfprog-slide-img", loading: "lazy" %>
             <p class="alfprog-slide-caption"><%= t(slide[:caption_key]) %></p>
           </div>
         <% end %>
