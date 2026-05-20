@@ -1,19 +1,72 @@
-.fondo-modal {
-  background: #FFFFFF;
-  border-radius: 8px;
-  width: 680px;
-  height: 463px;
-  padding: 20px;
+.modal-contact-content {
+  border: none;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.12);
 }
 
+.modal-contact-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 36px 40px 24px;
+  border-bottom: 1px solid #EDEBE6;
+}
 
+.modal-contact-label {
+  font-family: "Inter", sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #667500;
+  margin: 0 0 6px;
+}
 
-@media screen and (max-width: 768px) {
-.fondo-modal {
-    background: #FFFFFF;
-    border-radius: 8px;
-    width: 363px;
-    height: 558px;
-    padding: 20px;
+.modal-contact-title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  color: #1e1e1c;
+  line-height: 1;
+  margin: 0;
+}
+
+.modal-contact-close {
+  background: none;
+  border: none;
+  padding: 4px;
+  cursor: pointer;
+  color: #1e1e1c;
+  flex-shrink: 0;
+  margin-top: 4px;
+
+  &:hover { opacity: 0.6; }
+}
+
+.modal-contact-body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 28px 40px;
+}
+
+.modal-contact-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+
+  @media (max-width: 576px) {
+    grid-template-columns: 1fr;
   }
+}
+
+.modal-contact-footer {
+  padding: 8px 40px 36px;
+}
+
+@media (max-width: 576px) {
+  .modal-contact-header { padding: 24px 20px 16px; }
+  .modal-contact-body   { padding: 20px 20px; }
+  .modal-contact-footer { padding: 4px 20px 28px; }
 }

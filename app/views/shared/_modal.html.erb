@@ -1,33 +1,41 @@
-<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-  <div class="modal-dialog">
-    <div class="d-flex justify-content-center align-content-center mt-5">
-      <div class="modal-content">
-        <div class="fondo-modal">
-          <div class="modal-header">
-            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-          </div>
-          <h1 class="contact-form p-3"><%= t('boton') %></h1>
-          <form target="_blank" action="https://formsubmit.co/06edde016f6c7562ba2d9f23cc684f15" method="POST">
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="modalContactLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content modal-contact-content">
 
-            <input type="text" name="_honey" style="display:none">
-            <input type="hidden" name="_captcha" value="false">
-            <input type="hidden" name="_next" value="https://www.zinmaseeds.com/contacts/message">
-            <div class="form-group">
-              <div class="form-row">
-
-                  <input type="text" name="name" class="contact-form-text-area form-contact" placeholder="Full Name" required>
-
-                  <input type="email" name="email" class="contact-form-text-area form-contact" placeholder="Email Address" required>
-
-              </div>
-            </div>
-            <div class="form-group">
-              <textarea placeholder="Your Message" class="contact-form-text-area form-contact w-100" name="message" required></textarea>
-            </div>
-            <button type="submit" class="boton p-2" data-bs-toggle="modal" data-bs-target="#exampleModal">Enviar</button>
-          </form>
+      <div class="modal-contact-header">
+        <div>
+          <p class="modal-contact-label"><%= t('prog-label') %></p>
+          <h2 class="modal-contact-title"><%= t('contactanos') %></h2>
         </div>
+        <button type="button" class="modal-contact-close" data-bs-dismiss="modal" aria-label="Close">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M18 6L6 18M6 6L18 18" stroke="#1e1e1c" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </button>
       </div>
+
+      <form action="https://formsubmit.co/06edde016f6c7562ba2d9f23cc684f15" method="POST">
+        <input type="text" name="_honey" style="display:none">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="https://www.zinmaseeds.com/contacts/message">
+
+        <div class="modal-contact-body">
+          <div class="modal-contact-row">
+            <input type="text" name="name" class="cn-input" placeholder="<%= t('placeholder-nombre') %>" required>
+            <input type="text" name="last_name" class="cn-input" placeholder="<%= t('placeholder-apellido') %>" required>
+          </div>
+          <div class="modal-contact-row">
+            <input type="email" name="email" class="cn-input" placeholder="<%= t('placeholder-email') %>" required>
+            <input type="tel" name="phone" class="cn-input" placeholder="<%= t('placeholder-phone') %>">
+          </div>
+          <textarea name="message" class="cn-input cn-textarea" placeholder="<%= t('placeholder-mensaje') %>" rows="5" required></textarea>
+        </div>
+
+        <div class="modal-contact-footer">
+          <button type="submit" class="cn-submit-btn"><%= t('contact-submit') %></button>
+        </div>
+      </form>
+
     </div>
   </div>
 </div>
