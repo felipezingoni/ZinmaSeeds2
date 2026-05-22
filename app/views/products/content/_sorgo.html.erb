@@ -21,10 +21,10 @@
     <%# Tabs %>
     <div class="sorg-tabs-row">
       <div class="sorg-tabs">
-        <button class="sorg-tab active" data-grade="all"       data-action="click->sorgo-filter#filter"><%= t('tab-todos') %></button>
-        <button class="sorg-tab"        data-grade="forrajero" data-action="click->sorgo-filter#filter"><%= t('tab-forrajero') %></button>
-        <button class="sorg-tab"        data-grade="granifero" data-action="click->sorgo-filter#filter"><%= t('tab-granifero') %></button>
-        <button class="sorg-tab"        data-grade="doble-uso" data-action="click->sorgo-filter#filter"><%= t('tab-doble-uso') %></button>
+        <button class="sorg-tab active" data-grade="forrajero"      data-action="click->sorgo-filter#filter"><%= t('tab-forrajero') %></button>
+        <button class="sorg-tab"       data-grade="fotosensitivo"  data-action="click->sorgo-filter#filter"><%= t('tab-fotosensitivo') %></button>
+        <button class="sorg-tab"       data-grade="silero"         data-action="click->sorgo-filter#filter"><%= t('tab-silero') %></button>
+        <button class="sorg-tab"       data-grade="granifero"      data-action="click->sorgo-filter#filter"><%= t('tab-granifero') %></button>
       </div>
     </div>
 
@@ -33,15 +33,15 @@
       <div class="sorg-list">
 
         <% [
-          { grade: "forrajero", variety: "z-1301-pps",      name: "Z 1301 PPS",      active: true },
-          { grade: "forrajero", variety: "z-1310-bmr-pps",  name: "Z 1310 BMR PPS" },
-          { grade: "forrajero", variety: "z-1220-bmr",      name: "Z 1220 BMR" },
-          { grade: "doble-uso", variety: "z-2491-dp",       name: "Z 2491 DP" },
-          { grade: "granifero", variety: "z-3591-gr",       name: "Z 3591 GR" },
-          { grade: "forrajero", variety: "f-1497-fs",       name: "F 1497 FS" },
-          { grade: "forrajero", variety: "f-750-plus",      name: "F 750 PLUS" },
-          { grade: "forrajero", variety: "fortin-forage",   name: "FORTIN FORAGE" },
-          { grade: "forrajero", variety: "f-1483",          name: "F 1483" },
+          { grade: "forrajero",     variety: "z-765",        name: "Z 765",       active: true },
+          { grade: "forrajero",     variety: "f-750-plus",   name: "F 750+" },
+          { grade: "forrajero",     variety: "z-1220-bmr",   name: "Z 1220 BMR" },
+          { grade: "fotosensitivo", variety: "z-1301-pps",   name: "Z 1301 PPS" },
+          { grade: "fotosensitivo", variety: "z-1310-bmr",   name: "Z 1310 BMR" },
+          { grade: "silero",        variety: "f-1483",       name: "F 1483" },
+          { grade: "silero",        variety: "f-1497-pps",   name: "F 1497 PPS" },
+          { grade: "granifero",     variety: "z-3591",       name: "Z 3591" },
+          { grade: "granifero",     variety: "z-2491-dp",    name: "Z 2491 DP" },
         ].each do |v| %>
           <div class="sorg-list-item <%= 'active' if v[:active] %>"
                data-grade="<%= v[:grade] %>" data-variety="<%= v[:variety] %>"
@@ -72,15 +72,15 @@
       <div class="sorg-detail-panels">
 
         <% [
-          { variety: "z-1301-pps",     name: "Z 1301 PPS",      t_key: "SORGO1301",     pdf: "https://storage.googleapis.com/sorgo/Sorgo%20compri/Sorgo_FORRAJERO_Z1301%20PPS_c.pdf",            img: "https://storage.googleapis.com/zinmaimages/Frame%201244833542.png", left_img: "https://storage.googleapis.com/zinmaimages/bolsa%20.png", active: true },
-          { variety: "z-1310-bmr-pps", name: "Z 1310 BMR PPS",  t_key: "SORG01310PSS",  pdf: "https://storage.googleapis.com/sorgo/Sorgo%20compri/Sorgo_FORRAJERO_Z%201310%20BMR%20PPS_c.pdf",   img: "https://storage.googleapis.com/zinmaimages/Frame%201244833542.png", left_img: "https://storage.googleapis.com/zinmaimages/bolsa%20.png" },
-          { variety: "z-1220-bmr",     name: "Z 1220 BMR",      t_key: "SORGOZ1220",    pdf: "https://storage.googleapis.com/sorgo/Sorgo%20compri/Sorgo_FORRAJERO_Z%201220%20BMR_c.pdf",         img: "https://storage.googleapis.com/zinmaimages/Frame%201244833542.png", left_img: "https://storage.googleapis.com/zinmaimages/bolsa%20.png" },
-          { variety: "z-2491-dp",      name: "Z 2491 DP",       t_key: "SORGO2491",     pdf: "https://storage.googleapis.com/sorgo/Sorgo%20compri/Sorgo_Z%202491%20DP_c.pdf",                    img: "https://storage.googleapis.com/zinmaimages/Frame%201244833542.png", left_img: "https://storage.googleapis.com/zinmaimages/bolsa%20.png" },
-          { variety: "z-3591-gr",      name: "Z 3591 GR",       t_key: "SORGO3591",     pdf: "https://storage.googleapis.com/sorgo/Sorgo%20compri/Sorgo_Z%203591%20GR%20GRANI%CC%81FERO.pdf",    img: "https://storage.googleapis.com/zinmaimages/Frame%201244833542.png", left_img: "https://storage.googleapis.com/zinmaimages/bolsa%20.png" },
-          { variety: "f-1497-fs",      name: "F 1497 FS",       t_key: "SORGO1497",     pdf: "https://storage.googleapis.com/sorgo/Sorgo%20compri/Sorgo_F%201497%20FS_c.pdf",                    img: "https://storage.googleapis.com/zinmaimages/Frame%201244833542.png", left_img: "https://storage.googleapis.com/zinmaimages/bolsa%20.png" },
-          { variety: "f-750-plus",     name: "F 750 PLUS",      t_key: "SORGO750",      pdf: "https://storage.googleapis.com/sorgo/Sorgo%20compri/Sorgo_F%20750%20PLUS_c.pdf",                   img: "https://storage.googleapis.com/zinmaimages/Frame%201244833542.png", left_img: "https://storage.googleapis.com/zinmaimages/bolsa%20.png" },
-          { variety: "fortin-forage",  name: "FORTIN FORAGE",   t_key: nil,             pdf: "https://storage.googleapis.com/sorgo/Sorgo%20compri/Sorgo_Sorghum%20type_v2.pdf",                  img: "https://storage.googleapis.com/zinmaimages/Frame%201244833542.png", left_img: "https://storage.googleapis.com/zinmaimages/bolsa%20.png" },
-          { variety: "f-1483",         name: "F 1483",          t_key: "SORGOF1483",    pdf: "https://storage.googleapis.com/sorgo/Sorgo%20compri/Sorgo_F%201483.pdf",                           img: "https://storage.googleapis.com/zinmaimages/Frame%201244833542.png", left_img: "https://storage.googleapis.com/zinmaimages/bolsa%20.png" },
+          { variety: "z-765",      name: "Z 765",       t_key: "SORGOZ765",   pdf: "#",                                                                                                                                             img: "https://storage.googleapis.com/zinmaimages/Frame%201244833542.png", left_img: "https://storage.googleapis.com/zinmaimages/bolsa%20.png", active: true },
+          { variety: "f-750-plus", name: "F 750+",      t_key: "SORGO750",    pdf: "https://storage.googleapis.com/sorgo/Sorgo%20compri/Sorgo_F%20750%20PLUS_c.pdf",                img: "https://storage.googleapis.com/zinmaimages/Frame%201244833542.png", left_img: "https://storage.googleapis.com/zinmaimages/bolsa%20.png" },
+          { variety: "z-1220-bmr", name: "Z 1220 BMR",  t_key: "SORGOZ1220",  pdf: "https://storage.googleapis.com/sorgo/Sorgo%20compri/Sorgo_FORRAJERO_Z%201220%20BMR_c.pdf",     img: "https://storage.googleapis.com/zinmaimages/Frame%201244833542.png", left_img: "https://storage.googleapis.com/zinmaimages/bolsa%20.png" },
+          { variety: "z-1301-pps", name: "Z 1301 PPS",  t_key: "SORGO1301",   pdf: "https://storage.googleapis.com/sorgo/Sorgo%20compri/Sorgo_FORRAJERO_Z1301%20PPS_c.pdf",        img: "https://storage.googleapis.com/zinmaimages/Frame%201244833542.png", left_img: "https://storage.googleapis.com/zinmaimages/bolsa%20.png" },
+          { variety: "z-1310-bmr", name: "Z 1310 BMR",  t_key: "SORG01310PSS",pdf: "https://storage.googleapis.com/sorgo/Sorgo%20compri/Sorgo_FORRAJERO_Z%201310%20BMR%20PPS_c.pdf",img: "https://storage.googleapis.com/zinmaimages/Frame%201244833542.png", left_img: "https://storage.googleapis.com/zinmaimages/bolsa%20.png" },
+          { variety: "f-1483",     name: "F 1483",      t_key: "SORGOF1483",  pdf: "https://storage.googleapis.com/sorgo/Sorgo%20compri/Sorgo_F%201483.pdf",                       img: "https://storage.googleapis.com/zinmaimages/Frame%201244833542.png", left_img: "https://storage.googleapis.com/zinmaimages/bolsa%20.png" },
+          { variety: "f-1497-pps", name: "F 1497 PPS",  t_key: "SORGO1497",   pdf: "https://storage.googleapis.com/sorgo/Sorgo%20compri/Sorgo_F%201497%20FS_c.pdf",               img: "https://storage.googleapis.com/zinmaimages/Frame%201244833542.png", left_img: "https://storage.googleapis.com/zinmaimages/bolsa%20.png" },
+          { variety: "z-3591",     name: "Z 3591",      t_key: "SORGO3591",   pdf: "https://storage.googleapis.com/sorgo/Sorgo%20compri/Sorgo_Z%203591%20GR%20GRANI%CC%81FERO.pdf",img: "https://storage.googleapis.com/zinmaimages/Frame%201244833542.png", left_img: "https://storage.googleapis.com/zinmaimages/bolsa%20.png" },
+          { variety: "z-2491-dp",  name: "Z 2491 DP",   t_key: "SORGO2491",   pdf: "https://storage.googleapis.com/sorgo/Sorgo%20compri/Sorgo_Z%202491%20DP_c.pdf",               img: "https://storage.googleapis.com/zinmaimages/Frame%201244833542.png", left_img: "https://storage.googleapis.com/zinmaimages/bolsa%20.png" },
         ].each do |p| %>
           <div class="sorg-detail-panel <%= 'active' if p[:active] %>"
                data-variety="<%= p[:variety] %>" data-sorgo-filter-target="panel"
@@ -167,12 +167,23 @@
     <div class="sorg-banner-grid">
       <div class="sorg-banner-side sorg-banner-side--left">
         <%= image_tag "https://storage.googleapis.com/zinmaimages/Zinma-46.png", alt: "Sorgos", class: "sorg-banner-layer-img", loading: "lazy" %>
+        <span class="sorg-banner-word">MÁS SORGO</span>
       </div>
+      <svg class="sorg-banner-line" xmlns="http://www.w3.org/2000/svg" height="7" viewBox="0 0 580 7" fill="none" preserveAspectRatio="none">
+        <path d="M0 3.5H580" stroke="url(#sorg-banner-grad)" stroke-width="7"/>
+        <defs>
+          <linearGradient id="sorg-banner-grad" x1="0" y1="3.5" x2="580" y2="3.5" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#EE7515"/>
+            <stop offset="1" stop-color="#EDA976"/>
+          </linearGradient>
+        </defs>
+      </svg>
       <div class="sorg-banner-center">
         <%= image_tag "https://storage.googleapis.com/zinmaimages/zinma-56.png", alt: "Sorgos Premium", class: "sorg-banner-img", loading: "lazy" %>
       </div>
       <div class="sorg-banner-side sorg-banner-side--right">
-        <%= image_tag "https://storage.googleapis.com/zinmaimages/zinma-563.png", alt: "Forrajeros", class: "sorg-banner-layer-img", loading: "lazy" %>
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/zinma-563.png", alt: "Forrajeros", class: "sorg-banner-layer-img sorg-banner-layer-img-2", loading: "lazy" %>
+        <span class="sorg-banner-word">MÁS PRODUCCIÓN</span>
       </div>
     </div>
   </div>

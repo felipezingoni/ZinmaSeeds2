@@ -561,6 +561,10 @@ $sorg-bg:   #F7F7F5;
   display: block;
 }
 
+.sorg-banner-layer-img-2 {
+  object-position: bottom;
+}
+
 .sorg-banner-content {
   position: relative;
   z-index: 1;
@@ -575,7 +579,7 @@ $sorg-bg:   #F7F7F5;
   position: relative;
   z-index: 1;
   font-family: "Bebas Neue", sans-serif;
-  font-size: 96px;
+  font-size: 74px;
   font-weight: 400;
   color: #ffffff;
   line-height: 1;
@@ -600,13 +604,14 @@ $sorg-bg:   #F7F7F5;
   height: 100%;
   object-fit: cover;
   display: block;
+  object-position: bottom;
 }
 
 .sorg-banner-line {
   position: absolute;
   top: 50%;
   left: 50%;
-  width: 40%;
+  width: 32%;
   transform: translate(-50%, -50%) rotate(180deg);
   display: block;
   z-index: 2;

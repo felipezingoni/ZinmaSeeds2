@@ -10,15 +10,14 @@
 <section class="alfprog-hero">
   <%= image_tag "https://storage.googleapis.com/zinmaimages/image%203.png", alt: "Bolsa Alfalfa Zinma", class: "alfprog-hero-bag" %>
   <div class="alfprog-hero-content">
-    <h2 class="alfprog-hero-title">PROGRAMA DE<br><%= I18n.locale == :en ? "IMPROVEMENT PROGRAM".split.last : "MEJORAMIENTO" %></h2>
-    <svg class="alfprog-hero-line" xmlns="http://www.w3.org/2000/svg" height="7" viewBox="0 0 580 7" fill="none" preserveAspectRatio="none">
-      <path d="M0 3.5H580" stroke="url(#alfprog-hero-grad)" stroke-width="7"/>
+    <h2 class="alfprog-hero-title">PROGRAMA DE MEJORAMIENTO<br><%= I18n.locale == :en ? "IMPROVEMENT PROGRAM".split.last : "EN ALFALFAS" %></h2>
+    <svg class="alf-hero-line" xmlns="http://www.w3.org/2000/svg" height="7" viewBox="0 0 580 7" fill="none" preserveAspectRatio="none">
+      <path d="M0 3.5H580" stroke="url(#alf-hero-grad)" stroke-width="7"/>
       <defs>
-        <linearGradient id="alfprog-hero-grad" x1="0" y1="3.5" x2="580" y2="3.5" gradientUnits="userSpaceOnUse">
-          <stop stop-color="#CE1A20"/>
-          <stop offset="0.326923" stop-color="#EE7515"/>
-          <stop offset="0.625" stop-color="#667500"/>
-          <stop offset="1" stop-color="#0092CB"/>
+        <linearGradient id="alf-hero-grad" x1="0" y1="2" x2="580" y2="2" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#4FCAF9"/>
+          <stop offset="0.5" stop-color="#0092CB"/>
+          <stop offset="1" stop-color="#034C68"/>
         </linearGradient>
       </defs>
     </svg>
@@ -28,7 +27,6 @@
 <%# ── BREEDING PROGRAM ───────────────────────────────────────── %>
 <section class="alfprog-breeding-section">
   <div class="container">
-    <h2 class="alfprog-breeding-title">BREEDING PROGRAM</h2>
     <div class="alfprog-steps">
       <% [
         { num: "1", label: "REP. ARGENTINA", name_key: "alfprog-step1-name", desc_key: "alfprog-step1-desc",
@@ -56,14 +54,14 @@
 <section class="alfprog-breeder-section">
   <div class="container d-flex justify-content-center">
     <div class="alfprog-breeder-card">
-      <%= image_tag "https://storage.googleapis.com/zinmaimages/dan.jpg", alt: "Dan Darfners", class: "alfprog-breeder-photo", loading: "lazy" %>
+      <%= image_tag "https://storage.googleapis.com/zinmaimages/dan.jpg", alt: "Dan GARDNER", class: "alfprog-breeder-photo", loading: "lazy" %>
       <div class="alfprog-breeder-content">
-        <h2 class="alfprog-breeder-name">BREEDER: DAN DARFNERS</h2>
+        <h2 class="alfprog-breeder-name">BREEDER: DAN GARDNER</h2>
         <ul class="alfprog-check-list">
+        <p class="alfprog-breeder-subtitle"><%= t('alfprog-breeder-subtitle') %></p>
           <li><%= check_icon %><%= t('alfprog-breeder-1') %></li>
           <li><%= check_icon %><%= t('alfprog-breeder-2') %></li>
-          <li><%= check_icon %>Magna (2005)</li>
-          <li><%= check_icon %>Alphatec (2020)</li>
+          <li><%= check_icon %><%= t('alfprog-breeder-3') %></li>
         </ul>
       </div>
     </div>
