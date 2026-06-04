@@ -23,8 +23,12 @@
               <li><%= link_to t('Girasol'),  product_path("girasol"),  class: "nav-dropdown-item nav-dropdown-item--girasol" %></li>
             </ul>
           </li>
-          <li class="nav-item px-4">
-            <%= link_to t('servicios'), programa_mejoramiento_path, class: "nav-letter nav2-link" %>
+          <li class="nav-item nav-item-dropdown px-4" data-controller="nav-dropdown" data-action="mouseenter->nav-dropdown#show mouseleave->nav-dropdown#scheduleHide">
+            <%= link_to t('servicios'), programa_mejoramiento_path, class: "nav-letter nav2-link", data: { action: "click->nav-dropdown#handleClick" } %>
+            <ul class="nav-dropdown-menu" data-nav-dropdown-target="menu" data-action="mouseenter->nav-dropdown#show mouseleave->nav-dropdown#scheduleHide">
+              <li><%= link_to "Alfalfa", programa_mejoramiento_path, class: "nav-dropdown-item nav-dropdown-item--breed-alfalfa" %></li>
+              <li><%= link_to "Sorgo",   sorgo_programa_path,        class: "nav-dropdown-item nav-dropdown-item--breed-sorgo" %></li>
+            </ul>
           </li>
           <li class="nav-item px-4">
             <%= link_to t('nosotros'), about_us_path, class: "nav-letter nav2-link" %>

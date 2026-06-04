@@ -17,8 +17,7 @@
       <div class="nosotros-card-body">
         <div class="d-flex flex-column gap-3">
           <h2 class="nosotros-card-title"><%= t 'quienes-somos' %></h2>
-          <p class="nosotros-card-text"><%= t 'quienes-descr' %></p>
-          <p class="nosotros-card-text"><%= t 'quienes-descr2' %></p>
+          <%= simple_format t('quienes-descr'), class: "nosotros-card-text" %>
         </div>
         <div>
           <button type="button" class="nosotros-btn" data-bs-toggle="modal" data-bs-target="#exampleModal">
@@ -37,7 +36,7 @@
       <div class="nosotros-card-body">
         <div class="d-flex flex-column gap-3">
           <h2 class="nosotros-card-title"><%= t 'title-objetivos' %></h2>
-          <p class="nosotros-card-text"><%= t 'descr-objetivos' %></p>
+          <%= simple_format t('descr-objetivos'), class: "nosotros-card-text" %>
         </div>
         <div>
           <button type="button" class="nosotros-btn nosotros-btn--outline" data-bs-toggle="modal" data-bs-target="#exampleModal">

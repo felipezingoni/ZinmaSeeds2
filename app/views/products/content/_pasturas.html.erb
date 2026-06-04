@@ -25,9 +25,12 @@
 
       <%# Slide 2 %>
       <div class="swiper-slide past-hero past-hero--slide2">
-        <div class="past-hero-text">
-
+        <div class="past-slide2-text">
+          <span class="past-slide2-title">RAIGRAS</span>
+          <span class="past-slide2-subtitle">MADONNA</span>
         </div>
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/IMG_7305.webp", alt: "Bolsa Pasturas Zinma", class: "past-slide2-bag", style:"z-index:102;",  loading: "lazy" %>
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/Pastura%202.png", alt: "Pasturas Zinma", class: "past-slide2-center-img", loading: "lazy" %>
       </div>
 
     </div>
@@ -85,99 +88,137 @@
       </div>
     </div>
 
+    <%
+      past_catalog = {
+        "gramineas" => {
+          "avena"        => [
+            { id: "sativa",           name: "SATIVA",           varieties: [{ id: "fu15",          name: "FU 15" }] },
+          ],
+          "raigras"      => [
+            { id: "anual-diploide",   name: "ANUAL DIPLOIDE",   varieties: [{ id: "alazan",         name: "ALAZÁN" }, { id: "flying",         name: "FLYING" }] },
+            { id: "anual-tetraploide",name: "ANUAL TETRAPLOIDE",varieties: [{ id: "talero", name: "TALERO" }, { id: "madonna", name: "MADONNA" }] },
+            { id: "anual-cesped",     name: "ANUAL CÉSPED",     varieties: [{ id: "approach",       name: "APPROACH" }] },
+            { id: "perenne",          name: "PERENNE",          varieties: [] },
+            { id: "bianual",          name: "BIANUAL",          varieties: [{ id: "pucara",         name: "PUCARÁ" }] },
+          ],
+          "cebadilla"    => [{ id: "atuel",       name: "ATUEL",       varieties: [] }],
+          "centeno"      => [{ id: "don-ewald",   name: "DON EWALD",   varieties: [] }],
+          "festuca"      => [
+            { id: "continental",      name: "CONTINENTAL",      varieties: [{ id: "aurora",         name: "AURORA" }, { id: "fawn",           name: "FAWN" }] },
+          ],
+          "agropiro"     => [{ id: "agropiro",    name: "AGROPIRO",    varieties: [] }],
+          "pasto-ovillo" => [{ id: "vaillant",    name: "VAILLANT",    varieties: [] }],
+          "moha"         => [{ id: "moha",        name: "MOHA",        varieties: [] }],
+        },
+        "leguminosas" => {
+          "trebol"   => [
+            { id: "blanco",       name: "BLANCO",       varieties: [{ id: "zapican",    name: "ZAPICÁN" }] },
+            { id: "balansa",      name: "BALANSA",      varieties: [{ id: "bolta",      name: "BOLTA" }] },
+            { id: "rojo",         name: "ROJO",         varieties: [{ id: "f98094",     name: "F 98094" }] },
+          ],
+          "melilotus"=> [{ id: "alba",         name: "ALBA",         varieties: [] }],
+          "lotus"    => [
+            { id: "corniculatus", name: "CORNICULATUS", varieties: [{ id: "san-gabriel",name: "SAN GABRIEL" }] },
+            { id: "tenuis",       name: "TENUIS",       varieties: [] },
+          ],
+          "sainfoin" => [{ id: "sainfoin",     name: "SAINFOIN",     varieties: [] }],
+        }
+      }
+
+      past_panels = {
+        "fu15"           => { name: "AVENA SATIVA — FU 15",                  t_key: nil,         pdf: "#" },
+        "alazan"         => { name: "RAIGRAS ANUAL DIPLOIDE — ALAZÁN",        t_key: nil,         pdf: "#" },
+        "flying"         => { name: "RAIGRAS ANUAL DIPLOIDE — FLYING",        t_key: "FLYINGA",   pdf: "#" },
+        "talero"         => { name: "RAIGRAS ANUAL TETRAPLOIDE — TALERO",      t_key: nil,         pdf: "https://storage.googleapis.com/pasturas/Pasturas_Raigra%CC%81s%20TALERO.pdf" },
+        "madonna"        => { name: "RAIGRAS ANUAL TETRAPLOIDE — MADONNA",    t_key: "MADONNA",   pdf: "https://storage.googleapis.com/pasturas/Pasturas_Madonna_c%20(1).pdf" },
+        "approach"       => { name: "RAIGRAS ANUAL CÉSPED — APPROACH",        t_key: nil,         pdf: "#" },
+        "perenne"        => { name: "RAIGRAS PERENNE",                        t_key: nil,         pdf: "#" },
+        "pucara"         => { name: "RAIGRAS BIANUAL — PUCARÁ",               t_key: "PUCARÁ",    pdf: "#" },
+        "atuel"          => { name: "CEBADILLA — ATUEL",                      t_key: "CEBADILLA", pdf: "https://storage.googleapis.com/pasturas/Pasturas_Cebadilla%20Criolla%20TABA_c.pdf" },
+        "don-ewald"      => { name: "CENTENO — DON EWALD",                    t_key: nil,         pdf: "#" },
+        "aurora"         => { name: "FESTUCA CONTINENTAL — AURORA",           t_key: "FESTUCA",   pdf: "https://storage.googleapis.com/pasturas/Pasturas_Festuca%20BALERO%CC%81N_c.pdf" },
+        "fawn"           => { name: "FESTUCA CONTINENTAL — FAWN",             t_key: nil,         pdf: "#" },
+        "agropiro"       => { name: "AGROPIRO",                               t_key: "AGROPIRO",  pdf: "https://storage.googleapis.com/pasturas/Pasturas_Agropiro%20HE%CC%81RCULES_c.pdf" },
+        "vaillant"       => { name: "PASTO OVILLO — VAILLANT",                t_key: nil,         pdf: "#" },
+        "moha"           => { name: "MOHA",                                   t_key: nil,         pdf: "#" },
+        "zapican"        => { name: "TRÉBOL BLANCO — ZAPICÁN",                t_key: nil,         pdf: "#" },
+        "bolta"          => { name: "TRÉBOL BALANSA — BOLTA",                 t_key: nil,         pdf: "#" },
+        "f98094"         => { name: "TRÉBOL ROJO — F 98094",                  t_key: nil,         pdf: "#" },
+        "alba"           => { name: "MELILOTUS ALBA",                         t_key: nil,         pdf: "#" },
+        "san-gabriel"    => { name: "LOTUS CORNICULATUS — SAN GABRIEL",       t_key: nil,         pdf: "#" },
+        "tenuis"         => { name: "LOTUS TENUIS",                           t_key: nil,         pdf: "#" },
+        "sainfoin"       => { name: "SAINFOIN",                               t_key: "SAINFOIN",  pdf: "https://storage.googleapis.com/pasturas/Pasturas_SAINFOIN.pdf" },
+      }
+
+      img_bg  = "https://storage.googleapis.com/zinmaimages/pas.png"
+      img_bag = "https://storage.googleapis.com/zinmaimages/Pasturas_web.png"
+    %>
+
     <div class="past-layout">
-      <%# LEFT: lista de variedades %>
+      <%# LEFT: productos con acordeón de variedades %>
       <div class="past-list">
-
-        <% [
-          { group: "gramineas",   grade: "avena",       variety: "avena-sativa",             name: "SATIVA",              active: true },
-          { group: "gramineas",   grade: "raigras",     variety: "raigras-anual-diploide",   name: "ANUAL DIPLOIDE" },
-          { group: "gramineas",   grade: "raigras",     variety: "raigras-anual-tetraploide",name: "ANUAL TETRAPLOIDE" },
-          { group: "gramineas",   grade: "raigras",     variety: "raigras-anual-cesped",     name: "ANUAL CÉSPED" },
-          { group: "gramineas",   grade: "raigras",     variety: "raigras-perenne",          name: "PERENNE" },
-          { group: "gramineas",   grade: "raigras",     variety: "raigras-bianual",          name: "BIANUAL" },
-          { group: "gramineas",   grade: "cebadilla",   variety: "cebadilla-atuel",          name: "ATUEL" },
-          { group: "gramineas",   grade: "centeno",     variety: "centeno-don-ewald",        name: "DON EWALD" },
-          { group: "gramineas",   grade: "festuca",     variety: "festuca-experimental",     name: "EXPERIMENTAL" },
-          { group: "gramineas",   grade: "festuca",     variety: "festuca-fawn",             name: "FAWN" },
-          { group: "gramineas",   grade: "agropiro",    variety: "agropiro-identificado",    name: "IDENTIFICADO" },
-          { group: "gramineas",   grade: "pasto-ovillo",variety: "pasto-ovillo",             name: "VAILLANT" },
-          { group: "gramineas",   grade: "moha",        variety: "moha",                     name: "MOHA" },
-          { group: "leguminosas", grade: "trebol",      variety: "trebol-blanco",            name: "BLANCO" },
-          { group: "leguminosas", grade: "trebol",      variety: "trebol-balansa",           name: "BALANSA" },
-          { group: "leguminosas", grade: "trebol",      variety: "trebol-rojo",              name: "ROJO" },
-          { group: "leguminosas", grade: "melilotus",   variety: "melilotus",                name: "MELILOTUS" },
-          { group: "leguminosas", grade: "lotus",       variety: "lotus-corniculatus",       name: "CORNICULATUS" },
-          { group: "leguminosas", grade: "lotus",       variety: "lotus-tenuis",             name: "TENUIS" },
-          { group: "leguminosas", grade: "sainfoin",    variety: "sainfoin",                 name: "SAINFOIN" },
-        ].each do |v| %>
-          <div class="past-list-item <%= 'active' if v[:active] %>"
-               data-group="<%= v[:group] %>" data-grade="<%= v[:grade] %>" data-variety="<%= v[:variety] %>"
-               data-action="click->pasturas-filter#select" data-pasturas-filter-target="item">
-            <svg class="past-list-icon" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 40 40" fill="none">
-              <mask id="past-icon-<%= v[:variety] %>" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="40" height="40">
-                <rect width="40" height="40" fill="#D9D9D9"/>
-              </mask>
-              <g mask="url(#past-icon-<%= v[:variety] %>)">
-                <path d="M20.0013 26.0746L26.0751 20.0008L20.0013 13.9271L18.2609 15.6675L21.3442 18.7508H13.7513V21.2508H21.3442L18.2609 24.3341L20.0013 26.0746ZM20.0042 35.8341C17.8142 35.8341 15.7557 35.4186 13.8288 34.5875C11.9019 33.7564 10.2257 32.6285 8.80047 31.2037C7.37519 29.779 6.24672 28.1036 5.41505 26.1775C4.58366 24.2514 4.16797 22.1935 4.16797 20.0037C4.16797 17.8137 4.58352 15.7553 5.41464 13.8283C6.24575 11.9014 7.37366 10.2253 8.79839 8.79998C10.2231 7.3747 11.8985 6.24623 13.8246 5.41456C15.7507 4.58317 17.8087 4.16748 19.9984 4.16748C22.1884 4.16748 24.2469 4.58304 26.1738 5.41415C28.1007 6.24526 29.7769 7.37318 31.2021 8.7979C32.6274 10.2226 33.7559 11.898 34.5876 13.8241C35.4189 15.7503 35.8346 17.8082 35.8346 19.9979C35.8346 22.1879 35.4191 24.2464 34.588 26.1733C33.7569 28.1003 32.6289 29.7764 31.2042 31.2017C29.7795 32.6269 28.1041 33.7554 26.178 34.5871C24.2519 35.4185 22.1939 35.8341 20.0042 35.8341ZM20.0013 33.3341C23.7235 33.3341 26.8763 32.0425 29.4596 29.4591C32.043 26.8758 33.3346 23.723 33.3346 20.0008C33.3346 16.2786 32.043 13.1258 29.4596 10.5425C26.8763 7.95915 23.7235 6.66748 20.0013 6.66748C16.2791 6.66748 13.1263 7.95915 10.543 10.5425C7.95964 13.1258 6.66797 16.2786 6.66797 20.0008C6.66797 23.723 7.95964 26.8758 10.543 29.4591C13.1263 32.0425 16.2791 33.3341 20.0013 33.3341Z" fill="#9CB10D"/>
-              </g>
-            </svg>
-            <span class="past-list-name"><%= v[:name] %></span>
-            <svg class="past-list-chevron" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
-              <mask id="past-chev-<%= v[:variety] %>" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="20" height="20">
-                <rect x="8.74228e-07" y="20" width="20" height="20" transform="rotate(-90 8.74228e-07 20)" fill="#D9D9D9"/>
-              </mask>
-              <g mask="url(#past-chev-<%= v[:variety] %>)">
-                <path d="M9.99891 12.3463L16.2762 6.06897C16.4418 5.90341 16.6367 5.82272 16.861 5.82688C17.0854 5.83119 17.2804 5.91612 17.446 6.08167C17.6116 6.24737 17.6943 6.44237 17.6943 6.66668C17.6943 6.89098 17.6116 7.08598 17.446 7.25168L11.0662 13.6442C10.9155 13.7949 10.7467 13.9065 10.5597 13.9792C10.3728 14.0518 10.1859 14.0881 9.99891 14.0881C9.81197 14.0881 9.62503 14.0518 9.43808 13.9792C9.25114 13.9065 9.08232 13.7949 8.93162 13.6442L2.53891 7.25168C2.37336 7.08598 2.29273 6.88883 2.29704 6.66022C2.30135 6.43161 2.38628 6.23452 2.55183 6.06897C2.71739 5.90341 2.91239 5.82063 3.13683 5.82063C3.36114 5.82063 3.55607 5.90341 3.72162 6.06897L9.99891 12.3463Z" fill="#AFAFAF"/>
-              </g>
-            </svg>
-          </div>
+        <% past_catalog.each do |group, grades| %>
+          <% grades.each do |grade, products| %>
+            <% products.each do |product| %>
+              <% is_leaf = product[:varieties].empty? %>
+              <div class="past-product"
+                   data-group="<%= group %>"
+                   data-grade="<%= grade %>"
+                   <% if is_leaf %>data-variety="<%= product[:id] %>"<% end %>
+                   data-pasturas-filter-target="product">
+                <div class="past-product-header" data-action="click->pasturas-filter#selectProduct">
+                  <svg class="past-product-icon" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 40 40" fill="none">
+                    <mask id="ppi-<%= product[:id] %>" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="40" height="40">
+                      <rect width="40" height="40" fill="#D9D9D9"/>
+                    </mask>
+                    <g mask="url(#ppi-<%= product[:id] %>)">
+                      <path d="M20.0013 26.0746L26.0751 20.0008L20.0013 13.9271L18.2609 15.6675L21.3442 18.7508H13.7513V21.2508H21.3442L18.2609 24.3341L20.0013 26.0746ZM20.0042 35.8341C17.8142 35.8341 15.7557 35.4186 13.8288 34.5875C11.9019 33.7564 10.2257 32.6285 8.80047 31.2037C7.37519 29.779 6.24672 28.1036 5.41505 26.1775C4.58366 24.2514 4.16797 22.1935 4.16797 20.0037C4.16797 17.8137 4.58352 15.7553 5.41464 13.8283C6.24575 11.9014 7.37366 10.2253 8.79839 8.79998C10.2231 7.3747 11.8985 6.24623 13.8246 5.41456C15.7507 4.58317 17.8087 4.16748 19.9984 4.16748C22.1884 4.16748 24.2469 4.58304 26.1738 5.41415C28.1007 6.24526 29.7769 7.37318 31.2021 8.7979C32.6274 10.2226 33.7559 11.898 34.5876 13.8241C35.4189 15.7503 35.8346 17.8082 35.8346 19.9979C35.8346 22.1879 35.4191 24.2464 34.588 26.1733C33.7569 28.1003 32.6289 29.7764 31.2042 31.2017C29.7795 32.6269 28.1041 33.7554 26.178 34.5871C24.2519 35.4185 22.1939 35.8341 20.0042 35.8341ZM20.0013 33.3341C23.7235 33.3341 26.8763 32.0425 29.4596 29.4591C32.043 26.8758 33.3346 23.723 33.3346 20.0008C33.3346 16.2786 32.043 13.1258 29.4596 10.5425C26.8763 7.95915 23.7235 6.66748 20.0013 6.66748C16.2791 6.66748 13.1263 7.95915 10.543 10.5425C7.95964 13.1258 6.66797 16.2786 6.66797 20.0008C6.66797 23.723 7.95964 26.8758 10.543 29.4591C13.1263 32.0425 16.2791 33.3341 20.0013 33.3341Z" fill="#9CB10D"/>
+                    </g>
+                  </svg>
+                  <span class="past-product-name"><%= product[:name] %></span>
+                  <% unless is_leaf %>
+                    <svg class="past-product-chevron" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                      <path d="M9.99891 12.3463L16.2762 6.06897C16.4418 5.90341 16.6367 5.82272 16.861 5.82688C17.0854 5.83119 17.2804 5.91612 17.446 6.08167C17.6116 6.24737 17.6943 6.44237 17.6943 6.66668C17.6943 6.89098 17.6116 7.08598 17.446 7.25168L11.0662 13.6442C10.9155 13.7949 10.7467 13.9065 10.5597 13.9792C10.3728 14.0518 10.1859 14.0881 9.99891 14.0881C9.81197 14.0881 9.62503 14.0518 9.43808 13.9792C9.25114 13.9065 9.08232 13.7949 8.93162 13.6442L2.53891 7.25168C2.37336 7.08598 2.29273 6.88883 2.29704 6.66022C2.30135 6.43161 2.38628 6.23452 2.55183 6.06897C2.71739 5.90341 2.91239 5.82063 3.13683 5.82063C3.36114 5.82063 3.55607 5.90341 3.72162 6.06897L9.99891 12.3463Z" fill="#AFAFAF"/>
+                    </svg>
+                  <% end %>
+                </div>
+                <% unless is_leaf %>
+                  <div class="past-product-varieties">
+                    <% product[:varieties].each do |variety| %>
+                      <div class="past-variety-item"
+                           data-variety="<%= variety[:id] %>"
+                           data-pasturas-filter-target="item"
+                           data-action="click->pasturas-filter#selectVariety">
+                        <span class="past-variety-bullet"></span>
+                        <span class="past-variety-name"><%= variety[:name] %></span>
+                      </div>
+                    <% end %>
+                  </div>
+                <% end %>
+              </div>
+            <% end %>
+          <% end %>
         <% end %>
-
       </div><%# /past-list %>
 
       <%# RIGHT: paneles de detalle %>
       <div class="past-detail-panels">
-
-        <% img_bg  = "https://storage.googleapis.com/zinmaimages/pas.png"
-           img_bag = "https://storage.googleapis.com/zinmaimages/Pasturas_web.png"
-        %>
-        <% [
-          { variety: "avena-sativa",             name: "AVENA SATIVA",              t_key: nil,             pdf: "#",                                                                                          img: img_bg, left_img: img_bag, active: true },
-          { variety: "raigras-anual-diploide",   name: "RAIGRAS ANUAL DIPLOIDE",    t_key: nil,             pdf: "https://storage.googleapis.com/pasturas/Pasturas_Raigra%CC%81s%20TALERO.pdf",               img: img_bg, left_img: img_bag },
-          { variety: "raigras-anual-tetraploide",name: "RAIGRAS ANUAL TETRAPLOIDE", t_key: nil,             pdf: "https://storage.googleapis.com/pasturas/Pasturas_Raigra%CC%81sALAZA%CC%81N.pdf",             img: img_bg, left_img: img_bag },
-          { variety: "raigras-anual-cesped",     name: "RAIGRAS ANUAL CÉSPED",      t_key: nil,             pdf: "#",                                                                                          img: img_bg, left_img: img_bag },
-          { variety: "raigras-perenne",          name: "RAIGRAS PERENNE",           t_key: "MADONNA",       pdf: "https://storage.googleapis.com/pasturas/Pasturas_Madonna_c%20(1).pdf",                      img: img_bg, left_img: img_bag },
-          { variety: "raigras-bianual",          name: "RAIGRAS BIANUAL",           t_key: nil,             pdf: "#",                                                                                          img: img_bg, left_img: img_bag },
-          { variety: "cebadilla-atuel",          name: "CEBADILLA ATUEL",           t_key: "CEBADILLA",     pdf: "https://storage.googleapis.com/pasturas/Pasturas_Cebadilla%20Criolla%20TABA_c.pdf",         img: img_bg, left_img: img_bag },
-          { variety: "centeno-don-ewald",        name: "CENTENO DON EWALD",         t_key: nil,             pdf: "#",                                                                                          img: img_bg, left_img: img_bag },
-          { variety: "festuca-experimental",     name: "FESTUCA EXPERIMENTAL",      t_key: "FESTUCA",       pdf: "https://storage.googleapis.com/pasturas/Pasturas_Festuca%20BALERO%CC%81N_c.pdf",            img: img_bg, left_img: img_bag },
-          { variety: "festuca-fawn",             name: "FESTUCA FAWN",              t_key: nil,             pdf: "#",                                                                                          img: img_bg, left_img: img_bag },
-          { variety: "agropiro-identificado",    name: "AGROPIRO IDENTIFICADO",     t_key: "AGROPIRO",      pdf: "https://storage.googleapis.com/pasturas/Pasturas_Agropiro%20HE%CC%81RCULES_c.pdf",          img: img_bg, left_img: img_bag },
-          { variety: "pasto-ovillo",             name: "PASTO OVILLO",              t_key: nil,             pdf: "#",                                                                                          img: img_bg, left_img: img_bag },
-          { variety: "moha",                     name: "MOHA",                      t_key: nil,             pdf: "#",                                                                                          img: img_bg, left_img: img_bag },
-          { variety: "trebol-blanco",            name: "TRÉBOL BLANCO",             t_key: nil,             pdf: "#",                                                                                          img: img_bg, left_img: img_bag },
-          { variety: "trebol-balansa",           name: "TRÉBOL BALANSA",            t_key: nil,             pdf: "#",                                                                                          img: img_bg, left_img: img_bag },
-          { variety: "trebol-rojo",              name: "TRÉBOL ROJO",               t_key: nil,             pdf: "#",                                                                                          img: img_bg, left_img: img_bag },
-          { variety: "melilotus",                name: "MELILOTUS",                 t_key: nil,             pdf: "#",                                                                                          img: img_bg, left_img: img_bag },
-          { variety: "lotus-corniculatus",       name: "LOTUS CORNICULATUS",        t_key: nil,             pdf: "#",                                                                                          img: img_bg, left_img: img_bag },
-          { variety: "lotus-tenuis",             name: "LOTUS TENUIS",              t_key: nil,             pdf: "#",                                                                                          img: img_bg, left_img: img_bag },
-          { variety: "sainfoin",                 name: "SAINFOIN",                  t_key: "SAINFOIN",      pdf: "https://storage.googleapis.com/pasturas/Pasturas_SAINFOIN.pdf",                             img: img_bg, left_img: img_bag },
-        ].each do |p| %>
-          <div class="past-detail-panel <%= 'active' if p[:active] %>"
-               data-variety="<%= p[:variety] %>" data-pasturas-filter-target="panel"
-               style="background-image: url('<%= p[:img] %>')">
-            <%= image_tag p[:left_img], alt: p[:name], class: "past-detail-left-img", loading: "lazy" %>
+        <% past_panels.each_with_index do |(variety_id, panel), idx| %>
+          <div class="past-detail-panel <%= idx == 0 ? 'active' : '' %>"
+               data-variety="<%= variety_id %>"
+               data-pasturas-filter-target="panel"
+               style="background-image: url('<%= img_bg %>')">
+            <%= image_tag img_bag, alt: panel[:name], class: "past-detail-left-img", loading: "lazy" %>
             <div class="past-detail-body">
-              <h3 class="past-detail-name"><%= p[:name] %></h3>
-              <p class="past-detail-desc"><%= p[:t_key] ? t(p[:t_key]) : p[:name] %></p>
-              <%= link_to p[:pdf], target: "_blank", class: "past-card-btn" do %>
+              <h3 class="past-detail-name"><%= panel[:name] %></h3>
+              <p class="past-detail-desc"><%= panel[:t_key] ? t(panel[:t_key]) : panel[:name] %></p>
+              <%= link_to panel[:pdf], target: "_blank", class: "past-card-btn" do %>
                 <span><%= t('ficha') %></span>
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
-                  <mask id="past-dl-<%= p[:variety] %>" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+                  <mask id="past-dl-<%= variety_id %>" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
                     <rect width="24" height="24" fill="#D9D9D9"/>
                   </mask>
-                  <g mask="url(#past-dl-<%= p[:variety] %>)">
+                  <g mask="url(#past-dl-<%= variety_id %>)">
                     <path d="M12 15.4115C11.8795 15.4115 11.7673 15.3923 11.6635 15.3538C11.5597 15.3154 11.4609 15.2494 11.3672 15.1558L8.25775 12.0463C8.10908 11.8974 8.03567 11.7233 8.0375 11.524C8.0395 11.3247 8.11292 11.1474 8.25775 10.9922C8.41292 10.8372 8.59108 10.7572 8.79225 10.752C8.99358 10.7468 9.17183 10.8218 9.327 10.977L11.25 12.9V5.25C11.25 5.03717 11.3218 4.859 11.4655 4.7155C11.609 4.57183 11.7872 4.5 12 4.5C12.2128 4.5 12.391 4.57183 12.5345 4.7155C12.6782 4.859 12.75 5.03717 12.75 5.25V12.9L14.673 10.977C14.8218 10.8283 14.9984 10.7549 15.2028 10.7568C15.4073 10.7588 15.5871 10.8372 15.7423 10.9922C15.8871 11.1474 15.9621 11.3231 15.9672 11.5192C15.9724 11.7154 15.8974 11.8911 15.7423 12.0463L12.6328 15.1558C12.5391 15.2494 12.4403 15.3154 12.3365 15.3538C12.2327 15.3923 12.1205 15.4115 12 15.4115ZM6.30775 19.5C5.80258 19.5 5.375 19.325 5.025 18.975C4.675 18.625 4.5 18.1974 4.5 17.6923V15.7308C4.5 15.5179 4.57183 15.3398 4.7155 15.1962C4.859 15.0526 5.03717 14.9808 5.25 14.9808C5.46283 14.9808 5.641 15.0526 5.7845 15.1962C5.92817 15.3398 6 15.5179 6 15.7308V17.6923C6 17.7692 6.03208 17.8398 6.09625 17.9038C6.16025 17.9679 6.23075 18 6.30775 18H17.6923C17.7692 18 17.8398 17.9679 17.9038 17.9038C17.9679 17.8398 18 17.7692 18 17.6923V15.7308C18 15.5179 18.0718 15.3398 18.2155 15.1962C18.359 15.0526 18.5372 14.9808 18.75 14.9808C18.9628 14.9808 19.141 15.0526 19.2845 15.1962C19.4282 15.3398 19.5 15.5179 19.5 15.7308V17.6923C19.5 18.1974 19.325 18.625 18.975 18.975C18.625 19.325 18.1974 19.5 17.6923 19.5H6.30775Z" fill="white"/>
                   </g>
                 </svg>
@@ -185,7 +226,6 @@
             </div>
           </div>
         <% end %>
-
       </div><%# /past-detail-panels %>
     </div><%# /past-layout %>
   </div>

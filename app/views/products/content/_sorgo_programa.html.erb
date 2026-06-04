@@ -1,0 +1,145 @@
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<%# H1 semántico para SEO — visualmente oculto %>
+<h1 class="seo-only">Programa de Mejoramiento Sorgo — Zinma Seeds</h1>
+
+<% check_icon        = raw('<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M12.3436 16.504L9.63339 13.7935C9.47181 13.6321 9.26871 13.5495 9.0241 13.5456C8.77968 13.5419 8.57289 13.6245 8.40372 13.7935C8.23475 13.9627 8.15027 14.1676 8.15027 14.4083C8.15027 14.6491 8.23475 14.854 8.40372 15.0232L11.6053 18.2248C11.8163 18.4356 12.0624 18.541 12.3436 18.541C12.6247 18.541 12.8708 18.4356 13.0818 18.2248L19.5725 11.734C19.7339 11.5725 19.8165 11.3694 19.8204 11.1248C19.8241 10.8803 19.7415 10.6735 19.5725 10.5044C19.4033 10.3354 19.1984 10.2509 18.9577 10.2509C18.717 10.2509 18.512 10.3354 18.3428 10.5044L12.3436 16.504ZM14.0014 25.0833C12.4684 25.0833 11.0275 24.7924 9.6786 24.2107C8.32974 23.6289 7.15646 22.8394 6.15877 21.842C5.16107 20.8447 4.37114 19.6719 3.78897 18.3237C3.207 16.9754 2.91602 15.5349 2.91602 14.002C2.91602 12.469 3.2069 11.0281 3.78868 9.67925C4.37046 8.33039 5.16 7.15712 6.15731 6.15942C7.15461 5.16173 8.3274 4.3718 9.67568 3.78963C11.024 3.20766 12.4645 2.91667 13.9973 2.91667C15.5303 2.91667 16.9712 3.20756 18.3201 3.78934C19.669 4.37112 20.8422 5.16066 21.8399 6.15796C22.8376 7.15527 23.6276 8.32806 24.2097 9.67634C24.7917 11.0246 25.0827 12.4652 25.0827 13.998C25.0827 15.531 24.7918 16.9719 24.21 18.3208C23.6282 19.6696 22.8387 20.8429 21.8414 21.8406C20.8441 22.8383 19.6713 23.6282 18.323 24.2104C16.9747 24.7924 15.5342 25.0833 14.0014 25.0833Z" fill="#0092CB"/></svg>') %>
+<% check_icon_orange = raw('<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M12.3436 16.504L9.63339 13.7935C9.47181 13.6321 9.26871 13.5495 9.0241 13.5456C8.77968 13.5419 8.57289 13.6245 8.40372 13.7935C8.23475 13.9627 8.15027 14.1676 8.15027 14.4083C8.15027 14.6491 8.23475 14.854 8.40372 15.0232L11.6053 18.2248C11.8163 18.4356 12.0624 18.541 12.3436 18.541C12.6247 18.541 12.8708 18.4356 13.0818 18.2248L19.5725 11.734C19.7339 11.5725 19.8165 11.3694 19.8204 11.1248C19.8241 10.8803 19.7415 10.6735 19.5725 10.5044C19.4033 10.3354 19.1984 10.2509 18.9577 10.2509C18.717 10.2509 18.512 10.3354 18.3428 10.5044L12.3436 16.504ZM14.0014 25.0833C12.4684 25.0833 11.0275 24.7924 9.6786 24.2107C8.32974 23.6289 7.15646 22.8394 6.15877 21.842C5.16107 20.8447 4.37114 19.6719 3.78897 18.3237C3.207 16.9754 2.91602 15.5349 2.91602 14.002C2.91602 12.469 3.2069 11.0281 3.78868 9.67925C4.37046 8.33039 5.16 7.15712 6.15731 6.15942C7.15461 5.16173 8.3274 4.3718 9.67568 3.78963C11.024 3.20766 12.4645 2.91667 13.9973 2.91667C15.5303 2.91667 16.9712 3.20756 18.3201 3.78934C19.669 4.37112 20.8422 5.16066 21.8399 6.15796C22.8376 7.15527 23.6276 8.32806 24.2097 9.67634C24.7917 11.0246 25.0827 12.4652 25.0827 13.998C25.0827 15.531 24.7918 16.9719 24.21 18.3208C23.6282 19.6696 22.8387 20.8429 21.8414 21.8406C20.8441 22.8383 19.6713 23.6282 18.323 24.2104C16.9747 24.7924 15.5342 25.0833 14.0014 25.0833Z" fill="#EE7515"/></svg>') %>
+
+<%# ── HERO ──────────────────────────────────────────────────────── %>
+<section class="sorgprog-hero">
+  <%= image_tag "https://storage.googleapis.com/zinmaimages/bolsa%20.png", alt: "Bolsa Sorgo Zinma", class: "sorgprog-hero-bag" %>
+  <div class="sorgprog-hero-content">
+    <h2 class="sorgprog-hero-title">PROGRAMA DE MEJORAMIENTO<br><%= I18n.locale == :en ? "IN SORGHUM" : "EN SORGO" %></h2>
+
+    <svg class="sorgprog-hero-line" xmlns="http://www.w3.org/2000/svg" height="7" viewBox="0 0 580 7" fill="none" preserveAspectRatio="none">
+        <path d="M0 3.5H580" stroke="url(#sorg-banner-grad)" stroke-width="7"/>
+        <defs>
+          <linearGradient id="sorg-banner-grad" x1="0" y1="3.5" x2="580" y2="3.5" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#EE7515"/>
+            <stop offset="1" stop-color="#EDA976"/>
+          </linearGradient>
+        </defs>
+      </svg>
+  </div>
+</section>
+
+
+<%# ── BREEDER ─────────────────────────────────────────────────── %>
+<section class="sorgprog-breeder-section">
+  <div class="container d-flex justify-content-center">
+    <div class="sorgprog-breeder-card">
+      <%= image_tag "https://storage.googleapis.com/zinmaimages/IMG_6589%202.webp", alt: t('sorgprog-breeder-name'), class: "sorgprog-breeder-photo", loading: "lazy" %>
+      <div class="sorgprog-breeder-content">
+        <h2 class="sorgprog-breeder-name">BREEDER: <%= t('sorgprog-breeder-name') %></h2>
+        <ul class="sorgprog-check-list">
+          <li><%= check_icon_orange %> <%= t('sorgprog-breeder-subtitle') %></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<%# ── BANNER SORGOS ───────────────────────────────────────────── %>
+<section class="sorg-banner-section">
+  <h2 class="sorg-banner-title">LANZAMIENTO DE NUEVAS TECNOLOGÍAS<br>TOLERANTES A HERBICIDAS Y RESISTENTES A INSECTOS</h2>
+  <div class="container sorg-banner-container">
+    <div class="sorg-banner-grid">
+      <div class="sorg-banner-side sorg-banner-side--left">
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/FGFD.-33.webp", alt: "Sorgos", class: "sorg-banner-layer-img", loading: "lazy" %>
+      </div>
+      <div class="sorg-banner-center">
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/dfada.-.webp", alt: "Sorgos Premium", class: "sorg-banner-img", loading: "lazy" %>
+      </div>
+      <div class="sorg-banner-side sorg-banner-side--right">
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/KJN.-.webp", alt: "Forrajeros", class: "sorg-banner-layer-img sorg-banner-layer-img-2", loading: "lazy" %>
+      </div>
+    </div>
+  </div>
+</section>
+
+<%# ── CARACTERÍSTICAS SORGO ──────────────────────────────────── %>
+<%# ── BANNER SORGOS ───────────────────────────────────────────── %>
+<section class="sorg-banner-section">
+  <h2 class="sorg-banner-title">MEJORAMIENTO GENÉTICO<br>Y AMPLIACIÓN DE LA PALETA DE GRANÍFEROS</h2>
+  <div class="container sorg-banner-container">
+    <div class="sorg-banner-grid">
+      <div class="sorg-banner-side sorg-banner-side--left">
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/S1.webp", alt: "Sorgos", class: "sorg-banner-layer-img", loading: "lazy" %>
+
+      </div>
+      <div class="sorg-banner-center">
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/S2.webp", alt: "Sorgos Premium", class: "sorg-banner-img", loading: "lazy" %>
+      </div>
+      <div class="sorg-banner-side sorg-banner-side--right">
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/S3.webp", alt: "Sorgos Premium", class: "sorg-banner-layer-img sorg-banner-layer-img-2", loading: "lazy" %>
+      </div>
+    </div>
+  </div>
+</section>
+
+<%# ── GALERÍA ─────────────────────────────────────────────────── %>
+<section class="sorgprog-gallery-section">
+  <div class="container">
+    <div class="sorgprog-gallery-header">
+      <h2 class="sorgprog-gallery-title"><%= t('sorgprog-gallery-title') %></h2>
+      <div class="sorgprog-gallery-nav">
+        <button class="sorgprog-nav-btn sorgprog-swiper-prev" aria-label="Anterior">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <button class="sorgprog-nav-btn sorgprog-swiper-next" aria-label="Siguiente">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="swiper sorgprog-swiper">
+      <div class="swiper-wrapper">
+        <% [
+          { img: "https://storage.googleapis.com/zinmaimages/IMG_6586.jpeg", caption_key: "sorgprog-caption-1" },
+          { img: "https://storage.googleapis.com/zinmaimages/IMG_6580.jpeg", caption_key: "sorgprog-caption-2" },
+          { img: "https://storage.googleapis.com/zinmaimages/IMG_6567.jpeg", caption_key: "sorgprog-caption-3" },
+          { img: "https://storage.googleapis.com/zinmaimages/IMG_6577.jpeg", caption_key: "sorgprog-caption-1" },
+          { img: "https://storage.googleapis.com/zinmaimages/IMG_6559.jpeg", caption_key: "sorgprog-caption-2" },
+          { img: "https://storage.googleapis.com/zinmaimages/IMG_6554.jpeg", caption_key: "sorgprog-caption-3" },
+          { img: "https://storage.googleapis.com/zinmaimages/S7.jpg", caption_key: "sorgprog-caption-3" },
+          { img: "https://storage.googleapis.com/zinmaimages/IMG_6546.jpeg", caption_key: "sorgprog-caption-3" },
+          { img: "https://storage.googleapis.com/zinmaimages/S6.jpg", caption_key: "sorgprog-caption-3" },
+          { img: "https://storage.googleapis.com/zinmaimages/S5.jpg", caption_key: "sorgprog-caption-3" },
+          { img: "https://storage.googleapis.com/zinmaimages/S4.jpg", caption_key: "sorgprog-caption-3" },
+        ].each do |slide| %>
+          <div class="swiper-slide sorgprog-slide">
+            <%= image_tag slide[:img], alt: t(slide[:caption_key]), class: "sorgprog-slide-img", loading: "lazy" %>
+            <p class="sorgprog-slide-caption"><%= t(slide[:caption_key]) %></p>
+          </div>
+        <% end %>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+(function() {
+  function initSorgprogSwiper() {
+    if (typeof Swiper === 'undefined') { setTimeout(initSorgprogSwiper, 100); return; }
+    new Swiper('.sorgprog-swiper', {
+      slidesPerView: 3,
+      spaceBetween: 0,
+      navigation: {
+        nextEl: '.sorgprog-swiper-next',
+        prevEl: '.sorgprog-swiper-prev',
+      },
+      breakpoints: {
+        0:    { slidesPerView: 1, spaceBetween: 0 },
+        640:  { slidesPerView: 2, spaceBetween: 0 },
+        1024: { slidesPerView: 3, spaceBetween: 0 },
+      }
+    });
+  }
+  initSorgprogSwiper();
+})();
+</script>

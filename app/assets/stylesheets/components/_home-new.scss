@@ -53,12 +53,12 @@
 // bottom:         70px      80px     90px
 // height:         17vw      18vw     19vw
 
-.hero-bag-5 { left: 12%;   height: 23vw; max-height: 390px; bottom: 174px; z-index: 2; animation-delay: 0.1s; }
+.hero-bag-5 { left: 12%;   height: 23vw; max-height: 390px; bottom: 182px; z-index: 2; animation-delay: 0.1s; }
 .hero-bag-4 { left: 21%;   height: 25vw; max-height: 390px; bottom: 186px; z-index: 4; animation-delay: 0.2s; }
-.hero-bag-3 { left: 36%;   height: 23vw; max-height: 390px; bottom: 216px; z-index: 5; animation-delay: 0.3s; }
+.hero-bag-3 { left: 28%;   height: 30vw; max-height: 450px; bottom: 163px; z-index: 5; animation-delay: 0.3s; }
 .hero-bag-2 { left: 48%;   height: 24vw; max-height: 390px; bottom: 201px; z-index: 6; animation-delay: 0.4s; }
 .hero-bag-8 { left: 54%;   height: 23vw; max-height: 390px; bottom: 196px; z-index: 3; animation-delay: 0.5s; }
-.hero-bag-9 { left: 70%;   height: 19vw; max-height: 390px; bottom: 199px; z-index: 1; animation-delay: 0.6s; }
+.hero-bag-9 { left: 63%;   height: 24vw; max-height: 390px; bottom: 178px; z-index: 1; animation-delay: 0.6s; }
 
 // ── Slide 1 bolsas — altura reducida (laptop / ventana sin maximizar) ────────
 @media (max-height: 720px) {
@@ -105,10 +105,10 @@
 
   // Bag: x=259/1440=18%, y=202/900=22.4%, h=558/900=62%
   .hero-s2-bag {
-    left: 18%;
-    top: 22.4%;
+    left: 5%;
+    top: 0%;
     bottom: auto;
-    height: 55%;
+    height: 85%;
     z-index: 3;
     animation-delay: 0.15s;
   }

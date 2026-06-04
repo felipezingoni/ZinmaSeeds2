@@ -151,8 +151,10 @@ body.pages.home .navbar {
   }
 }
 
-.nav-dropdown-item--alfalfa:hover  { color: #0092CB; }
-.nav-dropdown-item--sorgo:hover    { color: #EE7515; }
+.nav-dropdown-item--alfalfa:hover        { color: #0092CB; }
+.nav-dropdown-item--sorgo:hover          { color: #EE7515; }
+.nav-dropdown-item--breed-alfalfa:hover  { color: #0092CB; }
+.nav-dropdown-item--breed-sorgo:hover    { color: #EE7515; }
 .nav-dropdown-item--pasturas:hover { color: #9CB10D; }
 .nav-dropdown-item--cultivos:hover { color: #F74248; }
 .nav-dropdown-item--maiz:hover     { color: #FFD84B; }

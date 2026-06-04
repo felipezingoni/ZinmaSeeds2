@@ -5,7 +5,7 @@
 <section class="cult-hero">
   <%# <%= image_tag "https://storage.googleapis.com/zinmaimages/rabanito22.png", alt: "", class: "cult-hero-center-img" %>
   <div class="cult-hero-text">
-    <span class="cult-hero-title"><%= t('Cultivos').upcase %></span>
+    <span class="cult-hero-title"><%= I18n.locale == :en ? raw("COVER<br>CROPS") : raw("CULTIVOS DE<br>SERVICIOS") %></span>
     <p class="cult-hero-sub"><%= t('cult-hero-sub') %></p>
   </div>
 </section>

@@ -17,6 +17,7 @@ Rails.application.routes.draw do
 
     get 'about-us', to: 'pages#aboutus', as: :about_us
     get 'servicios/programa-de-mejoramiento', to: 'pages#alfalfa_programa', as: :programa_mejoramiento
+    get 'servicios/programa-de-mejoramiento-sorgo', to: 'pages#sorgo_programa', as: :sorgo_programa
     # get 'contact', to: 'pages#contact', as: :contact
     resources :contacts, only: [ :create]
     get 'contact', to: 'contacts#new', as: :contact

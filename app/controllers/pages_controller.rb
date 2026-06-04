@@ -20,6 +20,12 @@ class PagesController < ApplicationController
     @canonical_url    = request.original_url
   end
 
+  def sorgo_programa
+    @title            = "Programa de Mejoramiento Sorgo | Zinma Seeds"
+    @meta_description = "Conocé el programa de mejoramiento genético de sorgo de Zinma Seeds: selección en Argentina, producción en USA y venta global."
+    @canonical_url    = request.original_url
+  end
+
   # def contact
   # end
 end
