@@ -15,12 +15,12 @@
           <li class="nav-item nav-item-dropdown px-4" data-controller="nav-dropdown" data-action="mouseenter->nav-dropdown#show mouseleave->nav-dropdown#scheduleHide">
             <%= link_to t('productos'), product_path("alfalfa"), class: "nav-letter nav2-link", data: { action: "click->nav-dropdown#handleClick" } %>
             <ul class="nav-dropdown-menu" data-nav-dropdown-target="menu" data-action="mouseenter->nav-dropdown#show mouseleave->nav-dropdown#scheduleHide">
-              <li><%= link_to t('Alfalfa'),  product_path("alfalfa"),  class: "nav-dropdown-item nav-dropdown-item--alfalfa" %></li>
-              <li><%= link_to t('Sorgo'),    product_path("sorgo"),    class: "nav-dropdown-item nav-dropdown-item--sorgo" %></li>
-              <li><%= link_to t('Pasturas'), product_path("pasturas"), class: "nav-dropdown-item nav-dropdown-item--pasturas" %></li>
-              <li><%= link_to t('Cultivos'), product_path("cultivos"), class: "nav-dropdown-item nav-dropdown-item--cultivos" %></li>
-              <li><%= link_to t('Maiz'),     product_path("maiz"),     class: "nav-dropdown-item nav-dropdown-item--maiz" %></li>
-              <li><%= link_to t('Girasol'),  product_path("girasol"),  class: "nav-dropdown-item nav-dropdown-item--girasol" %></li>
+              <li><%= link_to product_path("alfalfa"),  class: "nav-dropdown-item nav-dropdown-item--alfalfa"  do %><img src="https://storage.googleapis.com/zinmaimages/Icons.svg" class="nav-item-icon" alt=""><%= t('Alfalfa')  %><% end %></li>
+              <li><%= link_to product_path("sorgo"),    class: "nav-dropdown-item nav-dropdown-item--sorgo"    do %><img src="https://storage.googleapis.com/zinmaimages/Icons.svg" class="nav-item-icon" alt=""><%= t('Sorgo')    %><% end %></li>
+              <li><%= link_to product_path("pasturas"), class: "nav-dropdown-item nav-dropdown-item--pasturas" do %><img src="https://storage.googleapis.com/zinmaimages/Icons.svg" class="nav-item-icon" alt=""><%= t('Pasturas') %><% end %></li>
+              <li><%= link_to product_path("cultivos"), class: "nav-dropdown-item nav-dropdown-item--cultivos" do %><img src="https://storage.googleapis.com/zinmaimages/Icons.svg" class="nav-item-icon" alt=""><%= t('Cultivos') %><% end %></li>
+              <li><%= link_to product_path("maiz"),     class: "nav-dropdown-item nav-dropdown-item--maiz"     do %><img src="https://storage.googleapis.com/zinmaimages/Icons.svg" class="nav-item-icon" alt=""><%= t('Maiz')     %><% end %></li>
+              <li><%= link_to product_path("girasol"),  class: "nav-dropdown-item nav-dropdown-item--girasol"  do %><img src="https://storage.googleapis.com/zinmaimages/Icons.svg" class="nav-item-icon" alt=""><%= t('Girasol')  %><% end %></li>
             </ul>
           </li>
           <li class="nav-item nav-item-dropdown px-4" data-controller="nav-dropdown" data-action="mouseenter->nav-dropdown#show mouseleave->nav-dropdown#scheduleHide">
@@ -79,8 +79,12 @@
       </div>
 
       <div class="burger">
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
+        <button class="navbar-toggler nav-burger-btn" type="button" data-toggle="collapse" data-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="nav-burger-lines">
+            <span class="nav-burger-line"></span>
+            <span class="nav-burger-line"></span>
+            <span class="nav-burger-line"></span>
+          </span>
         </button>
       </div>
     </div>

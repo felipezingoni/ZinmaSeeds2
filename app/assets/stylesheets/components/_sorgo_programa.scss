@@ -17,7 +17,7 @@ $sorgprog-gray: #6B6B6B;
   overflow: hidden;
 
   @media (max-width: 1024px) { height: 480px; }
-  @media (max-width: 768px)  { height: 380px; padding: 0 24px; justify-content: center; }
+  @media (max-width: 768px)  { height: 380px; padding: 0 24px; justify-content: center; background-position: center; }
 }
 
 .sorgprog-hero-bag {

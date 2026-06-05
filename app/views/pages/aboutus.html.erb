@@ -12,17 +12,18 @@
   <div class="container">
     <div class="nosotros-card nosotros-card--quienes">
       <div class="nosotros-card-img">
-        <%= image_tag "https://storage.googleapis.com/zinmaimages/aboutus-zinma2.jpg", alt: "Zinma Seeds", loading: "lazy" %>
+        <%# <%= image_tag "https://storage.googleapis.com/zinmaimages/aboutus-zinma2.jpg", alt: "Zinma Seeds", loading: "lazy" %>
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/somo-zinma-.jpg", alt: "Zinma Seeds", loading: "lazy" %>
       </div>
       <div class="nosotros-card-body">
         <div class="d-flex flex-column gap-3">
           <h2 class="nosotros-card-title"><%= t 'quienes-somos' %></h2>
-          <%= simple_format t('quienes-descr'), class: "nosotros-card-text" %>
+          <div class="nosotros-card-text"><%= t('quienes-descr_html') %></div>
         </div>
         <div>
-          <button type="button" class="nosotros-btn" data-bs-toggle="modal" data-bs-target="#exampleModal">
+          <%# <button type="button" class="nosotros-btn" data-bs-toggle="modal" data-bs-target="#exampleModal">
             <%= t 'contactanos' %>
-          </button>
+          <%# </button>  %>
         </div>
       </div>
     </div>
@@ -36,57 +37,22 @@
       <div class="nosotros-card-body">
         <div class="d-flex flex-column gap-3">
           <h2 class="nosotros-card-title"><%= t 'title-objetivos' %></h2>
-          <%= simple_format t('descr-objetivos'), class: "nosotros-card-text" %>
+          <div class="nosotros-card-text"><%= t('descr-objetivos_html') %></div>
         </div>
         <div>
-          <button type="button" class="nosotros-btn nosotros-btn--outline" data-bs-toggle="modal" data-bs-target="#exampleModal">
+          <%# <button type="button" class="nosotros-btn nosotros-btn--outline" data-bs-toggle="modal" data-bs-target="#exampleModal">
             <%= t 'contactanos' %>
-          </button>
+          <%# </button> %>
         </div>
       </div>
       <div class="nosotros-card-img">
-        <%= image_tag "https://storage.googleapis.com/zinmaimages/aboutus3-zinma.jpg", alt: "Nuestros objetivos", loading: "lazy" %>
+        <%# <%= image_tag "https://storage.googleapis.com/zinmaimages/aboutus3-zinma.jpg", alt: "Nuestros objetivos", loading: "lazy" %>
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/DOS-PROYECTOS-V2.webp", alt: "Nuestros objetivos", loading: "lazy" %>
       </div>
     </div>
   </div>
 </section>
 
-<%# ======== GALERÍA ======== %>
-<section class="nosotros-gallery-section">
-  <div class="container">
-    <div class="nosotros-gallery-header">
-      <h2 class="nosotros-gallery-title"><%= t 'nosotros-gallery-title' %></h2>
-      <div class="nosotros-gallery-nav">
-        <button class="nosotros-gallery-arrow" id="galleryPrev" aria-label="Anterior">
-          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
-            <circle cx="16" cy="16" r="15" stroke="#1e1e1c" stroke-width="1.5"/>
-            <path d="M18 10l-6 6 6 6" stroke="#1e1e1c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </button>
-        <button class="nosotros-gallery-arrow" id="galleryNext" aria-label="Siguiente">
-          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
-            <circle cx="16" cy="16" r="15" stroke="#1e1e1c" stroke-width="1.5"/>
-            <path d="M14 10l6 6-6 6" stroke="#1e1e1c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </button>
-      </div>
-    </div>
-    <div class="nosotros-gallery-grid">
-      <div class="nosotros-gallery-item">
-        <%= image_tag "https://storage.googleapis.com/zinmaimages/DSC06465_1_jqxtb7.png", alt: t('nosotros-caption1'), loading: "lazy" %>
-        <span class="nosotros-gallery-caption"><%= t('nosotros-caption1') %></span>
-      </div>
-      <div class="nosotros-gallery-item">
-        <%= image_tag "https://storage.googleapis.com/zinmaimages/DSC06784_1_h0t6mh.png", alt: t('nosotros-caption2'), loading: "lazy" %>
-        <span class="nosotros-gallery-caption"><%= t('nosotros-caption2') %></span>
-      </div>
-      <div class="nosotros-gallery-item">
-        <%= image_tag "https://storage.googleapis.com/zinmaimages/DSC06465_1_jqxtb7.png", alt: t('nosotros-caption3'), loading: "lazy" %>
-        <span class="nosotros-gallery-caption"><%= t('nosotros-caption3') %></span>
-      </div>
-    </div>
-  </div>
-</section>
 
 <%# ======== PRESENCIA ======== %>
 <section class="nosotros-presencia-section">

@@ -174,8 +174,10 @@ $sorg-bg:   #F7F7F5;
   display: flex;
   width: 67%;
   @media (max-width: 768px) {
-      width: 100%;
-    }
+    width: 100%;
+    justify-content: center;
+    gap: 0;
+  }
 }
 
 .sorg-tab {
@@ -204,9 +206,14 @@ $sorg-bg:   #F7F7F5;
     border-bottom-color: $sorg-orange;
   }
 
+  @media (max-width: 768px) {
+    margin-right: 0;
+    text-align: center;
+  }
+
   @media (max-width: 576px) {
     font-size: 20px;
-    padding: 12px 4px;
+    padding: 12px 8px;
   }
 }
 

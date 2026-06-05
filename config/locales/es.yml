@@ -97,11 +97,10 @@ es:
   nosotros-cta-desc: "Asesoramiento en cada etapa de tu campo"
   nosotros-cta-btn: "Contacto"
   quienes-somos: "El proyecto de un argentino y un estadounidense."
-  quienes-descr: "Martín Zingoni y Orlin Reinbold se conocieron vendiéndose semillas mutuamente. Uno desde Argentina, el otro desde Estados Unidos. Años de confianza construida contenedor tras contenedor — hasta que un barco se incendió en medio del Pacífico tras un desperfecto mecánico.\n\nEste episodio cambió la relación para siempre. La consolidó.\n\nEn 2020 nace ZINMA. Dejando atrás sus antiguas empresas, deciden construir algo nuevo. Un proyecto con base sólida en pasturas, sorgos y cultivos de servicio, produciendo en dos continentes y llegando a todos.\n\nLa experiencia de años, en un mismo proyecto."
+  quienes-descr_html: "<p>Martín Zingoni y Orlin Reinbold se conocieron vendiéndose semillas mutuamente. Uno desde Argentina, el otro desde Estados Unidos. Años de confianza construida contenedor tras contenedor — <strong>hasta que un barco se incendió en medio del Pacífico tras un desperfecto mecánico.</strong></p><p>Este episodio cambió la relación para siempre. La consolidó.</p><p>En 2020 nace ZINMA. Dejando atrás sus antiguas empresas, deciden construir algo nuevo. Un proyecto con base sólida en pasturas, sorgos y cultivos de servicio, produciendo en dos continentes y llegando a todos.</p><p>La experiencia de años, en un mismo proyecto.</p>"
   quienes-descr2: "Buscamos la excelencia en los distintos procesos tanto producción, planta y I+D de modo de lograr sinergia con nuestros clientes."
   title-objetivos: "Dos programas. Una obsesión."
-  descr-objetivos: "Más de 30 años desarrollando alfalfas y pasturas para el tambo y la ganadería argentina. Una sola obsesión: la calidad.\n\nHoy, el sorgo también tiene programa. De mejoramiento propio y con la misma vocación de largo plazo.
-                    Invertimos en nuevas tecnologías de maquinaria y procesos de plantas, para mejorar los procesos de gestión."
+  descr-objetivos_html: "<p>Más de 30 años desarrollando <strong>alfalfas y pasturas</strong> para el tambo y la ganadería argentina. Una sola obsesión: la calidad.</p><p>Hoy, el <strong>sorgo</strong> también tiene programa. De mejoramiento propio y con la misma vocación de largo plazo.</p>"
 
   productos: "Productos"
   nosotros: "Nosotros"

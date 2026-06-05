@@ -160,6 +160,31 @@ body.pages.home .navbar {
 .nav-dropdown-item--maiz:hover     { color: #FFD84B; }
 .nav-dropdown-item--girasol:hover  { color: #d4d4d4; }
 
+.nav-item-icon { display: none; }
+
+@media (max-width: 991px) {
+  .nav-dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .nav-item-icon {
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    object-fit: contain;
+  }
+
+  .nav-dropdown-item--alfalfa  .nav-item-icon { filter: invert(38%) sepia(90%) saturate(600%) hue-rotate(175deg) brightness(95%); }
+  .nav-dropdown-item--sorgo    .nav-item-icon { filter: invert(50%) sepia(90%) saturate(600%) hue-rotate(10deg)  brightness(110%); }
+  .nav-dropdown-item--pasturas .nav-item-icon { filter: invert(60%) sepia(80%) saturate(500%) hue-rotate(50deg)  brightness(95%);  }
+  .nav-dropdown-item--cultivos .nav-item-icon { filter: invert(35%) sepia(90%) saturate(700%) hue-rotate(330deg) brightness(110%); }
+  .nav-dropdown-item--maiz     .nav-item-icon { filter: invert(85%) sepia(60%) saturate(400%) hue-rotate(10deg)  brightness(110%); }
+  .nav-dropdown-item--girasol  .nav-item-icon { filter: invert(85%) sepia(0%)  saturate(0%)   brightness(100%);                    }
+}
+
 .selector {
   height: auto;
   position: relative;
@@ -263,7 +288,7 @@ body.pages.home .navbar {
   display: none;
  }
  .down-navbar {
-   z-index: 30;
+   z-index: 530;
    background-color: whitesmoke;
    position: absolute;
    top: 108px;
@@ -320,4 +345,42 @@ body.pages.home .navbar {
      color: rgba(39, 38, 38, 0.634);
    }
  }
+}
+
+// ── BURGER — dos líneas ───────────────────────────────────────────
+.nav-burger-btn {
+  background: transparent;
+  border: none;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &:focus { outline: none; box-shadow: none; }
+}
+
+.nav-burger-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.nav-burger-line {
+  display: block;
+  width: 26px;
+  height: 1.5px;
+  background-color: #1E1E1C;
+  border-radius: 2px;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.navbar-toggler[aria-expanded="true"] .nav-burger-line:nth-child(1) {
+  transform: translateY(8.5px) rotate(45deg);
+}
+.navbar-toggler[aria-expanded="true"] .nav-burger-line:nth-child(2) {
+  opacity: 0;
+  transform: scaleX(0);
+}
+.navbar-toggler[aria-expanded="true"] .nav-burger-line:nth-child(3) {
+  transform: translateY(-8.5px) rotate(-45deg);
 }

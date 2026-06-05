@@ -31,6 +31,8 @@ $past-bg:   #F7F7F5;
 .past-hero--slide1 {
   background-image: linear-gradient(rgba(0,0,0,0.38), rgba(0,0,0,0.38)),
     url("https://storage.googleapis.com/zinmaimages/close-up-sainfoin-flower-with-green-background%202%201.png");
+
+  @media (max-width: 768px) { background-position: right; }
 }
 
 .past-hero--slide2 {
@@ -99,22 +101,28 @@ $past-bg:   #F7F7F5;
 .past-slide2-center-img {
   position: absolute;
   top: 28%;
-  z-index: 1;
+  left: 50%;
+  transform: translateX(-50%);
   max-height: 80%;
   width: auto;
   object-fit: contain;
   z-index: 100;
+
+  @media (max-width: 768px) {
+    display: none;
+  }
 }
 
 // Slide 1 content
 .past-slide1-content {
   position: absolute;
   inset: 0;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: space-evenly;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
   gap: 10px;
+
 }
 
 .past-slide1-bag {
@@ -126,7 +134,7 @@ $past-bg:   #F7F7F5;
   top: 87px;
 
   @media (max-width: 1024px) { height: 280px; top: 60px; }
-  @media (max-width: 768px)  { height: 180px; top: auto; bottom: 0; left: 50%; transform: translateX(-50%); opacity: 0.3; }
+  @media (max-width: 768px)  { display: none; }
 }
 
 .past-slide1-text {

@@ -44,7 +44,7 @@ $alfprog-teal: #2B7A6B;
   padding-left: 190px;
 
   @media (max-width: 1024px) { width: 60%; }
-  @media (max-width: 768px)  { width: 100%; }
+  @media (max-width: 768px)  { width: 100%; padding-left: 0; }
 }
 
 .alfprog-hero-title {

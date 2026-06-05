@@ -53,31 +53,31 @@
 // bottom:         70px      80px     90px
 // height:         17vw      18vw     19vw
 
-.hero-bag-5 { left: 12%;   height: 23vw; max-height: 390px; bottom: 182px; z-index: 2; animation-delay: 0.1s; }
-.hero-bag-4 { left: 21%;   height: 25vw; max-height: 390px; bottom: 186px; z-index: 4; animation-delay: 0.2s; }
-.hero-bag-3 { left: 28%;   height: 30vw; max-height: 450px; bottom: 163px; z-index: 5; animation-delay: 0.3s; }
-.hero-bag-2 { left: 48%;   height: 24vw; max-height: 390px; bottom: 201px; z-index: 6; animation-delay: 0.4s; }
-.hero-bag-8 { left: 54%;   height: 23vw; max-height: 390px; bottom: 196px; z-index: 3; animation-delay: 0.5s; }
-.hero-bag-9 { left: 63%;   height: 24vw; max-height: 390px; bottom: 178px; z-index: 1; animation-delay: 0.6s; }
+.hero-bag-5 { left: 12%;   height: 23vw; max-height: 390px; bottom: 22%; z-index: 2; animation-delay: 0.1s; }
+.hero-bag-4 { left: 21%;   height: 25vw; max-height: 390px; bottom: 23%; z-index: 4; animation-delay: 0.2s; }
+.hero-bag-3 { left: 28%;   height: 30vw; max-height: 450px; bottom: 20%; z-index: 5; animation-delay: 0.3s; }
+.hero-bag-2 { left: 48%;   height: 24vw; max-height: 390px; bottom: 25%; z-index: 6; animation-delay: 0.4s; }
+.hero-bag-8 { left: 54%;   height: 23vw; max-height: 390px; bottom: 24%; z-index: 3; animation-delay: 0.5s; }
+.hero-bag-9 { left: 63%;   height: 24vw; max-height: 390px; bottom: 22%; z-index: 1; animation-delay: 0.6s; }
 
 // ── Slide 1 bolsas — altura reducida (laptop / ventana sin maximizar) ────────
 @media (max-height: 720px) {
-  .hero-bag-5 { bottom: 130px; height: 20vw; max-height: 290px; }
-  .hero-bag-4 { bottom: 138px; height: 22vw; max-height: 290px; }
-  .hero-bag-3 { bottom: 158px; height: 20vw; max-height: 290px; }
-  .hero-bag-2 { bottom: 148px; height: 21vw; max-height: 290px; }
-  .hero-bag-8 { bottom: 144px; height: 20vw; max-height: 290px; }
-  .hero-bag-9 { bottom: 146px; height: 17vw; max-height: 290px; }
+  .hero-bag-5 { height: 20vw; max-height: 290px; }
+  .hero-bag-4 { height: 22vw; max-height: 290px; }
+  .hero-bag-3 { height: 20vw; max-height: 290px; }
+  .hero-bag-2 { height: 21vw; max-height: 290px; }
+  .hero-bag-8 { height: 20vw; max-height: 290px; }
+  .hero-bag-9 { height: 17vw; max-height: 290px; }
 }
 
 // ── Slide 1 bolsas — altura muy pequeña (landscape mobile) ──────────────────
 @media (max-height: 500px) {
-  .hero-bag-5 { bottom: 68px; height: 17vw; max-height: 180px; }
-  .hero-bag-4 { bottom: 74px; height: 19vw; max-height: 180px; }
-  .hero-bag-3 { bottom: 88px; height: 17vw; max-height: 180px; }
-  .hero-bag-2 { bottom: 80px; height: 18vw; max-height: 180px; }
-  .hero-bag-8 { bottom: 77px; height: 17vw; max-height: 180px; }
-  .hero-bag-9 { bottom: 78px; height: 14vw; max-height: 180px; }
+  .hero-bag-5 { height: 17vw; max-height: 180px; }
+  .hero-bag-4 { height: 19vw; max-height: 180px; }
+  .hero-bag-3 { height: 17vw; max-height: 180px; }
+  .hero-bag-2 { height: 18vw; max-height: 180px; }
+  .hero-bag-8 { height: 17vw; max-height: 180px; }
+  .hero-bag-9 { height: 14vw; max-height: 180px; }
 }
 
 @media (max-width: 768px) {
@@ -85,10 +85,10 @@
 
   .hero-bag-5 { left: -7%;  height: 38vw; max-height: 180px; bottom: 38%; z-index: 2; }
   .hero-bag-4 { left: 4%;  height: 42vw; max-height: 200px; bottom: 38%; z-index: 4; }
-  .hero-bag-3 { left: 25%;  height: 40vw; max-height: 190px; bottom: 41%; z-index: 5; }
+  .hero-bag-3 { left: 14%;  height: 51vw; max-height: 201px; bottom: 37%; z-index: 7; }
   .hero-bag-2 { left: 46%;  height: 41vw; max-height: 195px; bottom: 40%; z-index: 6; }
-  .hero-bag-8 { left: 54%;  height: 39vw; max-height: 185px; bottom: 38%; z-index: 3; }
-  .hero-bag-9 { left: 74%;  height: 35vw; max-height: 165px; bottom: 39%; z-index: 1; }
+  .hero-bag-8 { left: 56%;  height: 36vw; max-height: 185px; bottom: 39%; z-index: 3; }
+  .hero-bag-9 { left: 71%;  height: 40vw; max-height: 165px; bottom: 37%; z-index: 1; }
 }
 
 // ─── HERO SLIDE 2 — ALFALFA ──────────────────────────────────────────────────
@@ -526,11 +526,14 @@
 
 .programas-img {
   width: 100%;
-  max-height: 500px;
-  object-fit: none;
+  height: 450px;
+  object-fit: contain;
   position: relative;
   z-index: 1;
   will-change: transform, opacity;
+}
+.programas-img-sor {
+  height: 362px;
 }
 
 .programas-img-card:hover .programas-img {
@@ -917,6 +920,7 @@
     z-index: 0;
   @media (max-width: 991px) { width: 100%; }
   @media (max-width: 768px) {
+    overflow: hidden;
     svg {
       width: 299%;
     }

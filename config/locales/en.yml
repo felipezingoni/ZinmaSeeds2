@@ -93,12 +93,10 @@ en:
   nosotros-cta-desc: "Expert guidance at every stage of your operation"
   nosotros-cta-btn: "Get in touch"
   quienes-somos: "The project of an Argentine and an American."
-  quienes-descr: "Martín Zingoni and Orlin Reinbold met selling seeds to each other. One from Argentina, the other from the United States. Years of trust built container by container — until a ship caught fire in the middle of the Pacific Ocean due to a mechanical failure.\n\nThat episode changed their relationship forever. It consolidated it.\n\nIn 2020, ZINMA was born. Leaving their former companies behind, they decided to build something new. A project with a solid foundation in pastures, sorghums and cover crops, producing on two continents and reaching everyone.\n\nYears of experience, in a single project."
+  quienes-descr_html: "<p>Martín Zingoni and Orlin Reinbold met selling seeds to each other. One from Argentina, the other from the United States. Years of trust built container by container — <strong>until a ship caught fire in the middle of the Pacific Ocean due to a mechanical failure.</strong></p><p>That episode changed their relationship forever. It consolidated it.</p><p>In 2020, ZINMA was born. Leaving their former companies behind, they decided to build something new. A project with a solid foundation in pastures, sorghums and cover crops, producing on two continents and reaching everyone.</p><p>Years of experience, in a single project.</p>"
   quienes-descr2: "We excel in R&D, seed multiplication, cleaning and logistics of multiple species enabling us to fulfil our customers forage seed needs."
   title-objetivos: "Two programs. One obsession."
-  descr-objetivos: "More than 30 years developing alfalfas and pastures for dairy farming and Argentine livestock. A single obsession: quality.\n\nToday, sorghum also has a program. Its own breeding program, with the same long-term vision.
-                  with the long-term goal of being a sustainable and profitable company over time.
-                  We invest in new technologies, equipment, and processes, to improve overall performance and efficiency. This work is to achieve one result: customer satisfaction."
+  descr-objetivos_html: "<p>More than 30 years developing <strong>alfalfas and pastures</strong> for dairy farming and Argentine livestock. A single obsession: quality.</p><p>Today, <strong>sorghum</strong> also has a program. Its own breeding program, with the same long-term vision.</p>"
 
   productos: "Products"
   nosotros: "About us"
