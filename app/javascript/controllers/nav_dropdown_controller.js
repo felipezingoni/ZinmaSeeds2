@@ -1,7 +1,7 @@
 import { Controller } from "stimulus";
 
 const MOBILE_BREAKPOINT = 992;
-const HIDE_DELAY_MS     = 1500;
+const HIDE_DELAY_MS     = 800;
 const FADE_DURATION_MS  = 300;
 
 export default class extends Controller {
@@ -31,6 +31,11 @@ export default class extends Controller {
     if (window.innerWidth < MOBILE_BREAKPOINT) return;
     clearTimeout(this.hideDelayTimer);
     clearTimeout(this.fadingTimer);
+
+    document.querySelectorAll(".nav-dropdown-menu.show, .nav-dropdown-menu.hiding").forEach((menu) => {
+      if (menu !== this.menuTarget) menu.classList.remove("show", "hiding");
+    });
+
     this.menuTarget.classList.remove("hiding");
     this.menuTarget.classList.add("show");
   }

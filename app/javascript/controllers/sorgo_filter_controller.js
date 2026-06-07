@@ -8,6 +8,9 @@ export default class extends Controller {
       this.itemTargets.forEach((i) => i.classList.remove("active"));
       this.panelTargets.forEach((p) => p.classList.remove("active"));
     }
+
+    const activeTab = this.element.querySelector(".sorg-tab.active");
+    if (activeTab) this._applyFilter(activeTab.dataset.grade);
   }
 
   filter(event) {
@@ -17,10 +20,16 @@ export default class extends Controller {
       tab.classList.toggle("active", tab.dataset.grade === grade);
     });
 
+    this._applyFilter(grade);
+  }
+
+  _applyFilter(grade) {
     this.itemTargets.forEach((item) => {
       const show = grade === "all" || item.dataset.grade === grade;
       item.style.display = show ? "" : "none";
     });
+
+    if (window.innerWidth <= 768) return;
 
     const firstVisible = this.itemTargets.find((item) => item.style.display !== "none");
     if (firstVisible) this._activateDesktop(firstVisible);

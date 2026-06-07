@@ -216,6 +216,15 @@
     .hero-s2-btn      { top: 66%; }
   }
 
+  // ── tablet ───────────────────────────────────────────────────────────────
+  @media (min-width: 769px) and (max-width: 1024px) {
+    .hero-s2-bag         { height: 50%; top: 4%; left: 21%; }
+    .hero-s2-brand       { left: 38%; top: 55%; font-size: 11vw; }
+    .hero-s2-blue-accent { left: 30%; top: 64%; width: 50%; }
+    .hero-s2-subtitle    { left: 58%; top: 68%; font-size: 4vw; }
+    .hero-s2-btn         { left: 66%; top: 74%; }
+  }
+
   // ── ancho pequeño (móvil portrait) ──────────────────────────────────────
   @media (max-width: 768px) {
     display: flex;
@@ -380,6 +389,14 @@
     .hero-s3-headline { top: 16%; font-size: 9.7vw; }
     .hero-s3-body     { display: none; }
     .hero-s3-btn      { top: 72%; }
+  }
+
+  // ── tablet ───────────────────────────────────────────────────────────────
+  @media (min-width: 769px) and (max-width: 1024px) {
+    .hero-s3-eyebrow  { font-size: 14px; }
+    .hero-s3-headline { font-size: 14vw; }
+    .hero-s3-body     { width: 50%; top: 45%; font-size: 18px; }
+    .hero-s3-btn      { top: 59%; }
   }
 
   // ── ancho pequeño (móvil portrait) ──────────────────────────────────────
