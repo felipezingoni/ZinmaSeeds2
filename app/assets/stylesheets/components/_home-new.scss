@@ -64,20 +64,30 @@
 @media (max-height: 720px) {
   .hero-bag-5 { height: 20vw; max-height: 290px; }
   .hero-bag-4 { height: 22vw; max-height: 290px; }
-  .hero-bag-3 { height: 20vw; max-height: 290px; }
+  .hero-bag-3 { height: 36vw; max-height: 359px; }
   .hero-bag-2 { height: 21vw; max-height: 290px; }
   .hero-bag-8 { height: 20vw; max-height: 290px; }
-  .hero-bag-9 { height: 17vw; max-height: 290px; }
+  .hero-bag-9 { height: 20vw; max-height: 290px; }
 }
 
 // ── Slide 1 bolsas — altura muy pequeña (landscape mobile) ──────────────────
 @media (max-height: 500px) {
-  .hero-bag-5 { height: 17vw; max-height: 180px; }
-  .hero-bag-4 { height: 19vw; max-height: 180px; }
-  .hero-bag-3 { height: 17vw; max-height: 180px; }
-  .hero-bag-2 { height: 18vw; max-height: 180px; }
-  .hero-bag-8 { height: 17vw; max-height: 180px; }
-  .hero-bag-9 { height: 14vw; max-height: 180px; }
+  .hero-bag-5 { height: 30vw; max-height: 279px;left: 18%; }
+  .hero-bag-4 { height: 30vw; max-height: 279px;left: 25%; }
+  .hero-bag-3 { height: 30vw; max-height: 358px; left: 31%;bottom: 18%;}
+  .hero-bag-2 { height: 30vw; max-height: 279px; }
+  .hero-bag-8 { height: 30vw; max-height: 279px; }
+  .hero-bag-9 { height: 30vw; max-height: 279px; }
+}
+
+// ── Slide 1 bolsas — tablet ─────────────────────────────────────────────────
+@media (min-width: 769px) and (max-width: 1024px) {
+  .hero-bag-5 { left: 4%;   height: 26vw; max-height: 270px; bottom: 38%; z-index: 2; }
+  .hero-bag-4 { left: 14%;  height: 28vw; max-height: 280px; bottom: 38%; z-index: 4; }
+  .hero-bag-3 { left: 24%;  height: 35vw; max-height: 340px; bottom: 35%; z-index: 5; }
+  .hero-bag-2 { left: 48%;  height: 28vw; max-height: 280px; bottom: 38%; z-index: 6; }
+  .hero-bag-8 { left: 56%;  height: 26vw; max-height: 270px; bottom: 38%; z-index: 3; }
+  .hero-bag-9 { left: 68%;  height: 27vw; max-height: 260px; bottom: 38%; z-index: 1; }
 }
 
 @media (max-width: 768px) {
@@ -85,7 +95,7 @@
 
   .hero-bag-5 { left: -7%;  height: 38vw; max-height: 180px; bottom: 38%; z-index: 2; }
   .hero-bag-4 { left: 4%;  height: 42vw; max-height: 200px; bottom: 38%; z-index: 4; }
-  .hero-bag-3 { left: 14%;  height: 51vw; max-height: 201px; bottom: 37%; z-index: 7; }
+  .hero-bag-3 { left: 14%;  height: 52vw; max-height: 288px; bottom: 37%; z-index: 7; }
   .hero-bag-2 { left: 46%;  height: 41vw; max-height: 195px; bottom: 40%; z-index: 6; }
   .hero-bag-8 { left: 56%;  height: 36vw; max-height: 185px; bottom: 39%; z-index: 3; }
   .hero-bag-9 { left: 71%;  height: 40vw; max-height: 165px; bottom: 37%; z-index: 1; }
@@ -227,8 +237,8 @@
       left: auto;
       top: auto;
       bottom: auto;
-      height: 55vw;
-      max-height: 320px;
+      height: 74vw;
+      max-height: 346px;
       z-index: 2;
       margin-bottom: 16px;
     }
@@ -918,9 +928,8 @@
     position: relative;
     top:0px;
     z-index: 0;
-  @media (max-width: 991px) { width: 100%; }
-  @media (max-width: 768px) {
-    overflow: hidden;
+  @media (max-width: 991px) {
+    width: 100%;
     svg {
       width: 299%;
     }

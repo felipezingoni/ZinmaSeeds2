@@ -39,6 +39,10 @@
   border: 0;
 }
 
+html {
+  overflow-x: hidden !important;
+}
+
 body {
   --main-bg-color: rgba(255, 247, 240, 1);
   --main-font-color: rgba(108, 112, 89, 1) ;
