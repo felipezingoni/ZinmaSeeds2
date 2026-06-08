@@ -13,17 +13,12 @@
     <div class="nosotros-card nosotros-card--quienes">
       <div class="nosotros-card-img">
         <%# <%= image_tag "https://storage.googleapis.com/zinmaimages/aboutus-zinma2.jpg", alt: "Zinma Seeds", loading: "lazy" %>
-        <%= image_tag "https://storage.googleapis.com/zinmaimages/somo-zinma-.jpg", alt: "Zinma Seeds", loading: "lazy" %>
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/2023-nosotros.webp", alt: "Zinma Seeds", loading: "lazy" %>
       </div>
       <div class="nosotros-card-body">
         <div class="d-flex flex-column gap-3">
           <h2 class="nosotros-card-title"><%= t 'quienes-somos' %></h2>
           <div class="nosotros-card-text"><%= t('quienes-descr_html') %></div>
-        </div>
-        <div>
-          <%# <button type="button" class="nosotros-btn" data-bs-toggle="modal" data-bs-target="#exampleModal">
-            <%= t 'contactanos' %>
-          <%# </button>  %>
         </div>
       </div>
     </div>
@@ -52,6 +47,28 @@
     </div>
   </div>
 </section>
+
+<section class="nosotros-section">
+  <div class="container">
+    <div class="nosotros-card nosotros-card--quienes">
+      <div class="nosotros-card-img-2 ">
+        <%= image_tag "https://storage.googleapis.com/zinmaimages/somo-zinma-.jpg", alt: "Zinma Seeds", class:"somos-zinma", loading: "lazy" %>
+      </div>
+      <div class="nosotros-card-body">
+        <div class="d-flex flex-column gap-3">
+          <h2 class="nosotros-card-title"><%= t 'red-comercial' %></h2>
+          <div class="nosotros-card-text"><%=raw t('quienes-descr_html2') %></div>
+        </div>
+         <div>
+          <button type="button" class="nosotros-btn nosotros-btn--outline" data-bs-toggle="modal" data-bs-target="#exampleModal">
+            <%= t 'contactanos' %>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 
 
 <%# ======== PRESENCIA ======== %>
