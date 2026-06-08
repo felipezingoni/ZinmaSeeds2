@@ -207,6 +207,12 @@
     .hero-s2-btn      { top: 69%; }
   }
 
+  // ── altura menor a 570px ───────────────────────────────────────────────
+  @media (max-height: 570px) {
+    .hero-s2-bag   { height: 78%; top: 18%; left: 14%; }
+    .hero-s2-brand { font-size: 10vw; }
+  }
+
   // ── altura muy pequeña (landscape mobile / ~500px) ─────────────────────
   @media (max-height: 500px) {
     .hero-s2-bag      { height: 36%; top: 8%; }
@@ -383,6 +389,11 @@
     .hero-s3-btn      { top: 80%; }
   }
 
+  // ── altura menor a 570px ───────────────────────────────────────────────
+  @media (max-height: 570px) {
+    .hero-s3-headline { font-size: 7.7vw; }
+  }
+
   // ── altura muy pequeña (landscape mobile / ~500px) ──────────────────────
   @media (max-height: 500px) {
     .hero-s3-eyebrow  { top: 10%; font-size: 11px; }
@@ -461,11 +472,11 @@
   .swiper-pagination-bullet {
     width: 10px;
     height: 10px;
-    background-color: rgba(255, 255, 255, 0.4);
+    background-color: rgba(30, 30, 28, 0.25);
     opacity: 1;
   }
   .swiper-pagination-bullet-active {
-    background-color: #ffffff;
+    background-color: rgba(30, 30, 28, 0.55);
     transform: scale(1.3);
   }
 }
