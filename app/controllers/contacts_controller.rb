@@ -12,7 +12,7 @@ class ContactsController < ApplicationController
       if @contact.save
         ContactMailer.with(contact: @contact).new_contact_email.deliver_now
         @contact.update(completed_at: Time.current)
-        format.html { redirect_to root_path, notice: "Mensaje enviado correctamente" }
+        format.html { redirect_to contacts_message_path(locale: I18n.locale) }
         format.json { render json: { success: true, message: "Mensaje enviado correctamente" }, status: :ok }
       else
         format.html { render :new }

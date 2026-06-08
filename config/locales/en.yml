@@ -74,6 +74,8 @@ en:
   rendimiento-com: "Proven performance"
 
   contact-title: "Contact"
+  contact-sent-title: "Message sent!"
+  contact-sent-desc: "We'll get back to you shortly."
   Dejanos-tu-mensaje: "Leave us a message"
   placeholder-nombre: "First name"
   placeholder-apellido: "Last name"
