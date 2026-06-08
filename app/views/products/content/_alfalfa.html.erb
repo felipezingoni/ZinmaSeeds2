@@ -73,15 +73,15 @@
       <div class="alf-detail-panels">
 
         <% [
-          { variety: "alphatec-621",    name: "ALPHATEC 621",    badge: "GL 6", t_key: "ALPHATEC621", pdf: "https://storage.googleapis.com/zinmaseedsnew/Alfalfa/AlfalfaAlphatec%20621.pdf",         img: "https://storage.googleapis.com/zinmaimages/alfalfa-produ.png", active: true },
-          { variety: "alphatec-821",    name: "ALPHATEC 821",    badge: "GL 8", t_key: "ALPHATEC821", pdf: "https://storage.googleapis.com/zinmaseedsnew/Alfalfa/AlfalfaAlphaTec%20821.pdf",         img: "https://storage.googleapis.com/zinmaimages/alfalfa-produ.png" },
-          { variety: "alphatec-921",    name: "ALPHATEC 921",    badge: "GL 9", t_key: "ALPHATEC921", pdf: "https://storage.googleapis.com/zinmaseedsnew/Alfalfa/AlfalfaAlphaTec%20921.pdf",         img: "https://storage.googleapis.com/zinmaimages/alfalfa-produ.png" },
-          { variety: "alphatec-923",    name: "ALPHATEC 923",    badge: "GL 9", t_key: "ALPHATEC923", pdf: "https://storage.googleapis.com/cultivos/CS%20compri/Zinma_AlphaTec%20923wniw.pdf",      img: "https://storage.googleapis.com/zinmaimages/alfalfa-produ.png" },
+          { variety: "alphatec-621",    name: "ALPHATEC 621",    badge: "GL 6", t_key: "ALPHATEC621", pdf: "https://storage.googleapis.com/zinmaseedsnew/Alfalfa/AlfalfaAlphatec%20621.pdf",         img: "https://storage.googleapis.com/zinmaimages/alfalfa-produ.png", bag: "https://storage.googleapis.com/zinmaimages/ALPHATEC%20621.png", active: true },
+          { variety: "alphatec-821",    name: "ALPHATEC 821",    badge: "GL 8", t_key: "ALPHATEC821", pdf: "https://storage.googleapis.com/zinmaseedsnew/Alfalfa/AlfalfaAlphaTec%20821.pdf",         img: "https://storage.googleapis.com/zinmaimages/alfalfa-produ.png", bag: "https://storage.googleapis.com/zinmaimages/821%20(2).webp" },
+          { variety: "alphatec-921",    name: "ALPHATEC 921",    badge: "GL 9", t_key: "ALPHATEC921", pdf: "https://storage.googleapis.com/zinmaseedsnew/Alfalfa/AlfalfaAlphaTec%20921.pdf",         img: "https://storage.googleapis.com/zinmaimages/alfalfa-produ.png", bag: "https://storage.googleapis.com/zinmaimages/ALPHATEC%20921.webp" },
+          { variety: "alphatec-923",    name: "ALPHATEC 923",    badge: "GL 9", t_key: "ALPHATEC923", pdf: "https://storage.googleapis.com/cultivos/CS%20compri/Zinma_AlphaTec%20923wniw.pdf",      img: "https://storage.googleapis.com/zinmaimages/alfalfa-produ.png", bag: "https://storage.googleapis.com/zinmaimages/ALPHATEC%20923.webp" },
         ].each do |p| %>
           <div class="alf-detail-panel <%= 'active' if p[:active] %>"
                data-variety="<%= p[:variety] %>" data-alfalfa-filter-target="panel"
                style="background-image: url('<%= p[:img] %>')">
-            <%= image_tag "https://storage.googleapis.com/zinmaimages/alfalfa-zinma.png", alt: p[:name], class: "alf-detail-left-img", loading: "lazy" %>
+            <%= image_tag p[:bag], alt: p[:name], class: "alf-detail-left-img", loading: "lazy" %>
             <div class="alf-detail-body">
               <h3 class="alf-detail-name"><%= p[:name] %></h3>
               <p class="alf-detail-desc"><%= t(p[:t_key]) %></p>
