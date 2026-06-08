@@ -14,27 +14,35 @@
         </button>
       </div>
 
-      <form action="https://formsubmit.co/06edde016f6c7562ba2d9f23cc684f15" method="POST">
-        <input type="text" name="_honey" style="display:none">
-        <input type="hidden" name="_captcha" value="false">
-        <input type="hidden" name="_next" value="https://www.zinmaseeds.com/contacts/message">
-
-        <div class="modal-contact-body">
-          <div class="modal-contact-row">
-            <input type="text" name="name" class="cn-input" placeholder="<%= t('placeholder-nombre') %>" required>
-            <input type="text" name="last_name" class="cn-input" placeholder="<%= t('placeholder-apellido') %>" required>
+      <div data-controller="contact-modal">
+        <form data-contact-modal-target="form"
+              action="<%= contacts_path(locale: I18n.locale) %>"
+              method="POST"
+              data-action="submit->contact-modal#submit">
+          <%= hidden_field_tag :authenticity_token, form_authenticity_token %>
+          <%# honeypot %>
+          <div style="display:none" aria-hidden="true">
+            <input type="text" name="contact[website]" value="" autocomplete="off" tabindex="-1">
           </div>
-          <div class="modal-contact-row">
-            <input type="email" name="email" class="cn-input" placeholder="<%= t('placeholder-email') %>" required>
-            <input type="tel" name="phone" class="cn-input" placeholder="<%= t('placeholder-phone') %>">
-          </div>
-          <textarea name="message" class="cn-input cn-textarea" placeholder="<%= t('placeholder-mensaje') %>" rows="5" required></textarea>
-        </div>
 
-        <div class="modal-contact-footer">
-          <button type="submit" class="cn-submit-btn"><%= t('contact-submit') %></button>
-        </div>
-      </form>
+          <div class="modal-contact-body">
+            <div class="modal-contact-row">
+              <input type="text" name="contact[name]" class="cn-input" placeholder="<%= t('placeholder-nombre') %>" required>
+              <input type="text" name="contact[last_name]" class="cn-input" placeholder="<%= t('placeholder-apellido') %>" required>
+            </div>
+            <div class="modal-contact-row">
+              <input type="email" name="contact[email]" class="cn-input" placeholder="<%= t('placeholder-email') %>" required>
+              <input type="tel" name="contact[phone]" class="cn-input" placeholder="<%= t('placeholder-phone') %>">
+            </div>
+            <textarea name="contact[message]" class="cn-input cn-textarea" placeholder="<%= t('placeholder-mensaje') %>" rows="5" required></textarea>
+            <p data-contact-modal-target="error" class="cn-modal-error"></p>
+          </div>
+
+          <div class="modal-contact-footer">
+            <button type="submit" class="cn-submit-btn"><%= t('contact-submit') %></button>
+          </div>
+        </form>
+      </div>
 
     </div>
   </div>

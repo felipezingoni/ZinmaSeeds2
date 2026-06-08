@@ -147,6 +147,10 @@
         <h2 class="cn-form-title"><%= t 'Dejanos-tu-mensaje' %></h2>
 
         <%= simple_form_for @contact, url: contacts_path, method: :post do |f| %>
+          <%# honeypot — bots fill this, humans don't see it %>
+          <div style="display:none" aria-hidden="true">
+            <%= text_field_tag 'contact[website]', '', autocomplete: 'off', tabindex: '-1' %>
+          </div>
           <div class="row g-3">
             <div class="col-12 col-lg-6">
               <%= f.input :name, label: false, input_html: { class: 'cn-input', placeholder: t('placeholder-nombre') }, required: true %>
@@ -168,6 +172,7 @@
           <p class="cn-char-hint">0 of 2000 max caracteres</p>
           <%= f.button :submit, t('contact-submit'), class: 'cn-submit-btn' %>
         <% end %>
+
       </div>
 
       <div class="cn-form-img">

@@ -29,6 +29,20 @@
     <%= render 'shared/whatsapp' %>
     <%= render 'shared/footer' %>
 
+    <div id="cnSuccessModal" class="cn-success-overlay" style="<%= flash[:contact_success] ? 'display:flex' : 'display:none' %>">
+      <div class="cn-success-modal">
+        <svg class="cn-success-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="12" cy="12" r="11" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M7 12.5l3.5 3.5 6.5-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <h3 class="cn-success-title"><%= t('contact-sent-title') %></h3>
+        <p class="cn-success-desc"><%= t('contact-sent-desc') %></p>
+        <button class="cn-success-btn" onclick="document.getElementById('cnSuccessModal').style.display='none'">
+          <%= t('contact-close') %>
+        </button>
+      </div>
+    </div>
+
 
     <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
     <script src="https://cdn.jsdelivr.net/npm/popper.js@1.14.7/dist/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>

@@ -80,6 +80,7 @@ es:
   contact-title: "Contacto"
   contact-sent-title: "¡Mensaje enviado!"
   contact-sent-desc: "Te vamos a responder a la brevedad."
+  contact-close: "Cerrar"
   Dejanos-tu-mensaje: "Dejanos tu mensaje"
   placeholder-nombre: "Nombre"
   placeholder-apellido: "Apellido"
