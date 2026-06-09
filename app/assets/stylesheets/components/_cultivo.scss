@@ -16,7 +16,7 @@ $cult-gray:  #6B6B6B;
   align-items: center;
 
   @media (max-width: 1024px) { height: 440px; }
-  @media (max-width: 768px)  { height: 360px; }
+  @media (max-width: 900px)  { height: 360px; }
 }
 
 .cult-hero-center-img {
@@ -31,7 +31,7 @@ $cult-gray:  #6B6B6B;
   z-index: 1;
 
   @media (max-width: 1024px) { height: 110%; bottom: -80px; }
-  @media (max-width: 768px)  { height: 70%; bottom: 0; }
+  @media (max-width: 900px)  { height: 70%; bottom: 0; }
 }
 
 .cult-hero-text {
@@ -44,7 +44,7 @@ $cult-gray:  #6B6B6B;
   gap: 131px;
 
   @media (max-width: 1024px) { gap: 48px; padding: 0 40px 28px; }
-  @media (max-width: 768px)  { gap: 16px; padding: 0 24px 24px; flex-direction: column; align-items: flex-start; }
+  @media (max-width: 900px)  { gap: 16px; padding: 0 24px 24px; flex-direction: column; align-items: flex-start; }
 }
 
 .cult-hero-title {
@@ -56,7 +56,7 @@ $cult-gray:  #6B6B6B;
   letter-spacing: 0.02em;
 
   @media (max-width: 1024px) { font-size: 72px; line-height: 1; }
-  @media (max-width: 768px)  { font-size: 52px; line-height: 1; }
+  @media (max-width: 900px)  { font-size: 52px; line-height: 1; }
 }
 
 .cult-hero-sub {
@@ -69,7 +69,7 @@ $cult-gray:  #6B6B6B;
   text-shadow: 0 0 10.528px rgba(0, 0, 0, 0.25);
 
   @media (max-width: 1024px) { font-size: 22px; }
-  @media (max-width: 768px)  { font-size: 18px; text-align: left; }
+  @media (max-width: 900px)  { font-size: 18px; text-align: left; }
 }
 
 // ── VARIEDADES ────────────────────────────────────────────────────
@@ -77,7 +77,7 @@ $cult-gray:  #6B6B6B;
   background: #EDEBE6;
   padding: 64px 0 80px;
 
-  @media (max-width: 768px) { padding: 40px 0 56px; }
+  @media (max-width: 900px) { padding: 40px 0 56px; }
 }
 
 // Tabs
@@ -89,7 +89,7 @@ $cult-gray:  #6B6B6B;
   scrollbar-width: none;
   &::-webkit-scrollbar { display: none; }
 
-  @media (max-width: 768px) { width: 90%; }
+  @media (max-width: 900px) { width: 90%; }
 }
 
 .cult-tabs {
@@ -136,11 +136,11 @@ $cult-gray:  #6B6B6B;
   max-width: 1025px;
   margin: 0 auto;
 
-  @media (max-width: 768px) { grid-template-columns: 1fr; }
+  @media (max-width: 900px) { grid-template-columns: 1fr; }
 }
 
 .cult-list {
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
     border-right: none;
     margin: auto 20px;
   }
@@ -155,7 +155,7 @@ $cult-gray:  #6B6B6B;
   border-left: 3px solid transparent;
   transition: background 0.15s ease, border-color 0.15s ease;
 
-  @media (max-width: 768px) { border-bottom: 1px solid #80808036; }
+  @media (max-width: 900px) { border-bottom: 1px solid #80808036; }
 }
 
 .cult-list-chevron {
@@ -164,7 +164,7 @@ $cult-gray:  #6B6B6B;
   flex-shrink: 0;
   transition: transform 0.25s ease;
 
-  @media (max-width: 768px) { display: block; }
+  @media (max-width: 900px) { display: block; }
 
   .cult-list-item.active & { transform: rotate(180deg); }
 }
@@ -192,7 +192,7 @@ $cult-gray:  #6B6B6B;
   display: flex;
   flex-direction: column;
 
-  @media (max-width: 768px) { display: none; }
+  @media (max-width: 900px) { display: none; }
 }
 
 .cult-detail-panel {
@@ -208,7 +208,7 @@ $cult-gray:  #6B6B6B;
 
   &.active { display: flex; }
 
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
     flex-direction: column;
     width: 100%;
     height: auto;
@@ -226,7 +226,7 @@ $cult-gray:  #6B6B6B;
   align-self: center;
   padding-left: 36px;
 
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
     width: 158px;
     height: 220px;
     padding-top: 20px;
@@ -242,7 +242,7 @@ $cult-gray:  #6B6B6B;
   flex: 1;
   justify-content: center;
 
-  @media (max-width: 768px) { padding: 28px 24px; }
+  @media (max-width: 900px) { padding: 28px 24px; }
 }
 
 .cult-detail-name {
@@ -291,7 +291,7 @@ $cult-gray:  #6B6B6B;
   background: #ffffff;
   padding: 80px 0;
 
-  @media (max-width: 768px) { padding: 48px 0; }
+  @media (max-width: 900px) { padding: 48px 0; }
 }
 
 .cult-programa-card {
@@ -302,14 +302,14 @@ $cult-gray:  #6B6B6B;
   overflow: hidden;
   box-shadow: 0 4px 32px rgba(0,0,0,0.08);
 
-  @media (max-width: 768px) { grid-template-columns: 1fr; }
+  @media (max-width: 900px) { grid-template-columns: 1fr; }
 }
 
 .cult-programa-img-wrap {
   overflow: hidden;
   min-height: 380px;
 
-  @media (max-width: 768px) { min-height: 240px; }
+  @media (max-width: 900px) { min-height: 240px; }
 }
 
 .cult-programa-img {
@@ -327,7 +327,7 @@ $cult-gray:  #6B6B6B;
   background: #ffffff;
 
   @media (max-width: 1024px) { padding: 40px 36px; }
-  @media (max-width: 768px)  { padding: 36px 24px; }
+  @media (max-width: 900px)  { padding: 36px 24px; }
 }
 
 .cult-programa-label {
@@ -347,7 +347,7 @@ $cult-gray:  #6B6B6B;
   margin-bottom: 32px;
 
   @media (max-width: 1024px) { font-size: 40px; }
-  @media (max-width: 768px)  { font-size: 34px; margin-bottom: 20px; }
+  @media (max-width: 900px)  { font-size: 34px; margin-bottom: 20px; }
 }
 
 .cult-programa-list {
@@ -403,7 +403,7 @@ $cult-gray:  #6B6B6B;
   margin-top: 60px;
   margin-bottom: 60px;
 
-  @media (max-width: 768px) { margin-top: 32px; margin-bottom: 32px; }
+  @media (max-width: 900px) { margin-top: 32px; margin-bottom: 32px; }
 }
 
 .cult-banner-grid {
@@ -416,7 +416,7 @@ $cult-gray:  #6B6B6B;
   overflow: hidden;
 
   @media (max-width: 1024px) { height: 380px; }
-  @media (max-width: 768px)  { grid-template-columns: 1fr; height: auto; }
+  @media (max-width: 900px)  { grid-template-columns: 1fr; height: auto; }
 }
 
 .cult-banner-side {
@@ -426,7 +426,7 @@ $cult-gray:  #6B6B6B;
   justify-content: flex-start;
   overflow: hidden;
 
-  @media (max-width: 768px) { min-height: 240px; }
+  @media (max-width: 900px) { min-height: 240px; }
 }
 
 .cult-banner-side--right {
@@ -453,7 +453,7 @@ $cult-gray:  #6B6B6B;
   gap: 12px;
   pointer-events: none;
 
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
     flex-direction: column;
     justify-content: space-around;
   }
@@ -468,7 +468,7 @@ $cult-gray:  #6B6B6B;
   letter-spacing: 0.02em;
 
   @media (max-width: 1024px) { font-size: 58px; }
-  @media (max-width: 768px)  { font-size: 44px; }
+  @media (max-width: 900px)  { font-size: 44px; }
 }
 
 .cult-banner-line {
@@ -477,6 +477,6 @@ $cult-gray:  #6B6B6B;
   pointer-events: none;
   flex-shrink: 0;
 
-  @media (max-width: 768px) { width: 62%; }
+  @media (max-width: 900px) { width: 62%; }
   @media (max-width: 480px) { width: 62%; rotate: 90deg; }
 }

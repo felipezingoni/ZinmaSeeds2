@@ -17,7 +17,7 @@ $maiz-gray:  #6B6B6B;
   overflow: hidden;
 
   @media (max-width: 1024px) { height: 480px; }
-  @media (max-width: 768px)  { height: 380px; background-position: left; }
+  @media (max-width: 900px)  { height: 380px; background-position: left; }
 }
 
 .maiz-back {
@@ -28,7 +28,7 @@ $maiz-gray:  #6B6B6B;
   left: 0;
   z-index: 93;
 
-  @media (max-width: 768px) { object-position: left; }
+  @media (max-width: 900px) { object-position: left; }
 }
 
 .maiz-hero-bag {
@@ -42,7 +42,7 @@ $maiz-gray:  #6B6B6B;
   z-index: 100;
 
   @media (max-width: 1024px) { height: 60%; right: 4%; }
-  @media (max-width: 768px)  { height: 52%; right: 2%; bottom: 0; }
+  @media (max-width: 900px)  { height: 52%; right: 2%; bottom: 0; }
   @media (max-width: 480px)  { display: none; }
 }
 
@@ -56,7 +56,7 @@ $maiz-gray:  #6B6B6B;
   gap: 128px;
 
   @media (max-width: 1024px) { gap: 48px; left: 6%; }
-  @media (max-width: 768px)  { left: 0; padding: 0 24px 24px; gap: 124px; }
+  @media (max-width: 900px)  { left: 0; padding: 0 24px 24px; gap: 124px; }
 }
 
 .maiz-hero-left {
@@ -68,7 +68,7 @@ $maiz-gray:  #6B6B6B;
   letter-spacing: 0.02em;
 
   @media (max-width: 1024px) { font-size: 110px; }
-  @media (max-width: 768px)  { font-size: 72px; }
+  @media (max-width: 900px)  { font-size: 72px; }
   @media (max-width: 480px)  { font-size: 56px; }
 }
 
@@ -81,7 +81,7 @@ $maiz-gray:  #6B6B6B;
   padding-bottom: 16px;
 
   @media (max-width: 1024px) { font-size: 36px; }
-  @media (max-width: 768px)  { font-size: 26px; padding-bottom: 8px; }
+  @media (max-width: 900px)  { font-size: 26px; padding-bottom: 8px; }
   @media (max-width: 480px)  { font-size: 22px; }
 }
 
@@ -89,7 +89,7 @@ $maiz-gray:  #6B6B6B;
 .maiz-varieties-section {
   padding: 64px 0;
 
-  @media (max-width: 768px) { padding: 40px 0; }
+  @media (max-width: 900px) { padding: 40px 0; }
 }
 
 .maiz-cards-grid {
@@ -97,7 +97,7 @@ $maiz-gray:  #6B6B6B;
   grid-template-columns: 1fr 1fr 1fr;
   gap: 24px;
 
-  @media (max-width: 768px) { grid-template-columns: 1fr; }
+  @media (max-width: 900px) { grid-template-columns: 1fr; }
 }
 
 .maiz-varieties-btn {
@@ -179,7 +179,7 @@ $maiz-gray:  #6B6B6B;
   background: #ffffff;
   padding: 80px 0;
 
-  @media (max-width: 768px) { padding: 48px 0; }
+  @media (max-width: 900px) { padding: 48px 0; }
 }
 
 .maiz-caract-card {
@@ -190,14 +190,14 @@ $maiz-gray:  #6B6B6B;
   overflow: hidden;
   box-shadow: 0 4px 32px rgba(0,0,0,0.08);
 
-  @media (max-width: 768px) { grid-template-columns: 1fr; }
+  @media (max-width: 900px) { grid-template-columns: 1fr; }
 }
 
 .maiz-caract-img-wrap {
   overflow: hidden;
   min-height: 420px;
 
-  @media (max-width: 768px) { min-height: 260px; }
+  @media (max-width: 900px) { min-height: 260px; }
 }
 
 .maiz-caract-img {
@@ -214,7 +214,7 @@ $maiz-gray:  #6B6B6B;
   background: #ffffff;
 
   @media (max-width: 1024px) { padding: 40px 36px; }
-  @media (max-width: 768px)  { padding: 36px 24px; }
+  @media (max-width: 900px)  { padding: 36px 24px; }
 }
 
 .maiz-caract-label {
@@ -233,7 +233,7 @@ $maiz-gray:  #6B6B6B;
   line-height: 1.05;
   margin: 0 0 28px;
 
-  @media (max-width: 768px) { font-size: 32px; }
+  @media (max-width: 900px) { font-size: 32px; }
 }
 
 .maiz-caract-list {
@@ -299,7 +299,7 @@ $maiz-gray:  #6B6B6B;
   margin-top: 60px;
   margin-bottom: 60px;
 
-  @media (max-width: 768px) { margin-top: 32px; margin-bottom: 32px; }
+  @media (max-width: 900px) { margin-top: 32px; margin-bottom: 32px; }
 }
 
 .maiz-banner-grid {
@@ -311,7 +311,7 @@ $maiz-gray:  #6B6B6B;
   border-radius: 24px;
   overflow: hidden;
 
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
     grid-template-columns: 1fr;
     height: 300px;
   }
@@ -342,7 +342,7 @@ $maiz-gray:  #6B6B6B;
   gap: 12px;
   pointer-events: none;
 
-  @media (max-width: 768px) { flex-direction: column; }
+  @media (max-width: 900px) { flex-direction: column; }
 }
 
 .maiz-banner-word {
@@ -353,7 +353,7 @@ $maiz-gray:  #6B6B6B;
   line-height: 1;
   letter-spacing: 0.02em;
 
-  @media (max-width: 768px) { font-size: 56px; }
+  @media (max-width: 900px) { font-size: 56px; }
 }
 
 .maiz-banner-line {
@@ -362,6 +362,6 @@ $maiz-gray:  #6B6B6B;
   pointer-events: none;
   flex-shrink: 0;
 
-  @media (max-width: 768px) { width: 85%; }
+  @media (max-width: 900px) { width: 85%; }
   @media (max-width: 480px) { width: 85%; }
 }

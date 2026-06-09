@@ -16,7 +16,7 @@ $sorg-bg:   #F7F7F5;
   flex-direction: column;
   justify-content: center;
 
-  @media (max-width: 768px) { height: 380px; }
+  @media (max-width: 900px) { height: 380px; }
 }
 
 @keyframes sorg-img-kenburns {
@@ -47,7 +47,7 @@ $sorg-bg:   #F7F7F5;
   align-items: flex-end;
   padding: 0 60px 28px;
 
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
     padding: 0 24px 20px;
     justify-content: space-between;
   }
@@ -62,7 +62,7 @@ $sorg-bg:   #F7F7F5;
   letter-spacing: 0.02em;
   margin-left: 54px;
 
-  @media (max-width: 768px) { font-size: 64px;
+  @media (max-width: 900px) { font-size: 64px;
   margin-left: 0px;}
   @media (max-width: 480px) { font-size: 48px; }
 }
@@ -73,7 +73,7 @@ $sorg-bg:   #F7F7F5;
   align-items: flex-end;
   gap: 0;
   margin-right: 18%;
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
       margin-right: 0%;
     }
 
@@ -85,7 +85,7 @@ $sorg-bg:   #F7F7F5;
     line-height: 1.1;
     letter-spacing: 0.02em;
 
-    @media (max-width: 768px) { font-size: 32px; }
+    @media (max-width: 900px) { font-size: 32px; }
     @media (max-width: 480px) { font-size: 24px; }
   }
 }
@@ -101,7 +101,7 @@ $sorg-bg:   #F7F7F5;
   gap: 80px;
   align-items: flex-start;
 
-  @media (max-width: 768px) { flex-direction: column; gap: 24px; }
+  @media (max-width: 900px) { flex-direction: column; gap: 24px; }
 }
 
 .sorg-desc-label {
@@ -139,7 +139,7 @@ $sorg-bg:   #F7F7F5;
   line-height: 1;
   margin-bottom: 20px;
 
-  @media (max-width: 768px) { font-size: 40px; }
+  @media (max-width: 900px) { font-size: 40px; }
 }
 
 .sorg-desc-text {
@@ -165,7 +165,7 @@ $sorg-bg:   #F7F7F5;
   display: flex;
   justify-content: center;
 
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
     width: 85%;
   }
 }
@@ -173,7 +173,7 @@ $sorg-bg:   #F7F7F5;
 .sorg-tabs {
   display: flex;
   width: 67%;
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
     width: 100%;
     justify-content: center;
     gap: 0;
@@ -206,7 +206,7 @@ $sorg-bg:   #F7F7F5;
     border-bottom-color: $sorg-orange;
   }
 
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
     margin-right: 0;
     text-align: center;
   }
@@ -226,7 +226,7 @@ $sorg-bg:   #F7F7F5;
   max-width: 1025px;
   margin: 0 auto;
 
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
     grid-template-columns: 1fr;
   }
 }
@@ -235,7 +235,7 @@ $sorg-bg:   #F7F7F5;
 .sorg-list {
 
 
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
     border-right: none;
     border-bottom: 1px solid #E5E5E3;
     margin: auto 20px;
@@ -251,7 +251,7 @@ $sorg-bg:   #F7F7F5;
   border-left: 3px solid transparent;
   transition: background 0.15s ease, border-color 0.15s ease;
 
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
     border-bottom: 1px solid #80808036;
   }
 }
@@ -262,7 +262,7 @@ $sorg-bg:   #F7F7F5;
   flex-shrink: 0;
   transition: transform 0.25s ease;
 
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
     display: block;
   }
 
@@ -298,7 +298,7 @@ $sorg-bg:   #F7F7F5;
   display: flex;
   flex-direction: column;
 
-  @media (max-width: 768px) { display: none; }
+  @media (max-width: 900px) { display: none; }
 }
 
 .sorg-detail-panel {
@@ -316,7 +316,7 @@ $sorg-bg:   #F7F7F5;
     display: flex;
   }
 
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
     flex-direction: column;
     width: 100%;
     height: auto;
@@ -334,7 +334,7 @@ $sorg-bg:   #F7F7F5;
   align-self: center;
   padding-left: 36px;
 
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
     width: 158px;
     height: 250px;
     padding-top: 20px;
@@ -350,7 +350,7 @@ $sorg-bg:   #F7F7F5;
   flex: 1;
   justify-content: center;
 
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
     padding: 28px 24px;
   }
 }
@@ -412,7 +412,7 @@ $sorg-bg:   #F7F7F5;
   overflow: hidden;
   box-shadow: 0 4px 32px rgba(0,0,0,0.08);
 
-  @media (max-width: 768px) { grid-template-columns: 1fr; }
+  @media (max-width: 900px) { grid-template-columns: 1fr; }
 }
 
 .sorg-programa-img-wrap {
@@ -434,7 +434,7 @@ $sorg-bg:   #F7F7F5;
   justify-content: space-between;
   background: #ffffff;
 
-  @media (max-width: 768px) { padding: 36px 28px; }
+  @media (max-width: 900px) { padding: 36px 28px; }
 }
 
 .sorg-programa-label {
@@ -456,7 +456,7 @@ $sorg-bg:   #F7F7F5;
   margin-bottom: 32px;
   margin-top: 10px;
 
-  @media (max-width: 768px) { font-size: 36px; }
+  @media (max-width: 900px) { font-size: 36px; }
 }
 
 .text-alf {
@@ -529,7 +529,7 @@ $sorg-bg:   #F7F7F5;
   margin: 0;
 
   @media (max-width: 1024px) { font-size: 42px; }
-  @media (max-width: 768px)  { font-size: 32px; padding: 40px 20px 28px; }
+  @media (max-width: 900px)  { font-size: 32px; padding: 40px 20px 28px; }
 }
 
 .sorg-banner-grid {
@@ -539,7 +539,7 @@ $sorg-bg:   #F7F7F5;
   gap: 0;
   height: 500px;
 
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
     grid-template-columns: 1fr;
     height: auto;
   }
@@ -552,14 +552,14 @@ $sorg-bg:   #F7F7F5;
   justify-content: center;
   overflow: hidden;
 
-  @media (max-width: 768px) { min-height: 220px; }
+  @media (max-width: 900px) { min-height: 220px; }
 }
 
 .sorg-banner-side--left {
   border-radius: 24px 0 0 24px;
   overflow: hidden;
 
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
     border-radius: 24px 24px 0 0;
   }
 }
@@ -568,7 +568,7 @@ $sorg-bg:   #F7F7F5;
   border-radius: 0 24px 24px 0;
   overflow: hidden;
 
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
     border-radius: 0 0 24px 24px;
   }
 }
@@ -607,7 +607,7 @@ $sorg-bg:   #F7F7F5;
   line-height: 1;
   letter-spacing: 0.02em;
 
-  @media (max-width: 768px) { font-size: 56px; }
+  @media (max-width: 900px) { font-size: 56px; }
 }
 
 .sorg-banner-center {
@@ -618,7 +618,7 @@ $sorg-bg:   #F7F7F5;
   display: flex;
   flex-direction: column;
 
-  @media (max-width: 768px) { width: 100%; height: 320px; }
+  @media (max-width: 900px) { width: 100%; height: 320px; }
 }
 
 .sorg-banner-img {
