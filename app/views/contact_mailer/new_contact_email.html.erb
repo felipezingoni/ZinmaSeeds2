@@ -1,6 +1,157 @@
-<p>Has recibido un nuevo mensaje de contacto:</p>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body style="margin:0;padding:0;background-color:#EDEBE6;font-family:Arial,Helvetica,sans-serif;">
 
-<p><strong>Nombre:</strong> <%= @contact.name %></p>
-<p><strong>Email:</strong> <%= @contact.email %></p>
-<p><strong>Mensaje:</strong></p>
-<p><%= @contact.message %></p>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#EDEBE6;">
+    <tr>
+      <td align="center" style="padding:32px 16px;">
+
+        <!-- CARD -->
+        <table width="600" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;width:100%;border-radius:16px;overflow:hidden;box-shadow:0 4px 24px rgba(0,0,0,0.10);">
+
+          <!-- GRADIENT BAR -->
+          <tr>
+            <td height="6" style="background:linear-gradient(to right,#CE1A20,#EE7515,#667500,#0092CB);font-size:0;line-height:0;">&nbsp;</td>
+          </tr>
+
+          <!-- HEADER -->
+          <tr>
+            <td style="background-color:#1E1E1C;padding:36px 48px 32px;">
+              <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td>
+                    <div style="font-family:Arial,Helvetica,sans-serif;font-size:28px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#ffffff;line-height:1;">ZINMA SEEDS</div>
+                    <div style="font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:400;letter-spacing:0.18em;text-transform:uppercase;color:#667500;margin-top:6px;">Semillas Forrajeras</div>
+                  </td>
+                  <td align="right" valign="middle">
+                    <div style="display:inline-block;background-color:#667500;border-radius:100px;padding:7px 18px;">
+                      <span style="font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#ffffff;">Nuevo mensaje</span>
+                    </div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- SUBHEADER -->
+          <tr>
+            <td style="background-color:#252523;padding:20px 48px;">
+              <p style="margin:0;font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#999999;letter-spacing:0.04em;">Has recibido un nuevo mensaje desde el formulario de contacto en <span style="color:#ffffff;">zinmaseeds.com</span></p>
+            </td>
+          </tr>
+
+          <!-- BODY -->
+          <tr>
+            <td style="background-color:#ffffff;padding:40px 48px 32px;">
+
+              <!-- CONTACT FIELDS -->
+              <table width="100%" cellpadding="0" cellspacing="0" border="0">
+
+                <!-- Name row -->
+                <tr>
+                  <td colspan="2" style="padding-bottom:20px;border-bottom:1px solid #F0EDE8;">
+                    <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                      <tr>
+                        <td width="50%" style="padding-right:16px;">
+                          <p style="margin:0 0 4px;font-family:Arial,Helvetica,sans-serif;font-size:10px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#999999;">Nombre</p>
+                          <p style="margin:0;font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:600;color:#1E1E1C;"><%= @contact.name %></p>
+                        </td>
+                        <td width="50%">
+                          <p style="margin:0 0 4px;font-family:Arial,Helvetica,sans-serif;font-size:10px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#999999;">Apellido</p>
+                          <p style="margin:0;font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:600;color:#1E1E1C;"><%= @contact.last_name %></p>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+                <!-- Spacer -->
+                <tr><td colspan="2" height="20" style="font-size:0;line-height:0;">&nbsp;</td></tr>
+
+                <!-- Email / Phone row -->
+                <tr>
+                  <td colspan="2" style="padding-bottom:20px;border-bottom:1px solid #F0EDE8;">
+                    <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                      <tr>
+                        <td width="50%" style="padding-right:16px;">
+                          <p style="margin:0 0 4px;font-family:Arial,Helvetica,sans-serif;font-size:10px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#999999;">Email</p>
+                          <p style="margin:0;"><a href="mailto:<%= @contact.email %>" style="font-family:Arial,Helvetica,sans-serif;font-size:15px;font-weight:400;color:#0092CB;text-decoration:none;"><%= @contact.email %></a></p>
+                        </td>
+                        <td width="50%">
+                          <p style="margin:0 0 4px;font-family:Arial,Helvetica,sans-serif;font-size:10px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#999999;">Teléfono</p>
+                          <% if @contact.phone.present? %>
+                            <p style="margin:0;font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#1E1E1C;"><%= @contact.phone %></p>
+                          <% else %>
+                            <p style="margin:0;font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#BBBBBB;font-style:italic;">No proporcionado</p>
+                          <% end %>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+                <!-- Spacer -->
+                <tr><td colspan="2" height="24" style="font-size:0;line-height:0;">&nbsp;</td></tr>
+
+                <!-- Message -->
+                <tr>
+                  <td colspan="2">
+                    <p style="margin:0 0 10px;font-family:Arial,Helvetica,sans-serif;font-size:10px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#999999;">Mensaje</p>
+                    <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                      <tr>
+                        <td style="background-color:#F7F6F3;border-left:3px solid #667500;border-radius:0 8px 8px 0;padding:20px 24px;">
+                          <p style="margin:0;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.7;color:#3A3A38;white-space:pre-wrap;"><%= @contact.message %></p>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+              </table>
+
+              <!-- CTA -->
+              <table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:32px;">
+                <tr>
+                  <td>
+                    <a href="mailto:<%= @contact.email %>?subject=Re: Tu consulta a Zinma Seeds" style="display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#ffffff;background-color:#1E1E1C;text-decoration:none;border-radius:100px;padding:12px 28px;">Responder a <%= @contact.name %></a>
+                  </td>
+                </tr>
+              </table>
+
+            </td>
+          </tr>
+
+          <!-- FOOTER -->
+          <tr>
+            <td style="background-color:#EDEBE6;padding:24px 48px;">
+              <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td>
+                    <p style="margin:0;font-family:Arial,Helvetica,sans-serif;font-size:11px;color:#999999;line-height:1.6;">Este mensaje fue enviado desde el formulario de contacto de <a href="https://www.zinmaseeds.com" style="color:#667500;text-decoration:none;">zinmaseeds.com</a>.<br>Zinma Seeds — Productor de Semillas Forrajeras.</p>
+                  </td>
+                  <td align="right" valign="middle">
+                    <p style="margin:0;font-family:Arial,Helvetica,sans-serif;font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#BBBBBB;">ZINMA SEEDS</p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- BOTTOM GRADIENT BAR -->
+          <tr>
+            <td height="4" style="background:linear-gradient(to right,#CE1A20,#EE7515,#667500,#0092CB);font-size:0;line-height:0;">&nbsp;</td>
+          </tr>
+
+        </table>
+        <!-- /CARD -->
+
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>

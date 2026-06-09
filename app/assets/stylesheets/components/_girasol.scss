@@ -17,7 +17,7 @@ $gir-gray:  #6B6B6B;
   padding-bottom: 48px;
 
   @media (max-width: 1024px) { height: 420px; }
-  @media (max-width: 768px)  { height: 340px; padding-bottom: 28px; }
+  @media (max-width: 900px)  { height: 340px; padding-bottom: 28px; }
 }
 
 .girasol2 {
@@ -27,7 +27,7 @@ $gir-gray:  #6B6B6B;
   bottom: 0;
   z-index: 103;
 
-  @media (max-width: 768px) { object-fit: cover; }
+  @media (max-width: 900px) { object-fit: cover; }
 }
 
 .gir-hero-title {
@@ -42,7 +42,7 @@ $gir-gray:  #6B6B6B;
   bottom: 35%;
 
   @media (max-width: 1024px) { font-size: 130px; }
-  @media (max-width: 768px)  { font-size: 72px; bottom: 40%; }
+  @media (max-width: 900px)  { font-size: 72px; bottom: 40%; }
   @media (max-width: 480px)  { font-size: 80px; }
 }
 
@@ -50,7 +50,7 @@ $gir-gray:  #6B6B6B;
 .gir-varieties-section {
   padding: 64px 0;
 
-  @media (max-width: 768px) { padding: 40px 0; }
+  @media (max-width: 900px) { padding: 40px 0; }
 }
 
 .gir-card {
@@ -68,7 +68,7 @@ $gir-gray:  #6B6B6B;
   padding: 32px 36px;
   gap: 24px;
 
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
     flex-direction: column;
     max-width: 100%;
     padding: 24px;
@@ -137,7 +137,7 @@ $gir-gray:  #6B6B6B;
   background: #ffffff;
   padding: 80px 0;
 
-  @media (max-width: 768px) { padding: 48px 0; }
+  @media (max-width: 900px) { padding: 48px 0; }
 }
 
 .gir-caract-card {
@@ -148,14 +148,14 @@ $gir-gray:  #6B6B6B;
   overflow: hidden;
   box-shadow: 0 4px 32px rgba(0,0,0,0.08);
 
-  @media (max-width: 768px) { grid-template-columns: 1fr; }
+  @media (max-width: 900px) { grid-template-columns: 1fr; }
 }
 
 .gir-caract-img-wrap {
   overflow: hidden;
   min-height: 380px;
 
-  @media (max-width: 768px) { min-height: 260px; }
+  @media (max-width: 900px) { min-height: 260px; }
 }
 
 .gir-caract-img {
@@ -173,7 +173,7 @@ $gir-gray:  #6B6B6B;
   background: #ffffff;
 
   @media (max-width: 1024px) { padding: 40px 36px; }
-  @media (max-width: 768px)  { padding: 36px 24px; }
+  @media (max-width: 900px)  { padding: 36px 24px; }
 }
 
 .gir-caract-label {
@@ -193,7 +193,7 @@ $gir-gray:  #6B6B6B;
   margin: 0 0 32px;
 
   @media (max-width: 1024px) { font-size: 40px; }
-  @media (max-width: 768px)  { font-size: 36px; }
+  @media (max-width: 900px)  { font-size: 36px; }
 }
 
 .gir-caract-list {
@@ -259,7 +259,7 @@ $gir-gray:  #6B6B6B;
   margin-top: 60px;
   margin-bottom: 60px;
 
-  @media (max-width: 768px) { margin-top: 32px; margin-bottom: 32px; }
+  @media (max-width: 900px) { margin-top: 32px; margin-bottom: 32px; }
 }
 
 .gir-banner-grid {
@@ -270,7 +270,7 @@ $gir-gray:  #6B6B6B;
   height: 500px;
 
   @media (max-width: 1024px) { grid-template-columns: 1fr 280px 1fr; height: 380px; }
-  @media (max-width: 768px)  { grid-template-columns: 1fr; height: auto; }
+  @media (max-width: 900px)  { grid-template-columns: 1fr; height: auto; }
 }
 
 .gir-banner-side {
@@ -280,19 +280,19 @@ $gir-gray:  #6B6B6B;
   justify-content: center;
   overflow: hidden;
 
-  @media (max-width: 768px) { min-height: 220px; }
+  @media (max-width: 900px) { min-height: 220px; }
 }
 
 .gir-banner-side--left {
   border-radius: 24px 0 0 24px;
 
-  @media (max-width: 768px) { border-radius: 24px 24px 0 0; }
+  @media (max-width: 900px) { border-radius: 24px 24px 0 0; }
 }
 
 .gir-banner-side--right {
   border-radius: 0 24px 24px 0;
 
-  @media (max-width: 768px) { border-radius: 0 0 24px 24px; }
+  @media (max-width: 900px) { border-radius: 0 0 24px 24px; }
 }
 
 .gir-banner-layer-img {
@@ -315,7 +315,7 @@ $gir-gray:  #6B6B6B;
   letter-spacing: 0.02em;
 
   @media (max-width: 1024px) { font-size: 72px; }
-  @media (max-width: 768px)  { font-size: 56px; }
+  @media (max-width: 900px)  { font-size: 56px; }
 }
 
 .gir-banner-center {
@@ -325,7 +325,7 @@ $gir-gray:  #6B6B6B;
   align-items: center;
   justify-content: center;
 
-  @media (max-width: 768px) { height: 280px; }
+  @media (max-width: 900px) { height: 280px; }
 }
 
 .gir-banner-img {
@@ -345,5 +345,5 @@ $gir-gray:  #6B6B6B;
   z-index: 10;
   pointer-events: none;
 
-  @media (max-width: 768px) { display: none; }
+  @media (max-width: 900px) { display: none; }
 }

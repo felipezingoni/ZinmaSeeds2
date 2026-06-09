@@ -4,13 +4,13 @@
   overflow: hidden;
   line-height: 0;
 
-  @media (max-width: 768px) { height: 90vh; }
+  @media (max-width: 900px) { height: 90vh; }
 }
 
 .hero-swiper {
   height: 90vh;
 
-  @media (max-width: 768px) { height: 100%; }
+  @media (max-width: 900px) { height: 100%; }
 }
 
 .hero-slide-bg {
@@ -90,7 +90,7 @@
   .hero-bag-9 { left: 68%;  height: 27vw; max-height: 260px; bottom: 38%; z-index: 1; }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 900px) {
   .hero-bags-overlay { display: block; }
 
   .hero-bag-5 { left: -7%;  height: 38vw; max-height: 180px; bottom: 38%; z-index: 2; }
@@ -233,7 +233,7 @@
   }
 
   // ── ancho pequeño (móvil portrait) ──────────────────────────────────────
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -413,7 +413,7 @@
   }
 
   // ── ancho pequeño (móvil portrait) ──────────────────────────────────────
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
     .hero-s3-eyebrow  { font-size: 12px; white-space: normal; width: 85%; }
     .hero-s3-headline { font-size: 14vw; }
     .hero-s3-body     { width: 85%; top: 45%; }
@@ -440,7 +440,7 @@
   justify-content: center;
   gap: 26px;
   flex-wrap: wrap;
-  @media (max-width: 768px) { gap: 12px; }
+  @media (max-width: 900px) { gap: 12px; }
 }
 
 .hero-product-name {
@@ -454,7 +454,7 @@
     transition: opacity 0.2s ease;
     &:hover { opacity: 0.6; }
   }
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
     a { font-size: 18px; }
   }
 }
@@ -463,7 +463,7 @@
   font-family: "Bebas Neue", sans-serif;
   font-size: 28px;
   color: #d0cdc8;
-  @media (max-width: 768px) { font-size: 18px; }
+  @media (max-width: 900px) { font-size: 18px; }
 }
 
 .hero-pagination {
@@ -533,7 +533,7 @@
   flex: 1;
   display: flex;
   gap: 24px;
-  @media (max-width: 768px) { flex-direction: column; width: 100%; }
+  @media (max-width: 900px) { flex-direction: column; width: 100%; }
   @media (max-width: 576px) { gap: 12px; }
 }
 
@@ -717,7 +717,7 @@
   text-align: center;
   margin-bottom: 24px;
 
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
     text-align: left;
     padding-left: 10px;
   }
@@ -730,7 +730,7 @@
   gap: 12px;
   flex-wrap: wrap;
 
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
     align-items: flex-start;
     justify-content: space-around;
     flex-direction: column;
@@ -775,7 +775,7 @@
   padding: 40px;
 
   @media (min-width: 1800px) { padding: 40px 120px; }
-  @media (max-width: 768px) { padding: 60px 16px; }
+  @media (max-width: 900px) { padding: 60px 16px; }
 }
 
 .boss-img-wrapper {
@@ -792,7 +792,7 @@
   justify-content: flex-end;
   padding: 0 80px;
   @media (min-width: 1800px) { height: 680px; padding: 0 120px; }
-  @media (max-width: 768px) { height: 592px; }
+  @media (max-width: 900px) { height: 592px; }
   position: relative;
 
   &::after {
@@ -802,7 +802,7 @@
     background: rgba(0,0,0,0.35);
   }
 
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
     min-height: 360px;
     padding: 40px 24px;
     justify-content: center;
@@ -815,7 +815,7 @@
   display: flex;
   flex-direction: column;
   align-items: flex-end;
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
     align-items: flex-start;
     text-align: left;
     align-self: flex-start;
@@ -832,7 +832,7 @@
   color: #ffffff;
   line-height: 30px;
   margin-bottom: 8px;
-  @media (max-width: 768px) { font-size: 20px; }
+  @media (max-width: 900px) { font-size: 20px; }
 }
 
 .boss-nombres {
@@ -843,7 +843,7 @@
   line-height: 0.85;
   margin-bottom: 16px;
   text-transform: uppercase;
-  @media (max-width: 768px) { font-size: 50px; }
+  @media (max-width: 900px) { font-size: 50px; }
 }
 
 .boss-border {
@@ -888,14 +888,14 @@
   object-fit: cover;
   z-index: 10;
   display: block;
-  @media (max-width: 768px) { height: 300px; }
+  @media (max-width: 900px) { height: 300px; }
 }
 
 // ─── DÓNDE ESTAMOS ──────────────────────────────────────────────────────────
 .donde-section {
   background-color: #ffffff;
   // padding: 80px 0;
-  @media (max-width: 768px) { padding: 35px 0px; }
+  @media (max-width: 900px) { padding: 35px 0px; }
 }
 
 .donde-inner {
@@ -999,7 +999,7 @@
   justify-content: space-between;
   gap: 40px;
   margin-bottom: 48px;
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
     flex-direction: column;
     align-items: flex-start;
     gap: 32px;

@@ -11,7 +11,7 @@
   flex-direction: column;
   justify-content: flex-end;
 
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
     height: 480px;
     background-image: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
       url("https://storage.googleapis.com/zinmaimages/contact.jpg");
@@ -24,7 +24,7 @@
   align-items: flex-end;
   padding: 0 60px 24px;
 
-  @media (max-width: 768px) { padding: 0 24px 16px; }
+  @media (max-width: 900px) { padding: 0 24px 16px; }
 }
 
 .cn-hero-left,
@@ -36,7 +36,7 @@
   line-height: 1;
   letter-spacing: 0.02em;
 
-  @media (max-width: 768px) { font-size: 64px; }
+  @media (max-width: 900px) { font-size: 64px; }
   @media (max-width: 480px) { font-size: 48px; }
 }
 
@@ -51,7 +51,7 @@
   padding: 56px 0;
   background-color: #EDEBE6;
 
-  @media (max-width: 768px) { padding: 40px 0; }
+  @media (max-width: 900px) { padding: 40px 0; }
 }
 
 .cn-offices {
@@ -59,7 +59,7 @@
   align-items: flex-start;
   gap: 0;
 
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
     flex-direction: column;
     gap: 40px;
   }
@@ -70,7 +70,7 @@
   padding: 0 40px;
 
   @media (max-width: 992px) { padding: 0 24px; }
-  @media (max-width: 768px) { padding: 0; }
+  @media (max-width: 900px) { padding: 0; }
 }
 
 
@@ -95,7 +95,7 @@
   line-height: 84px;
   display: inline-block;
 
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
         font-size: 48px;
       }
 }
@@ -122,7 +122,7 @@
       &:hover { text-decoration: underline; }
     }
   }
-    @media (max-width: 768px) {
+    @media (max-width: 900px) {
           padding: 0px 16px;
     }
 }
@@ -138,7 +138,7 @@
   padding: 56px 0;
   background-color: #EDEBE6;
 
-  @media (max-width: 768px) { padding: 40px 0; }
+  @media (max-width: 900px) { padding: 40px 0; }
 }
 
 .cn-form-card {
@@ -149,7 +149,7 @@
   overflow: hidden;
   box-shadow: 0 2px 24px rgba(0,0,0,0.07);
 
-  @media (max-width: 768px) {
+  @media (max-width: 900px) {
     flex-direction: column;
   }
 }
@@ -162,7 +162,7 @@
   flex-direction: column;
 
   @media (max-width: 992px) { padding: 36px 28px; }
-  @media (max-width: 768px) { flex: none; width: 100%; padding: 28px 20px; }
+  @media (max-width: 900px) { flex: none; width: 100%; padding: 28px 20px; }
 }
 
 .cn-form-title {
@@ -325,7 +325,7 @@
   overflow: hidden;
   padding: 24px;
 
-  @media (max-width: 768px) { flex: none; width: 100%; height: 260px; }
+  @media (max-width: 900px) { flex: none; width: 100%; height: 260px; }
 
   img {
     width: 100%;

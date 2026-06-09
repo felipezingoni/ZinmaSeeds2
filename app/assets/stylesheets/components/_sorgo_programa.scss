@@ -17,7 +17,7 @@ $sorgprog-gray: #6B6B6B;
   overflow: hidden;
 
   @media (max-width: 1024px) { height: 480px; }
-  @media (max-width: 768px)  { height: 380px; padding: 0 24px; justify-content: center; background-position: center; }
+  @media (max-width: 900px)  { height: 380px; padding: 0 24px; justify-content: center; background-position: center; }
 }
 
 .sorgprog-hero-bag {
@@ -30,7 +30,7 @@ $sorgprog-gray: #6B6B6B;
   z-index: 1;
 
   @media (max-width: 1024px) { left: 4%; height: 60%; }
-  @media (max-width: 768px)  { display: none; }
+  @media (max-width: 900px)  { display: none; }
 }
 
 .sorgprog-hero-content {
@@ -43,7 +43,7 @@ $sorgprog-gray: #6B6B6B;
   padding-left: 190px;
 
   @media (max-width: 1024px) { width: 60%; }
-  @media (max-width: 768px)  { width: 100%; padding-left: 0; }
+  @media (max-width: 900px)  { width: 100%; padding-left: 0; }
 }
 
 .sorgprog-hero-title {
@@ -56,7 +56,7 @@ $sorgprog-gray: #6B6B6B;
   text-align: center;
 
   @media (max-width: 1024px) { font-size: 68px; }
-  @media (max-width: 768px)  { font-size: 52px; }
+  @media (max-width: 900px)  { font-size: 52px; }
 }
 
 .sorgprog-hero-line {
@@ -69,7 +69,7 @@ $sorgprog-gray: #6B6B6B;
   background: #ffffff;
   padding: 80px 0 72px;
 
-  @media (max-width: 768px) { padding: 48px 0 40px; }
+  @media (max-width: 900px) { padding: 48px 0 40px; }
 }
 
 .sorgprog-steps {
@@ -77,7 +77,7 @@ $sorgprog-gray: #6B6B6B;
   grid-template-columns: repeat(3, 1fr);
   gap: 0;
 
-  @media (max-width: 768px) { grid-template-columns: 1fr; gap: 40px; }
+  @media (max-width: 900px) { grid-template-columns: 1fr; gap: 40px; }
 }
 
 .sorgprog-step {
@@ -89,11 +89,11 @@ $sorgprog-gray: #6B6B6B;
   position: relative;
 
   @media (max-width: 1024px) { padding: 0 20px; }
-  @media (max-width: 768px)  { padding: 0 16px; }
+  @media (max-width: 900px)  { padding: 0 16px; }
 
   &:not(:last-child) {
     border-right: 1px solid #e8e8e8;
-    @media (max-width: 768px) { border-right: none; border-bottom: 1px solid #e8e8e8; padding-bottom: 40px; }
+    @media (max-width: 900px) { border-right: none; border-bottom: 1px solid #e8e8e8; padding-bottom: 40px; }
   }
 }
 
@@ -162,7 +162,7 @@ $sorgprog-gray: #6B6B6B;
 .sorgprog-breeder-section {
   padding: 64px 0;
 
-  @media (max-width: 768px) { padding: 40px 0; }
+  @media (max-width: 900px) { padding: 40px 0; }
 }
 
 .sorgprog-breeder-card {
@@ -177,7 +177,7 @@ $sorgprog-gray: #6B6B6B;
   box-shadow: 0 4px 24px rgba(0,0,0,0.06);
 
   @media (max-width: 1024px) { width: 90%; gap: 32px; padding: 36px 40px; }
-  @media (max-width: 768px)  {
+  @media (max-width: 900px)  {
     width: 100%;
     flex-direction: column;
     padding: 32px 24px;
@@ -195,7 +195,7 @@ $sorgprog-gray: #6B6B6B;
   object-position: top;
 
   @media (max-width: 1024px) { width: 240px; height: 240px; }
-  @media (max-width: 768px)  { width: 180px; height: 180px; }
+  @media (max-width: 900px)  { width: 180px; height: 180px; }
 }
 
 .sorgprog-breeder-content {
@@ -250,7 +250,7 @@ $sorgprog-gray: #6B6B6B;
   padding: 64px 0;
   background: #ffffff;
 
-  @media (max-width: 768px) { padding: 40px 0; }
+  @media (max-width: 900px) { padding: 40px 0; }
 
   &--alt {
     background: #f8f8f6;
@@ -265,14 +265,14 @@ $sorgprog-gray: #6B6B6B;
   overflow: hidden;
   box-shadow: 0 4px 32px rgba(0,0,0,0.08);
 
-  @media (max-width: 768px) { grid-template-columns: 1fr; }
+  @media (max-width: 900px) { grid-template-columns: 1fr; }
 }
 
 .sorgprog-caract-img-wrap {
   overflow: hidden;
   max-height: 380px;
 
-  @media (max-width: 768px) { min-height: 240px; }
+  @media (max-width: 900px) { min-height: 240px; }
 }
 
 .sorgprog-caract-img {
@@ -291,7 +291,7 @@ $sorgprog-gray: #6B6B6B;
   justify-content: space-between;
 
   @media (max-width: 1024px) { padding: 40px 32px; }
-  @media (max-width: 768px)  { padding: 36px 24px; }
+  @media (max-width: 900px)  { padding: 36px 24px; }
 }
 
 .sorgprog-caract-label {
@@ -313,7 +313,7 @@ $sorgprog-gray: #6B6B6B;
   margin: 0;
 
   @media (max-width: 1024px) { font-size: 40px; }
-  @media (max-width: 768px)  { font-size: 36px; }
+  @media (max-width: 900px)  { font-size: 36px; }
 }
 
 // ── GALERÍA ──────────────────────────────────────────────────────
@@ -321,7 +321,7 @@ $sorgprog-gray: #6B6B6B;
   background: #ffffff;
   padding: 64px 0 80px;
 
-  @media (max-width: 768px) { padding: 40px 0 56px; }
+  @media (max-width: 900px) { padding: 40px 0 56px; }
 }
 
 .sorgprog-gallery-header {
@@ -378,7 +378,7 @@ $sorgprog-gray: #6B6B6B;
   gap: 10px;
   height: 539px;
 
-  @media (max-width: 768px) { height: auto; }
+  @media (max-width: 900px) { height: auto; }
 }
 
 .sorgprog-slide-img {
@@ -389,7 +389,7 @@ $sorgprog-gray: #6B6B6B;
   display: block;
 
   @media (max-width: 1024px) { height: 240px; }
-  @media (max-width: 768px)  { height: 220px; }
+  @media (max-width: 900px)  { height: 220px; }
 }
 
 .sorgprog-slide-caption {
