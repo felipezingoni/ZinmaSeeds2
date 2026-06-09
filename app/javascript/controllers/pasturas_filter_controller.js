@@ -39,7 +39,7 @@ export default class extends Controller {
     const product = event.currentTarget.closest(".past-product");
     if (!product) return;
 
-    const isMobile = window.innerWidth <= 768;
+    const isMobile = window.innerWidth <= 900;
 
     if (product.dataset.variety) {
       // Leaf product (no sub-varieties)
@@ -81,7 +81,7 @@ export default class extends Controller {
     event.stopPropagation();
     const item = event.currentTarget;
     const product = item.closest(".past-product");
-    const isMobile = window.innerWidth <= 768;
+    const isMobile = window.innerWidth <= 900;
 
     if (isMobile) {
       const isActive = item.classList.contains("active");
@@ -131,7 +131,7 @@ export default class extends Controller {
     this.itemTargets.forEach(i => i.classList.remove("active"));
     this.panelTargets.forEach(p => p.classList.remove("active"));
 
-    if (window.innerWidth <= 768) return;
+    if (window.innerWidth <= 900) return;
 
     const first = this.productTargets.find(p => p.style.display !== "none");
     if (!first) return;

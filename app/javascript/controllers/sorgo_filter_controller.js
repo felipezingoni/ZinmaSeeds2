@@ -4,7 +4,7 @@ export default class extends Controller {
   static targets = ["item", "panel"];
 
   connect() {
-    if (window.innerWidth <= 768) {
+    if (window.innerWidth <= 900) {
       this.itemTargets.forEach((i) => i.classList.remove("active"));
       this.panelTargets.forEach((p) => p.classList.remove("active"));
     }
@@ -29,14 +29,14 @@ export default class extends Controller {
       item.style.display = show ? "" : "none";
     });
 
-    if (window.innerWidth <= 768) return;
+    if (window.innerWidth <= 900) return;
 
     const firstVisible = this.itemTargets.find((item) => item.style.display !== "none");
     if (firstVisible) this._activateDesktop(firstVisible);
   }
 
   select(event) {
-    if (window.innerWidth <= 768) {
+    if (window.innerWidth <= 900) {
       this._activateMobile(event.currentTarget);
     } else {
       this._activateDesktop(event.currentTarget);

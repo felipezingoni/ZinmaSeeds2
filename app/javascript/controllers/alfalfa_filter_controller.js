@@ -5,7 +5,7 @@ export default class extends Controller {
 
   connect() {
     // En mobile, quitar el active inicial del servidor — el usuario elige manualmente
-    if (window.innerWidth <= 768) {
+    if (window.innerWidth <= 900) {
       this.itemTargets.forEach((i) => i.classList.remove("active"));
       this.panelTargets.forEach((p) => p.classList.remove("active"));
     }
@@ -28,7 +28,7 @@ export default class extends Controller {
   }
 
   select(event) {
-    if (window.innerWidth <= 768) {
+    if (window.innerWidth <= 900) {
       this._activateMobile(event.currentTarget);
     } else {
       this._activateDesktop(event.currentTarget);

@@ -12,7 +12,7 @@ export default class extends Controller {
       item.style.display = show ? "" : "none";
     });
 
-    if (window.innerWidth <= 768) {
+    if (window.innerWidth <= 900) {
       this.itemTargets.forEach((i) => i.classList.remove("active"));
       this.panelTargets.forEach((p) => p.classList.remove("active"));
     } else {
@@ -38,7 +38,7 @@ export default class extends Controller {
   }
 
   select(event) {
-    if (window.innerWidth <= 768) {
+    if (window.innerWidth <= 900) {
       this._activateMobile(event.currentTarget);
     } else {
       this._activateDesktop(event.currentTarget);
