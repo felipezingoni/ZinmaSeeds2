@@ -4,13 +4,13 @@
   overflow: hidden;
   line-height: 0;
 
-  @media (max-width: 900px) { height: 90vh; }
+  @media (max-width: 768px) { height: 90vh; }
 }
 
 .hero-swiper {
   height: 90vh;
 
-  @media (max-width: 900px) { height: 100%; }
+  @media (max-width: 768px) { height: 100%; }
 }
 
 .hero-slide-bg {
@@ -90,7 +90,7 @@
   .hero-bag-9 { left: 68%;  height: 27vw; max-height: 260px; bottom: 38%; z-index: 1; }
 }
 
-@media (max-width: 900px) {
+@media (max-width: 768px) {
   .hero-bags-overlay { display: block; }
 
   .hero-bag-5 { left: -7%;  height: 38vw; max-height: 180px; bottom: 38%; z-index: 2; }
