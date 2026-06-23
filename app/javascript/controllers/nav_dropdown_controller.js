@@ -33,7 +33,10 @@ export default class extends Controller {
     clearTimeout(this.fadingTimer);
 
     document.querySelectorAll(".nav-dropdown-menu.show, .nav-dropdown-menu.hiding").forEach((menu) => {
-      if (menu !== this.menuTarget) menu.classList.remove("show", "hiding");
+      if (menu === this.menuTarget) return;
+      menu.classList.remove("show");
+      menu.classList.add("hiding");
+      setTimeout(() => menu.classList.remove("hiding"), FADE_DURATION_MS);
     });
 
     this.menuTarget.classList.remove("hiding");

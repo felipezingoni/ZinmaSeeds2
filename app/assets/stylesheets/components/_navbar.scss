@@ -122,11 +122,13 @@ body.pages.home .navbar {
   &.show {
     display: flex !important;
     opacity: 1;
+    z-index: 1001;
   }
 
   &.hiding {
     display: flex !important;
     opacity: 0;
+    pointer-events: none;
   }
 }
 
