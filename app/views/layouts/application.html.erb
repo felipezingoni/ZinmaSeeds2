@@ -11,6 +11,35 @@
     <meta name="description" content="<%= @meta_description || 'Somos una empresa enfocada en el bredding, producción y marketing de semillas forrajeras. Especializándonos en especies como alfalfas, sorgos, cultivos de servicios y gramíneas perennes incluyendo rye grasses y festucas.' %>">
     <link rel="canonical" href="<%= @canonical_url || request.original_url.split('?').first %>" />
 
+    <%# Open Graph — usado por crawlers de IA (ChatGPT, Perplexity, WhatsApp, etc.) como fallback de contenido %>
+    <meta property="og:type" content="<%= @product ? 'product' : 'website' %>">
+    <meta property="og:site_name" content="Zinma Seeds">
+    <meta property="og:title" content="<%= @title || 'Zinma Seeds | Productor de semillas forrajeras.' %>">
+    <meta property="og:description" content="<%= @meta_description || 'Somos una empresa enfocada en el bredding, producción y marketing de semillas forrajeras.' %>">
+    <meta property="og:url" content="<%= @canonical_url || request.original_url.split('?').first %>">
+    <meta property="og:image" content="<%= @og_image || 'https://storage.googleapis.com/zinmaimages/Zinma_full_color_ymgqie%20(3).png' %>">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="<%= @title || 'Zinma Seeds | Productor de semillas forrajeras.' %>">
+    <meta name="twitter:description" content="<%= @meta_description || 'Somos una empresa enfocada en el bredding, producción y marketing de semillas forrajeras.' %>">
+    <meta name="twitter:image" content="<%= @og_image || 'https://storage.googleapis.com/zinmaimages/Zinma_full_color_ymgqie%20(3).png' %>">
+
+    <%# JSON-LD Organization — identifica a Zinma Seeds como fabricante/vendedor ante IA y buscadores %>
+    <script type="application/ld+json">
+      <%== {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Zinma Seeds",
+        "url": "https://www.zinmaseeds.com",
+        "logo": "https://storage.googleapis.com/zinmaimages/Zinma_full_color_ymgqie%20(3).png",
+        "email": "info@zinmaseeds.com",
+        "sameAs": [
+          "https://www.linkedin.com/company/zinmaseeds/",
+          "https://www.instagram.com/zinma_seeds"
+        ]
+      }.to_json %>
+    </script>
+
     <%= stylesheet_link_tag 'application', media: 'all', 'data-turbolinks-track': 'reload'%>
     <%= javascript_pack_tag 'application', 'data-turbolinks-track': 'reload' %>
     <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />

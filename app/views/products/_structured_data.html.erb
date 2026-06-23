@@ -1,0 +1,21 @@
+<%# JSON-LD Product — permite a buscadores e IA (ChatGPT, Perplexity, Google AI Overviews) entender y citar el producto %>
+<script type="application/ld+json">
+  <%== {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": @product_seo[:title].split("|").first.strip,
+    "description": @product_seo[:description],
+    "image": @product_seo[:image],
+    "category": @product_seo[:category],
+    "url": @canonical_url,
+    "brand": {
+      "@type": "Brand",
+      "name": "Zinma Seeds"
+    },
+    "manufacturer": {
+      "@type": "Organization",
+      "name": "Zinma Seeds",
+      "url": "https://www.zinmaseeds.com"
+    }
+  }.to_json %>
+</script>
